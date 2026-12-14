@@ -82,3 +82,15 @@ keeps its initials. Satoshi Nakamoto stays a question mark.
 `letters.html` shows all 18 pages of John Nash's 1955 correspondence with the
 US National Security Agency, each scan beside a transcript. The page images
 are in `letters/`. Source: NASH_LETTERS1.PDF, released by the NSA in 2012.
+
+## License
+
+The text, charts, illustrations and code written for this site are released
+under the [MIT License](LICENSE): anyone may use, copy, change and republish
+them, as long as the copyright notice and a credit to this source stay with
+them.
+
+Material by others keeps its own terms: quotations and the documents linked
+from the page belong to their authors, the portraits carry the licenses listed
+in `portraits/CREDITS.md`, the 1955 letters are a public NSA release, and the
+data series come from the sources named under the charts.

@@ -997,5 +997,6 @@
  "95cd08c228": "الموافقة على الإحصاءات",
  "af801ddd05": "هل تسمح لهذا الموقع بإحصاء زيارتك عبر Google Analytics؟ إنه يضع ملفات تعريف الارتباط، ولا يُستخدم إلا لمعرفة الأجزاء التي يقرؤها الناس.",
  "61eb33fbf3": "قبول",
- "8eb3df09f5": "رفض"
+ "8eb3df09f5": "رفض",
+ "9f400f2ba5": "هذه الصفحة مفتوحة المصدر بموجب <a href=\"https://github.com/singulardroid/ideal-money/blob/main/LICENSE\">رخصة MIT</a>: النص والبيانات والشفرة موجودة على <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>. يحق لأي أحد إعادة استخدامها مع ذكر هذا المصدر."
 }

@@ -993,5 +993,6 @@
  "95cd08c228": "Согласие на аналитику",
  "af801ddd05": "Можно ли учесть ваше посещение в Google Analytics? Сервис ставит файлы cookie и нужен только для того, чтобы видеть, какие части страницы читают.",
  "61eb33fbf3": "Принять",
- "8eb3df09f5": "Отказаться"
+ "8eb3df09f5": "Отказаться",
+ "9f400f2ba5": "У этой страницы открытый исходный код под <a href=\"https://github.com/singulardroid/ideal-money/blob/main/LICENSE\">лицензией MIT</a>: текст, данные и код лежат на <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>. Любой может использовать их, указав этот источник."
 }

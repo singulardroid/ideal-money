@@ -987,5 +987,6 @@
  "95cd08c228": "统计同意",
  "af801ddd05": "能否用 Google Analytics 统计你的这次访问？它会设置 cookie，只用来了解大家读了哪些部分。",
  "61eb33fbf3": "同意",
- "8eb3df09f5": "拒绝"
+ "8eb3df09f5": "拒绝",
+ "9f400f2ba5": "本页依据 <a href=\"https://github.com/singulardroid/ideal-money/blob/main/LICENSE\">MIT 许可证</a>开源：文字、数据和代码都在 <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>。任何人都可以使用，只需注明出处。"
 }

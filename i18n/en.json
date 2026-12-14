@@ -3892,10 +3892,10 @@
   "en": "Last updated 13 December 2026. This page explains ideas and history. It is not financial advice. Dates of early lectures follow Nash's own notes and university announcements; where sources differ, the earlier documented date is used."
  },
  {
-  "id": "bf8d5f3b49",
+  "id": "9f400f2ba5",
   "page": "index.html",
   "kind": "html",
-  "en": "This page is open source: text, data and code are at <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>."
+  "en": "This page is open source under the <a href=\"https://github.com/singulardroid/ideal-money/blob/main/LICENSE\">MIT License</a>: text, data and code are at <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>. Anyone may reuse it, with a credit to this source."
  },
  {
   "id": "bafa9e96db",
