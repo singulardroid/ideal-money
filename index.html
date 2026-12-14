@@ -1224,7 +1224,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
     /* crashes: shaded from each peak to the low that followed */
     for(var i=1;i<B.M.length;i+=2){var a=B.M[i],b=B.M[i+1],xa=X(a[0]),xb=X(b[0]);
       s.appendChild(el('rect',{x:xa,y:mt,width:Math.max(xb-xa,2),height:ph,class:'fall'}));
-      s.appendChild(el('text',{x:(xa+xb)/2,y:mt-9,class:'pc','text-anchor':(i==7&&!small)?'end':'middle'},'−'+Math.round((1-b[1]/a[1])*100)+'%'));}
+      s.appendChild(el('text',{x:(xa+xb)/2,y:mt-9,class:'pc','text-anchor':(i==7&&!small)?'end':'middle'},'-'+Math.round((1-b[1]/a[1])*100)+'%'));}
     var up='',dn='',ln='';
     B.C.forEach(function(c,i){var x=X(Math.min(B.d0+i*7,B.last)).toFixed(1);
       up+=(i?'L':'M')+x+' '+Y(B.H[i]).toFixed(1);dn='L'+x+' '+Y(B.L[i]).toFixed(1)+dn;ln+=(i?'L':'M')+x+' '+Y(c).toFixed(1);});
