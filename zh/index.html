@@ -512,6 +512,16 @@ html.motion .bar.then{transition:none}
 .hkout span{display:block;font-size:.85rem;color:var(--soft);font-weight:600}
 .hkout b{display:block;font-family:var(--display);font-size:2rem;line-height:1.15;color:var(--c)}
 .hkout p{margin:0;font-size:.85rem;color:var(--soft);max-width:none}
+.lim{border-top:5px solid var(--c)}
+.lim .lk{margin:0 0 4px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.lmc{display:block;width:100%;height:auto;margin:12px 0 4px;overflow:visible}
+.chk{margin:14px 0 0;padding:10px 14px;font-size:.93rem;background:var(--paper);border-left:4px solid var(--c);border-radius:0 6px 6px 0}
+.chk p{margin:0 0 6px;max-width:none}.chk p:last-child{margin:0}
+.lsum .cmp tbody th{color:var(--c)}
+.motion .lmc .ln{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s ease}
+.motion .lmc.on .ln{stroke-dashoffset:0}
+.motion .lmc .lb{opacity:0;transition:opacity .5s ease 1.3s}
+.motion .lmc.on .lb{opacity:1}
 
 html[lang=zh]{font-synthesis-style:none}
 html[lang=zh] body{line-height:1.75}
@@ -633,6 +643,15 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
     <div><h3>它带来了什么</h3><p>长期的信任。1914年英国的物价与一个世纪前大致相当。买一份50年期债券是合情合理的事，国家之间做生意也不必猜测汇率。</p></div>
     <div><h3>它的代价</h3><p>僵化。货币供应取决于采矿的运气。物价大起大落，经历了漫长的通缩，1873年、1893年和1907年的银行恐慌也无法用新增货币来应对。每一次调整的负担都落在工资和就业上。</p></div>
   </div>
+  <figure class="lim" style="--c:var(--gold)">
+    <p class="lk">是什么限制了货币</p>
+    <h3>金库里的黄金</h3>
+    <p>每一张钞票、每一笔银行存款都可以按固定价格兑换成黄金，所以一个国家能有多少货币，取决于它的黄金储备能支撑多少。银行只把一部分资金以黄金形式留存，因此货币可以暂时跑在黄金前面：1885年至1913年，英国、法国和美国的货币每年增长约4%，它们的黄金每年只增长约2.5%。但放到几十年来看，上限仍由黄金决定。</p>
+    <p>当世界产出增长得比黄金快时，物价就会下跌。1873年至1896年，英国的批发价格下跌约45%，美国下跌约一半，英国商店里的物价也下跌约五分之一。直到南非和克朗代克的新黄金涌入，这轮下跌才告结束。</p>
+    <svg id="lmg" class="lmc mir" role="img" aria-label="图表，1870年至1913年。世界货币黄金存量在19世纪90年代之前增长缓慢，此后迅速增加，达到1870年水平的约2.6倍。英国物价从1873年到1896年下跌，此后回升。"></svg>
+    <div class="chk"><p><b>常见说法：</b>货币不断升值会让人们不再花钱，所以物价下跌扼杀了经济。</p><p><b>研究发现：</b>在物价下跌的整个时期，产出一直在增长，每年约2%至3%，只是其间有过几次衰退。受损的是借款人。物价下跌让每一笔债务都变得更沉重，这把美国农民推向了自由铸造银币运动，也催生了布赖恩（William Jennings Bryan）1896年的“金十字架”演说。</p></div>
+    <figcaption>黄金：世界货币黄金存量按十年计的增长，出自Cooper，《金本位：历史事实与未来前景》（The Gold Standard: Historical Facts and Future Prospects），<i>《布鲁金斯经济活动论文集》</i>，1982年，引用Warren和Pearson的数据。1885年至1913年的货币与黄金数据以及批发价格的跌幅也出自这篇论文。英国物价：零售价格指数，长期序列CDKO（英国国家统计局），1870 = 100。通缩期间的增长：Bordo和Filardo，国际清算银行（BIS）工作论文第186号（2005）；Bordo、Landon-Lane和Redish，美国国家经济研究局（NBER）工作论文第10329号（2004）。</figcaption>
+  </figure>
   <h3>它建成了什么</h3>
   <p>同一个世纪让英国成为历史上最大的帝国。到1914年，它统治着世界约四分之一的人口和约四分之一的土地。</p>
   <p>保值的货币是原因之一。伦敦能以低利率借贷长达五十年，这些长期资金修建了把帝国连为一体的铁路、港口和电报电缆。帝国是一项以世代计的公共工程，而如此长期的工程，需要一种到了结账时含义依然不变的计量单位。这正是开头那张时间跨度图的最远一端。</p>
@@ -669,6 +688,16 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
     <li><span class="y">1944</span><span>凯恩斯参与设计的<a href="https://en.wikipedia.org/wiki/Bretton_Woods_system">布雷顿森林体系</a>：其他货币盯住美元，美元按每盎司35美元盯住黄金。他自己提出的世界货币单位“班柯”方案未被采纳。</span></li>
     <li id="y1971"><span class="y">1971</span><span>尼克松总统终止了美元与黄金的联系。自1973年起，主要货币实行浮动汇率，背后除了发行国之外别无支撑。此后美国物价涨到了原来的约八倍。</span></li>
   </ul>
+  <figure class="lim" style="--c:var(--keynes)">
+    <p class="lk">是什么限制了货币</p>
+    <h3>一项决定，而非一种金属</h3>
+    <p>在布雷顿森林体系下，刹车仍是黄金，但已经很弱。只有外国央行才能按每盎司35美元把美元换成黄金，而到1964年，它们持有的美元就已超过美国拥有的黄金。1971年，这最后一道联系也断了。</p>
+    <p>从那以后，没有任何一种主要货币背后再有金属支撑。大部分货币是银行存款，在银行放贷时被创造出来。限制它的，是放贷必须有利可图、必须合乎规则，而最重要的是央行的利率，如今这一利率的设定是为了把通胀维持在每年2%左右。</p>
+    <p>结果是：从1960年到2026年，美国的货币量增至原来的约75倍，产出约七倍，物价约十一倍。自1946年以来，美国物价按全年计只下跌过三次：1949年、1955年和2009年。</p>
+    <svg id="lmk" class="lmc mir" role="img" aria-label="图表，1960年至2026年，每条网格线的数值都是下一条的十倍。美国货币量增至约75倍，物价约11倍，产出约7倍。"></svg>
+    <div class="chk"><p><b>常见说法：</b>凯恩斯想要通胀。</p><p><b>他实际写的：</b>1923年，他称通胀不公正、通缩不明智，并主张对货币加以管理，使物价保持稳定。持续的通胀来自后来各国央行运行管理货币的方式，尤其是1965年到20世纪80年代初。</p></div>
+    <figcaption>美国货币：M2（美联储；FRED序列M2SL）。物价：消费者价格指数CPI-U（FRED CPIAUCNS）。产出：实际GDP（FRED GDPC1）。均为年平均值，2026年为截至目前的数据。货币创造：McLeay、Radia和Thomas，《现代经济中的货币创造》（Money creation in the modern economy），《英格兰银行季刊》，2014年第一季度。布雷顿森林体系：美联储历史网站（Federal Reserve History）；Bordo，《布雷顿森林体系的运作与终结》（The Operation and Demise of the Bretton Woods System，2017）。凯恩斯：<i>《货币改革论》</i>（1923）。</figcaption>
+  </figure>
   <p>这正是纳什后来批评的世界：央行和财政部年复一年地驾驭经济，并把货币缓慢贬值当作代价接受下来。</p>
   <nav class="chnav" aria-label="章节导航"><a href="#road">返回概览</a><a class="next" href="#hayek">下一章：哈耶克</a></nav>
 </section>
@@ -709,6 +738,15 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
   </figure>
   <p>差距很大。1931 年存起的 100 美元，如今以美元计只能买到约 5 美元的东西，以哈耶克的货币计约能买到 103 美元的东西。若从他出书的 1976 年算起，两者分别是 17 美元和 79 美元。</p>
   <p>哈耶克的货币也不会完全稳定。它相对于原材料保值，而自 20 世纪 50 年代以来，包括房租和服务在内的日常消费，涨价速度一直快于原材料。因此它会缓慢下滑，并随大宗商品的繁荣和低迷而波动：从 1976 年算起，它在 1980 年值 101 美元，在 2002 年值 68 美元。正因为有这些波动，篮子的选择才如此重要，这是哈耶克在 1943 年提出、后来又被纳什继承的观点。</p>
+  <figure class="lim" style="--c:var(--hayek)">
+    <p class="lk">是什么限制了货币</p>
+    <h3>人们想持有多少货币</h3>
+    <p>哈耶克的杜卡特背后什么也没有：没有商品储备，也不能用它兑换任何商品。发行方只承诺，一篮子原材料以杜卡特计的价格保持不变，并通过调整流通中的杜卡特数量来兑现这一承诺：多放贷，或者回购杜卡特。</p>
+    <p>因此，数量并不固定。人们想持有更多杜卡特时，数量就增加，经济增长时正是如此；人们想少持有一些时，数量就减少。阻止发行方过度发行的是竞争：相对篮子贬值的杜卡特，会把用户输给竞争对手。</p>
+    <svg id="lmh" class="lmc mir" role="img" aria-label="示意图。30年间，杜卡特的数量随需求上升，在萧条中回落，然后再度上升。一篮子商品以杜卡特计的价格始终持平。"></svg>
+    <div class="chk"><p><b>常见解读：</b>哈耶克的货币以商品为支撑，所以一个什么都不生产的经济就不会有货币。</p><p><b>他实际写的：</b>在1976年的方案里，杜卡特没有任何支撑，哈耶克认为竞争比任何以商品兑付的承诺都更能约束发行方。支撑属于他1943年的方案：新货币只能凭一组固定原材料的仓单发行。即便在那个方案里，也只有新发行的货币有商品对应，已在流通的货币则没有。</p></div>
+    <figcaption>哈耶克，<i>《货币的非国家化》</i>（1976年；1990年第三版），第八、十一、十四和十七章；哈耶克，《商品储备货币》（A Commodity Reserve Currency），<i>《经济学杂志》</i>，1943年。此图是对这一规则的示意，并非数据。</figcaption>
+  </figure>
   <div class="today3"><h3>哈耶克的构想在今天：稳定币</h3>
   <p>私人货币如今已大规模存在。<a href="https://en.wikipedia.org/wiki/Stablecoin">稳定币</a>是由公司发行、承诺始终价值1美元的数字代币。最大的<a href="https://en.wikipedia.org/wiki/Tether_(cryptocurrency)">Tether的USDT</a>规模约1720亿美元，<a href="https://en.wikipedia.org/wiki/USD_Coin">Circle的USDC</a>约690亿美元。两者合计占约2800亿美元市场的五分之四以上。</p>
   <p>这与哈耶克的描述很接近：发行方相互竞争，用户自由选择。但有三点不同，而它们正是悬而未决的问题。</p>
@@ -779,6 +817,15 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
   <h3>3. 不需要革命</h3>
   <p>纳什把现实可行的路径称为“渐近理想货币”。储户和商人会转向保值的货币。希望本国货币被使用的政府必须在质量上竞争。他把各国央行的通胀目标视为第一步，并预计目标会逐渐向零靠拢。</p>
 
+  <figure class="lim" style="--c:var(--nash)">
+    <p class="lk">是什么限制了货币</p>
+    <h3>价值，而非数量</h3>
+    <p>纳什没有给货币的数量设任何上限。发行方要让货币相对ICPI的价值保持稳定，需要供应多少就供应多少，或多或少都可以。</p>
+    <p>他的渐近线在通胀率上。在他看来，每年约2%的通胀目标只是第一步。货币之间的竞争和公众的压力会把目标一步步压低，趋向于零，所以物价仍会上涨，但每过十年都涨得更慢，直到稳定下来。</p>
+    <svg id="lmn" class="lmc mir" role="img" aria-label="60年间的示意图。通胀固定在每年2%时，物价涨到原来的三倍多。目标不断降向零时，物价上涨约三分之一后趋于平稳。从一开始就零通胀时，物价保持不变。"></svg>
+    <div class="chk"><p><b>常见说法：</b>纳什和比特币一样，想要固定的货币数量，并且从接受少许通胀转向了要求零通胀。</p><p><b>他的文本表明：</b>从2002年到2008年，他从未提出给货币数量设上限，并且始终称理想的通胀率为零。他承认，一个完全稳定、可以预期的通胀率对长期合同来说几乎同样好；也承认随着人们变得更富裕，商店里的价格可能会缓慢上涨，因为他的标尺是大宗商品，而不是生活成本。</p></div>
+    <figcaption>纳什，《理想货币》（Ideal Money），<i>《南方经济学杂志》</i>69(1)，2002年；《理想货币与渐近理想货币》（Ideal Money and Asymptotically Ideal Money），2008年讲座，2009年发表。此图为示意：中间那条路径的目标从2%起步，每十年减半。</figcaption>
+  </figure>
   <figure>
     <h3>谁来决定货币值多少？</h3>
     <div class="spec">
@@ -914,7 +961,30 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
   </figure>
   <p>这就是纳什所说的“好过了头”的货币在起作用。一枚预计日后会更值钱的币会被留在手里，于是可供交易的越来越少，需求的每一次变化都落在一个越来越薄的市场上。这里有两点需要提醒。一枚没有动过的币可能是丢失了，而不是被持有，账本上无法区分这两者。而且持有者确实会卖：2026 年 12 月的第一周，长期持有者向交易所转入了约 9.9 万枚比特币。</p>
   <p>纳什用来形容这一目标的词是<em>渐近</em>：货币一步步接近稳定的价值。比特币也有一条渐近线，但它在供应量上。新币数量大约每四年减半，最后一小部分预计在 2140 年前后发行完毕，而价格却可以任意涨跌。</p>
+  <figure class="lim" style="--c:var(--btc)">
+    <p class="lk">是什么限制了货币</p>
+    <h3>写进软件的时间表</h3>
+    <p>比特币只固定数量，别的什么都不固定。每个新的交易区块都向它的矿工支付新币：起初是50枚，此后每过210,000个区块减半，大约每四年一次。历次减半累加起来，总量略低于2100万枚，精确地说是20,999,999.9769枚，最后一批预计在2140年前后发行。</p>
+    <p>和纳什的通胀率一样，比特币的供应量也以逐次减半的方式逼近上限。如今约有2010万枚比特币，占最终总量的96%，供应量每年增长约0.8%。2028年减半之后，年增长率将降至约0.4%。</p>
+    <svg id="lmb" class="lmc mir" role="img" aria-label="图表，2009年至2060年。比特币数量起初陡然上升，此后每次减半都增长得更慢，逐渐逼近2100万处的一条虚线。如今约有2010万枚。"></svg>
+    <div class="chk"><p><b>常见说法：</b>比特币是零通胀的。</p><p><b>原始资料表明：</b>白皮书说，一旦预定数量的币进入流通，它就可以“完全没有通胀”：那是2140年前后，而不是今天。而且这里说的是币的数量。一枚比特币能买到多少东西，会随着它的价格大幅波动。</p></div>
+    <figcaption>供应时间表：Bitcoin Core源代码（GetBlockSubsidy）以及中本聪，《比特币：一种点对点的电子现金系统》（2008），第6节。现存币量：Blockchair，2026年12月。2024年4月之后的日期按每天约144个区块推算。</figcaption>
+  </figure>
   <p>两者真正共有的，是三门学科的罕见组合：博弈论、货币经济学和密码学。纳什对第三门学科的兴趣一直不为人知，直到 2012 年美国国家安全局公开了<a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">他在 1955 年写的信</a>。信中提出了一种密码机，并论证好的密码可以让破解的代价高到无法承受。这一思想是现代密码学的基石，比特币也建立在它之上。</p>
+  <figure class="lsum">
+    <h3>是什么限制了货币：五种答案</h3>
+    <table class="cmp">
+      <thead><tr><th></th><th>什么限制了数量</th><th>什么保持稳定</th><th>实际的物价</th></tr></thead>
+      <tbody>
+        <tr style="--c:var(--gold)"><th>金本位</th><td data-l="限制">金库里的黄金。银行可以在一段时间内超出它放贷，但无法持续几十年。</td><td data-l="保持稳定">黄金的价格</td><td data-l="物价">一个世纪里大体持平，但有长达数十年的起伏：1873年至1896年下跌，此后上涨。</td></tr>
+        <tr style="--c:var(--keynes)"><th>管理货币</th><td data-l="限制">一项决定：央行的利率，目标是约2%的通胀。</td><td data-l="保持稳定">没有任何实物</td><td data-l="物价">几乎每年都在上涨。1946年以来，美国物价只有三年下跌。</td></tr>
+        <tr style="--c:var(--hayek)"><th>哈耶克的杜卡特</th><td data-l="限制">人们想持有多少杜卡特。</td><td data-l="保持稳定">一篮子原材料的价格</td><td data-l="物价">从未实行过。按设计保持稳定。</td></tr>
+        <tr style="--c:var(--nash)"><th>纳什的理想货币</th><td data-l="限制">不设上限：只要能让价值稳定在指数上，需要多少就发行多少。</td><td data-l="保持稳定">ICPI篮子的价格</td><td data-l="物价">从未实行过。过渡期间，通胀目标逐步降向零。</td></tr>
+        <tr style="--c:var(--btc)"><th>比特币</th><td data-l="限制">固定的时间表：总量略低于2100万枚，最后一批约在2140年发行。</td><td data-l="保持稳定">币的数量</td><td data-l="物价">大幅波动。数量是固定的，价值却不是。</td></tr>
+      </tbody>
+    </table>
+    <figcaption>资料来源见上文各章的说明栏。</figcaption>
+  </figure>
   <nav class="chnav" aria-label="章节导航"><a href="#road">返回概览</a><a class="next" href="#now">下一章：今天</a></nav>
 </section>
 
@@ -1187,7 +1257,30 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
  "hkH": "哈耶克的货币",
  "hkY": "这 100 美元还能买到的东西",
  "hkRange": "以哈耶克的货币计，这 100 美元在此期间能买到的东西在 {lo}（{ylo} 年）到 {hi}（{yhi} 年）之间。",
- "hkPlay": "逐年播放"
+ "hkPlay": "逐年播放",
+ "lmGold": "世界黄金存量",
+ "lmUKP": "英国物价",
+ "lm1870": "1870 = 100",
+ "lmFall": "物价下跌",
+ "lmNew": "新黄金",
+ "lmTimes": "1960年水平的倍数",
+ "lmM2": "货币（M2）",
+ "lmOut": "产出",
+ "lmPri": "物价",
+ "lm1971": "与黄金脱钩",
+ "lmIll": "示意图",
+ "lmDuc": "流通中的杜卡特",
+ "lmBas": "篮子的价格",
+ "lmSlump": "杜卡特需求下降",
+ "lmYrs": "年",
+ "lmStart": "起点 = 100",
+ "lmN2": "通胀保持2%",
+ "lmNf": "目标逐步降向零",
+ "lmN0": "从一开始即为零",
+ "lmBtc": "现存比特币（百万枚）",
+ "lmCap": "上限：略低于2100万",
+ "lmNow": "今天：2010万",
+ "lmLast": "最后一批约在2140年"
 }
 </script>
 <script>
@@ -1674,6 +1767,77 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
   var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,120)});
   draw();
   if('IntersectionObserver' in window&&!reduce){upto=start;draw();new IntersectionObserver(function(es,o){es.forEach(function(x){if(x.isIntersecting){o.disconnect();play()}})},{threshold:.5}).observe(svg)}
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var GR='#B9C7C1',SO='#4A5C59';
+  function wrap(t,max,fs){var cw=/[\u3000-\u9fff]/.test(t)?fs:fs*.56,ws=t.split(/\s+/),out=[],cur='';
+    if(/[\u3000-\u9fff]/.test(t)&&!/\s/.test(t)){var n=Math.max(1,Math.floor(max/cw));for(var i=0;i<t.length;i+=n)out.push(t.slice(i,i+n));return out}
+    ws.forEach(function(w){var nx=cur?cur+' '+w:w;if(cur&&nx.length*cw>max){out.push(cur);cur=w}else cur=nx});if(cur)out.push(cur);return out}
+  function txt(x,y,s,o){o=o||{};return '<text'+(o.cls?' class="'+o.cls+'"':'')+' x="'+(+x).toFixed(1)+'" y="'+(+y).toFixed(1)+'" font-size="'+(o.fs||11)+'"'+(o.a?' text-anchor="'+o.a+'"':'')+(o.w?' font-weight="'+o.w+'"':'')+' fill="'+(o.c||SO)+'">'+s+'</text>'}
+  function chart(id,o){
+    var svg=document.getElementById(id);if(!svg)return;
+    function draw(){
+      var wide=svg.clientWidth>=520,W=wide?640:330,H=wide?250:220,L=wide?46:38,R=wide?150:104,T=34,B=26,fs=wide?12:11.5;
+      svg.setAttribute('viewBox','0 0 '+W+' '+H);
+      var ly=function(v){return o.log?Math.log(v)/Math.LN10:v},y0=ly(o.y0),y1=ly(o.y1);
+      function X(x){return L+(x-o.x0)*(W-L-R)/(o.x1-o.x0)}function Y(v){return T+(y1-ly(v))*(H-T-B)/(y1-y0)}
+      var g='';
+      (o.bands||[]).forEach(function(b){g+='<rect x="'+X(b.a).toFixed(1)+'" y="'+T+'" width="'+(X(b.b)-X(b.a)).toFixed(1)+'" height="'+(H-T-B)+'" fill="'+b.c+'" opacity=".1"/>'+txt((X(b.a)+X(b.b))/2,T+13,b.lab,{a:'middle',c:b.c,w:700,fs:fs-.5})});
+      o.yt.forEach(function(t){var y=Y(t[0]);g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+GR+'"'+(t[2]?' stroke-width="1.5"':' stroke-dasharray="3 4"')+'/>'+txt(L-6,y+4,t[1],{a:'end'})});
+      o.xt.forEach(function(x,i){var xx=X(x);if(xx>W-R+1)return;g+=txt(xx,H-7,x,{a:'middle'})});
+      if(o.xl)g+=txt(W-R+8,H-7,o.xl,{});
+      (o.vl||[]).forEach(function(v){var x=X(v.x);var vw=v.lab.length*(fs-.5)*(/[\u3000-\u9fff]/.test(v.lab)?1:.56);g+='<line x1="'+x.toFixed(1)+'" x2="'+x.toFixed(1)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="'+v.c+'" stroke-dasharray="4 3"/>'+txt(x+4,x+4+vw>W-R-4?H-B-6:T+13,v.lab,{c:v.c,w:700,fs:fs-.5})});
+      (o.hl||[]).forEach(function(h){var y=Y(h.y);g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="'+h.c+'" stroke-width="1.5" stroke-dasharray="6 4"/>'+txt(L+4,y-6,h.lab,{c:h.c,w:700,fs:fs-.5})});
+      var labs=[];
+      o.series.forEach(function(sr){
+        var pts=sr.p.map(function(q){return X(q[0]).toFixed(1)+','+Y(q[1]).toFixed(1)}).join(' ');
+        g+='<polyline class="ln" pathLength="1" points="'+pts+'" fill="none" stroke="'+sr.c+'" stroke-width="'+(sr.w||3)+'" stroke-linejoin="round" stroke-linecap="round"/>';
+        var e=sr.p[sr.p.length-1];g+='<circle class="lb" cx="'+X(e[0]).toFixed(1)+'" cy="'+Y(e[1]).toFixed(1)+'" r="3.5" fill="'+sr.c+'"/>';
+        var ls=wrap(sr.lab,R-12,fs);if(sr.v)ls.push(sr.v);labs.push({y:Y(e[1]),x:X(e[0])+8,ls:ls,c:sr.c,v:!!sr.v});
+      });
+      var lh=fs+4;labs.sort(function(a,b){return a.y-b.y});
+      labs.forEach(function(l){l.h=l.ls.length*lh+(l.v?3:0);l.t=l.y-l.h/2+lh*.75});
+      for(var i=1;i<labs.length;i++){var p=labs[i-1],q=labs[i];if(q.t<p.t+p.h+4)q.t=p.t+p.h+4}
+      var last=labs[labs.length-1];if(last&&last.t+last.h>H-B+6){var sh=last.t+last.h-(H-B+6);labs.forEach(function(l){l.t-=sh})}
+      labs.forEach(function(l){l.ls.forEach(function(s,k){g+=txt(l.x,l.t+k*lh+((l.v&&k===l.ls.length-1)?3:0),s,{cls:'lb',c:l.c,w:700,fs:(l.v&&k===l.ls.length-1)?fs+1.5:fs})})});
+      (o.dots||[]).forEach(function(d){var x=X(d.x),y=Y(d.y);g+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="5" fill="#fff" stroke="'+d.c+'" stroke-width="2.5"/>'+txt(x+7,y+19,d.lab,{cls:'lb',c:d.c,w:700,fs:fs})});
+      var ti=txt(L-(wide?40:34),T-18,o.title,{w:600,fs:11.5});
+      if(o.ill)ti+=txt(W-R,T-18,o.ill,{a:'end',w:700,fs:11,c:'#8A6D1E'});
+      svg.innerHTML=ti+g;
+      if(typeof rtlText==='function')rtlText(svg);
+    }
+    draw();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,120)});
+    if(!reduce&&'IntersectionObserver' in window)new IntersectionObserver(function(es,ob){es.forEach(function(x){if(x.isIntersecting){ob.disconnect();requestAnimationFrame(function(){svg.classList.add('on')})}})},{threshold:.4}).observe(svg);
+    else svg.classList.add('on');
+  }
+  function ser(x0,a){return a.map(function(v,i){return [x0+i,v]})}
+  var GC='#A87B1E',KC='#2B4C7E',HC='#6B3A5B',NC='#0F6B62',BC='#D9790B',PC='#B4442C';
+  chart('lmg',{x0:1870,x1:1913,y0:50,y1:260,title:TR.lm1870,
+    yt:[[50,'50'],[100,'100',1],[150,'150'],[200,'200'],[250,'250']],xt:[1870,1880,1890,1900,1910],
+    bands:[{a:1873,b:1896,c:PC,lab:TR.lmFall}],vl:[{x:1896,c:GC,lab:TR.lmNew}],
+    series:[{p:[[1870,100],[1880,117],[1890,129.9],[1900,175.3],[1910,255.9]],c:GC,lab:TR.lmGold,v:'\u00d7'+(TR.lang==='ru'?'2,6':'2.6')},
+            {p:ser(1870,[100.0,101.1,105.3,109.5,105.3,103.2,103.2,102.1,100.0,95.8,98.9,97.9,98.9,97.9,95.8,92.6,91.6,90.5,91.6,92.6,92.6,93.7,93.7,92.6,91.6,90.5,89.5,91.6,91.6,92.6,96.8,96.8,96.8,97.9,97.9,97.9,97.9,98.9,98.9,100.0,101.1,101.1,104.2,103.2]),c:PC,lab:TR.lmUKP}]});
+  chart('lmk',{x0:1960,x1:2026,y0:1,y1:100,log:1,title:TR.lmTimes,
+    yt:[[1,'\u00d71',1],[10,'\u00d710'],[100,'\u00d7100']],xt:[1960,1980,2000,2020],
+    vl:[{x:1971,c:GC,lab:TR.lm1971}],
+    series:[{p:ser(1960,[1.000,1.068,1.151,1.248,1.345,1.454,1.549,1.655,1.792,1.902,1.977,2.216,2.492,2.733,2.894,3.167,3.571,4.013,4.345,4.685,5.062,5.519,6.017,6.752,7.292,7.942,8.587,9.144,9.633,10.037,10.590,10.984,11.189,11.304,11.448,11.685,12.255,12.902,13.825,14.849,15.749,17.119,18.398,19.679,20.618,21.497,22.626,24.018,25.648,27.715,28.413,30.506,33.107,35.337,37.513,39.682,42.369,44.766,46.475,48.848,58.158,67.523,70.949,68.524,69.372,72.093,75.517]),c:KC,lab:TR.lmM2,v:'\u00d775'},{p:ser(1960,[1.000,1.011,1.023,1.036,1.049,1.065,1.097,1.128,1.176,1.240,1.313,1.369,1.414,1.501,1.667,1.820,1.924,2.049,2.206,2.454,2.786,3.074,3.263,3.368,3.513,3.637,3.706,3.842,3.999,4.192,4.418,4.605,4.744,4.884,5.012,5.152,5.303,5.427,5.512,5.632,5.822,5.987,6.082,6.220,6.387,6.603,6.816,7.011,7.280,7.254,7.373,7.606,7.763,7.877,8.005,8.014,8.115,8.288,8.491,8.644,8.751,9.162,9.895,10.303,10.607,10.886,11.262]),c:PC,lab:TR.lmPri,v:'\u00d711'},{p:ser(1960,[1.000,1.026,1.089,1.136,1.201,1.279,1.364,1.401,1.470,1.516,1.519,1.569,1.651,1.745,1.735,1.732,1.825,1.909,2.015,2.079,2.073,2.126,2.088,2.183,2.341,2.439,2.523,2.611,2.720,2.819,2.873,2.870,2.971,3.052,3.175,3.261,3.384,3.534,3.693,3.869,4.027,4.066,4.135,4.250,4.414,4.568,4.695,4.789,4.794,4.671,4.797,4.872,4.983,5.089,5.217,5.371,5.469,5.603,5.769,5.918,5.795,6.158,6.308,6.492,6.684,6.840,6.985]),c:'#5E7C4A',lab:TR.lmOut,v:'\u00d77'}]});
+  var dh=[],bh=[];for(var t=0;t<=30;t+=.5){var dip=Math.exp(-Math.pow((t-18)/2.2,2));dh.push([t,100*Math.pow(1.03,t)*(1-.16*dip)]);bh.push([t,100])}
+  chart('lmh',{x0:0,x1:30,y0:50,y1:250,title:TR.lmStart,ill:TR.lmIll,xl:TR.lmYrs,
+    yt:[[50,'50'],[100,'100',1],[150,'150'],[200,'200'],[250,'250']],xt:[0,10,20,30],
+    bands:[{a:15.5,b:20.5,c:PC,lab:TR.lmSlump}],
+    series:[{p:dh,c:HC,lab:TR.lmDuc},{p:bh,c:GC,lab:TR.lmBas}]});
+  var n2=[],nf=[],n0=[];for(var t=0;t<=60;t++){n2.push([t,100*Math.pow(1.02,t)]);nf.push([t,100*Math.exp(.02*10/Math.LN2*(1-Math.pow(.5,t/10)))]);n0.push([t,100])}
+  chart('lmn',{x0:0,x1:60,y0:50,y1:350,title:TR.lmStart,ill:TR.lmIll,xl:TR.lmYrs,
+    yt:[[100,'100',1],[200,'200'],[300,'300']],xt:[0,20,40,60],
+    series:[{p:n2,c:KC,lab:TR.lmN2},{p:nf,c:NC,lab:TR.lmNf},{p:n0,c:GC,lab:TR.lmN0}]});
+  var B=[0.000,0.648,1.319,1.997,2.675,3.338,4.008,4.686,5.364,6.027,6.698,7.376,8.054,8.724,9.395,10.073,10.635,10.994,11.356,11.722,12.088,12.446,12.809,13.175,13.541,13.899,14.261,14.628,14.994,15.356,15.718,15.907,16.080,16.248,16.418,16.591,16.763,16.931,17.102,17.274,17.446,17.615,17.785,17.957,18.130,18.300,18.421,18.505,18.589,18.671,18.754,18.838,18.922,19.004,19.087,19.171,19.255,19.337,19.420,19.503,19.587,19.670,19.720,19.762,19.803,19.844,19.885,19.926,19.968,20.009,20.050,20.091,20.133,20.173,20.214,20.256,20.298,20.339,20.362,20.383,20.403,20.424,20.444,20.465,20.486,20.506,20.527,20.547,20.568,20.588,20.609,20.630,20.651,20.671,20.682,20.692,20.703,20.713,20.723,20.733,20.744,20.754,20.764,20.775,20.785,20.795,20.805,20.816,20.826,20.836,20.841,20.847,20.852,20.857,20.862,20.867,20.872,20.877,20.883,20.888,20.893,20.898,20.903,20.908,20.914,20.918,20.921,20.923,20.926,20.929,20.931,20.934,20.936,20.939,20.941,20.944,20.947,20.949,20.952,20.954,20.957,20.959,20.961,20.962,20.963,20.964,20.966,20.967,20.968,20.970,20.971,20.972,20.973,20.975,20.976,20.977,20.979,20.980,20.980,20.981,20.982,20.982,20.983,20.984,20.984,20.985,20.985,20.986,20.987,20.987,20.988,20.989,20.989,20.990,20.990,20.991,20.991,20.991,20.991,20.992,20.992,20.992,20.993,20.993,20.993,20.994,20.994,20.994,20.995,20.995,20.995,20.995,20.995,20.996,20.996,20.996,20.996,20.996,20.996,20.997,20.997,20.997,20.997,20.997,20.997,20.997,20.998,20.998,20.998],bp=B.map(function(v,i){return [2009+i/4,v]});
+  chart('lmb',{x0:2009,x1:2061,y0:0,y1:24,title:TR.lmBtc,
+    yt:[[0,'0',1],[5,'5'],[10,'10'],[15,'15'],[20,'20']],xt:[2010,2020,2030,2040,2050,2060],
+    hl:[{y:21,c:BC,lab:TR.lmCap}],dots:[{x:2026.96,y:20.125,c:BC,lab:TR.lmNow}],
+    series:[{p:bp,c:BC,lab:TR.lmLast}]});
 })();
 </script>
 </body>

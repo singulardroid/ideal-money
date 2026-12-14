@@ -977,6 +977,54 @@
   "en": "Rigidity. The money supply depended on mining luck. Prices swung through long deflations, and banking panics in 1873, 1893 and 1907 could not be met with new money. The burden of every adjustment fell on wages and jobs."
  },
  {
+  "id": "7d8cb7cc62",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What limits the money"
+ },
+ {
+  "id": "df0bf1c547",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The gold in the vaults"
+ },
+ {
+  "id": "af189c3a52",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Every banknote and bank deposit could be turned into gold at a fixed price, so a country could only have as much money as its gold reserves would back. Banks kept just part of their money in gold, so money could run ahead of gold for a while: from 1885 to 1913 money in Britain, France and the United States grew about 4% a year, their gold about 2.5%. Over decades, though, gold set the ceiling."
+ },
+ {
+  "id": "98e6a91d86",
+  "page": "index.html",
+  "kind": "html",
+  "en": "When the world's output grew faster than its gold, prices fell. From 1873 to 1896 wholesale prices dropped by about 45% in Britain and by about half in the United States, and British shop prices by about a fifth. The fall ended when new gold arrived from South Africa and the Klondike."
+ },
+ {
+  "id": "a067de8cac",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chart, 1870 to 1913. The world's stock of monetary gold grows slowly until the 1890s and then fast, reaching about 2.6 times its 1870 level. British prices fall from 1873 to 1896 and rise after."
+ },
+ {
+  "id": "bd3223d184",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Often said:</b> money that gains value makes people stop spending, so the falling prices choked the economy."
+ },
+ {
+  "id": "6070fdacca",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>What the research finds:</b> output kept growing, by about 2 to 3% a year, through the whole fall in prices, though with several recessions. The damage was to borrowers. Falling prices made every debt heavier, which drove American farmers to the free-silver campaign and William Jennings Bryan's 1896 \"Cross of Gold\" speech."
+ },
+ {
+  "id": "d4c6dbeb3a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold: world monetary gold stock, growth by decade, from Cooper, \"The Gold Standard: Historical Facts and Future Prospects\", <i>Brookings Papers on Economic Activity</i>, 1982, citing Warren and Pearson. The same paper gives the money and gold figures for 1885 to 1913 and the wholesale price falls. British prices: retail prices index, long-run series CDKO (Office for National Statistics), 1870 = 100. Growth during the deflation: Bordo and Filardo, BIS Working Paper 186 (2005); Bordo, Landon-Lane and Redish, NBER Working Paper 10329 (2004)."
+ },
+ {
   "id": "c719d4567f",
   "page": "index.html",
   "kind": "html",
@@ -1224,6 +1272,54 @@
   "en": "President Nixon ends the dollar's link to gold. Since 1973 the major currencies have floated, backed by nothing but the issuing state. US prices have risen about eightfold since."
  },
  {
+  "id": "5b1d711fc5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A decision, not a metal"
+ },
+ {
+  "id": "4deae5dcb0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Under Bretton Woods the brake was still gold, but a weak one. Only foreign central banks could swap dollars for gold at $35 an ounce, and by 1964 they already held more dollars than the United States had gold. In 1971 that last link went."
+ },
+ {
+  "id": "6fc7488608",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Since then no metal stands behind any major currency. Most money is bank deposits, created when banks lend. What limits it is the need to lend at a profit and within the rules, and above all the central bank's interest rate, set today to keep inflation near 2% a year."
+ },
+ {
+  "id": "1281dc17e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The result: from 1960 to 2026 the amount of money in the United States grew about 75-fold, output about sevenfold and prices about elevenfold. Since 1946 American prices have fallen over a whole year only three times: in 1949, 1955 and 2009."
+ },
+ {
+  "id": "dd811c7651",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chart, 1960 to 2026, on a scale where each gridline is ten times the one below. US money grows about 75 times, prices about 11 times and output about 7 times."
+ },
+ {
+  "id": "1e6b650ca3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Often said:</b> Keynes wanted inflation."
+ },
+ {
+  "id": "b2bac86cfa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>What he wrote:</b> in 1923 he called inflation unjust and deflation inexpedient, and asked for money managed to keep prices stable. The steady inflation came from how central banks ran managed money later, above all from 1965 to the early 1980s."
+ },
+ {
+  "id": "edf2b49922",
+  "page": "index.html",
+  "kind": "html",
+  "en": "US money: M2 (Federal Reserve; FRED series M2SL). Prices: consumer price index CPI-U (FRED CPIAUCNS). Output: real GDP (FRED GDPC1). Annual averages, 2026 so far. Money creation: McLeay, Radia and Thomas, \"Money creation in the modern economy\", Bank of England Quarterly Bulletin, 2014 Q1. Bretton Woods: Federal Reserve History; Bordo, \"The Operation and Demise of the Bretton Woods System\" (2017). Keynes: <i>A Tract on Monetary Reform</i> (1923)."
+ },
+ {
   "id": "20c7132b51",
   "page": "index.html",
   "kind": "html",
@@ -1466,6 +1562,48 @@
   "page": "index.html",
   "kind": "html",
   "en": "Hayek's money would not have been perfectly steady. It holds its value against raw materials, and since the 1950s everyday shopping, with rents and services in it, has grown dearer than raw materials. So it tends to drift down slowly, and it swings when commodities boom or slump: counted from 1976 it would have stood at $101 in 1980 and at $68 in 2002. Those swings are why the choice of basket matters so much, the point Hayek made in 1943 and Nash took up later."
+ },
+ {
+  "id": "1ea0ab97af",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How much money people want to hold"
+ },
+ {
+  "id": "4ac50c3ef3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's ducat would have nothing behind it: no store of goods, and no right to swap it for any. The issuer promises only that a basket of raw materials keeps the same price in ducats, and keeps the promise by changing how many ducats are out: lending more, or buying ducats back."
+ },
+ {
+  "id": "c3b33cdfbc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "So the amount is not fixed. It grows when people want to hold more ducats, as they do in a growing economy, and shrinks when they want fewer. What stops an issuer from overdoing it is competition: a ducat that loses value against the basket loses its users to a rival."
+ },
+ {
+  "id": "9cdb27a702",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Illustration. Over 30 years the number of ducats rises with demand, dips in a slump and rises again. The price of the basket in ducats stays level throughout."
+ },
+ {
+  "id": "c9b7bee142",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Often read:</b> Hayek's money is backed by goods, so an economy that produced nothing would have no money."
+ },
+ {
+  "id": "7e182db5be",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>What he wrote:</b> in 1976 the ducat is backed by nothing, and Hayek judged competition a stronger discipline than any promise to redeem it in commodities. Backing belongs to his 1943 plan, in which new money would be issued only against warehouse receipts for a fixed bundle of raw materials. Even there, only new money had goods set against it, not the money already in circulation."
+ },
+ {
+  "id": "acd5f4fbcc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek, <i>Denationalisation of Money</i> (1976; third edition 1990), chapters VIII, XI, XIV and XVII; Hayek, \"A Commodity Reserve Currency\", <i>Economic Journal</i>, 1943. The chart is an illustration of the rule, not data."
  },
  {
   "id": "4b446a47da",
@@ -1836,6 +1974,48 @@
   "page": "index.html",
   "kind": "html",
   "en": "Nash called the realistic path \"asymptotically ideal money\". Savers and traders move toward currencies that hold value. Governments that want their currency used must compete on quality. He saw central banks' inflation targets as a first step, and expected the target to creep toward zero."
+ },
+ {
+  "id": "355d12b027",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The value, not the amount"
+ },
+ {
+  "id": "19fb5628c3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash set no limit on how much money exists. The issuer would supply as much or as little as it takes to keep the money's value steady against the ICPI."
+ },
+ {
+  "id": "c0456cf9f8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "His asymptote is in the inflation rate. Targets of about 2% a year were for him a first step. Competition between currencies and public pressure would push them down, step by step, toward zero, so prices would keep rising, but more slowly each decade, until they settle."
+ },
+ {
+  "id": "07bb93ae2f",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Illustration over 60 years. With inflation fixed at 2% a year, prices more than triple. With a target that keeps falling toward zero, prices rise by about a third and then level off. With zero inflation from the start, they stay flat."
+ },
+ {
+  "id": "723df4422e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Often said:</b> Nash, like Bitcoin, wanted a fixed amount of money, and moved from accepting a little inflation to demanding none."
+ },
+ {
+  "id": "76165a244f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>What his texts show:</b> from 2002 to 2008 he proposes no cap on the amount, and calls the ideal rate of inflation zero throughout. He allowed that a perfectly steady, predictable rate would be almost as good for long contracts, and that shop prices could creep up as people grow richer, because his yardstick was commodities, not the cost of living."
+ },
+ {
+  "id": "d4477f6c76",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, \"Ideal Money\", <i>Southern Economic Journal</i> 69(1), 2002; \"Ideal Money and Asymptotically Ideal Money\", lecture 2008, published 2009. The chart is an illustration: on the middle path the target starts at 2% and halves every ten years."
  },
  {
   "id": "7635aaaa49",
@@ -2794,10 +2974,202 @@
   "en": "Nash's word for the goal was <em>asymptotic</em>: money approaching a steady value step by step. Bitcoin has an asymptote too, but in its supply. The number of new coins halves about every four years and the last fraction is due around 2140, while the price is free to go anywhere."
  },
  {
+  "id": "3ce0a0f33b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A schedule written into the software"
+ },
+ {
+  "id": "17ca3627f6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin fixes the amount and nothing else. Each new block of payments pays its miner new coins: 50 at the start, half that after every 210,000 blocks, about every four years. The halvings add up to just under 21 million coins, 20,999,999.9769 to be exact, and the last are due around 2140."
+ },
+ {
+  "id": "f8ceba1abf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Like Nash's inflation rate, the supply approaches its limit by halves. Today about 20.1 million coins exist, 96% of all there will ever be, and the supply grows about 0.8% a year. After the 2028 halving it will grow about 0.4%."
+ },
+ {
+  "id": "aa2b82dace",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chart, 2009 to 2060. The number of bitcoin rises steeply at first, then more slowly after each halving, approaching a dashed line at 21 million. Today about 20.1 million exist."
+ },
+ {
+  "id": "df7f95c4fe",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Often said:</b> Bitcoin has zero inflation."
+ },
+ {
+  "id": "aa0baf193c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>What the sources show:</b> its white paper says it can become \"completely inflation free\" once a set number of coins is in circulation: around 2140, not today. And that means the number of coins. What a bitcoin buys swings widely with its price."
+ },
+ {
+  "id": "2738b48327",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Supply schedule: Bitcoin Core source code (GetBlockSubsidy) and Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (2008), section 6. Coins in existence: Blockchair, December 2026. Dates after April 2024 assume about 144 blocks a day."
+ },
+ {
   "id": "cc992f4a1b",
   "page": "index.html",
   "kind": "html",
   "en": "What the two do share is a rare mix of three subjects: game theory, the economics of money, and cryptography. Nash's interest in the third was unknown until 2012, when the NSA released <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">letters he wrote in 1955</a> proposing a cipher machine and arguing that good codes can be made too costly to break. That idea is the ground modern cryptography, and Bitcoin with it, stands on."
+ },
+ {
+  "id": "9c1d88ef87",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What limits the money: five answers"
+ },
+ {
+  "id": "6798b65ee5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What limits the amount"
+ },
+ {
+  "id": "739227e336",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What is held steady"
+ },
+ {
+  "id": "bfef9b59cd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Prices in practice"
+ },
+ {
+  "id": "9c065f1bbb",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Limit"
+ },
+ {
+  "id": "6108300c64",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The gold in the vaults. Banks could lend beyond it for a while, not for decades."
+ },
+ {
+  "id": "c4ba84dede",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Held steady"
+ },
+ {
+  "id": "2f8ceefd7f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The price of gold"
+ },
+ {
+  "id": "ffa8f30d01",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Prices"
+ },
+ {
+  "id": "5782afaadf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Level over a century, with swings lasting decades: down from 1873 to 1896, up after."
+ },
+ {
+  "id": "3ecab8bfd2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A decision: the central bank's interest rate, aimed at about 2% inflation."
+ },
+ {
+  "id": "41eb5fe713",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nothing physical"
+ },
+ {
+  "id": "545693fc9b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Rising almost every year. US prices fell in only three years since 1946."
+ },
+ {
+  "id": "fc753c28a0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's ducat"
+ },
+ {
+  "id": "2c095232b2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How many ducats people want to hold."
+ },
+ {
+  "id": "bdf5465c50",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The price of a basket of raw materials"
+ },
+ {
+  "id": "bb97b325e9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Never tried. Stable by design."
+ },
+ {
+  "id": "c39a48bc76",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's ideal money"
+ },
+ {
+  "id": "e2f63ecc2f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "No cap: whatever amount keeps the value on the index."
+ },
+ {
+  "id": "713b754970",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The price of the ICPI basket"
+ },
+ {
+  "id": "9b65de0f60",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Never tried. Inflation targets falling toward zero on the way."
+ },
+ {
+  "id": "ace8af0195",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A fixed schedule: just under 21 million coins, the last around 2140."
+ },
+ {
+  "id": "c42c19074b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The number of coins"
+ },
+ {
+  "id": "cfd143cb6e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Swings widely. The amount is fixed, the value is not."
+ },
+ {
+  "id": "c006eace49",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Sources as in each chapter's panel above."
  },
  {
   "id": "95e3018ec5",
@@ -4092,6 +4464,144 @@
   "page": "index.html",
   "kind": "js",
   "en": "Watch the years pass"
+ },
+ {
+  "id": "js.lmGold",
+  "page": "index.html",
+  "kind": "js",
+  "en": "World gold stock"
+ },
+ {
+  "id": "js.lmUKP",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Prices in Britain"
+ },
+ {
+  "id": "js.lm1870",
+  "page": "index.html",
+  "kind": "js",
+  "en": "1870 = 100"
+ },
+ {
+  "id": "js.lmFall",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Prices fall"
+ },
+ {
+  "id": "js.lmNew",
+  "page": "index.html",
+  "kind": "js",
+  "en": "New gold"
+ },
+ {
+  "id": "js.lmTimes",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Times the 1960 level"
+ },
+ {
+  "id": "js.lmM2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Money (M2)"
+ },
+ {
+  "id": "js.lmOut",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Output"
+ },
+ {
+  "id": "js.lmPri",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Prices"
+ },
+ {
+  "id": "js.lm1971",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Gold link ends"
+ },
+ {
+  "id": "js.lmIll",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Illustration"
+ },
+ {
+  "id": "js.lmDuc",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Ducats in circulation"
+ },
+ {
+  "id": "js.lmBas",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Price of the basket"
+ },
+ {
+  "id": "js.lmSlump",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Fewer want ducats"
+ },
+ {
+  "id": "js.lmYrs",
+  "page": "index.html",
+  "kind": "js",
+  "en": "years"
+ },
+ {
+  "id": "js.lmStart",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Start = 100"
+ },
+ {
+  "id": "js.lmN2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Inflation stays at 2%"
+ },
+ {
+  "id": "js.lmNf",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Target falls toward zero"
+ },
+ {
+  "id": "js.lmN0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Zero from the start"
+ },
+ {
+  "id": "js.lmBtc",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Bitcoin in existence, millions"
+ },
+ {
+  "id": "js.lmCap",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Limit: just under 21 million"
+ },
+ {
+  "id": "js.lmNow",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Today: 20.1 million"
+ },
+ {
+  "id": "js.lmLast",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Last coins about 2140"
  },
  {
   "id": "b7bd4cde0b",
