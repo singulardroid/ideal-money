@@ -4375,10 +4375,10 @@
   "en": "Consider an enciphering process with a finite \"key\", operating on binary messages. Specifically, we can assume the process described by a function"
  },
  {
-  "id": "d75c901f67",
+  "id": "ba1d6f911b",
   "page": "letters.html",
   "kind": "html",
-  "en": "y<sub>i</sub> = F(&alpha;<sub>1</sub>, &alpha;<sub>2</sub>, &hellip; &alpha;<sub>r</sub>; x<sub>i</sub>, x<sub>i&minus;1</sub>, x<sub>i&minus;2</sub>, &hellip; x<sub>i&minus;n</sub>)"
+  "en": "y<sub>i</sub> = F(&alpha;<sub>1</sub>, &alpha;<sub>2</sub>, &hellip; &alpha;<sub>r</sub>; x<sub>i</sub>, x<sub>i-1</sub>, x<sub>i-2</sub>, &hellip; x<sub>i-n</sub>)"
  },
  {
   "id": "13d5b31720",
@@ -4885,10 +4885,10 @@
   "en": "The machine, page 3"
  },
  {
-  "id": "16824afb39",
+  "id": "e902a66cee",
   "page": "letters.html",
   "kind": "html",
-  "en": "So the adder A in the receiver gets: (1) the out-put of A in the transmitter, and (2) the <u>previous</u> input from P<sub>(trans.)</sub> to A<sub>(trans)</sub>. Now since binary addition is the same as binary subtraction (i.e. + &amp; &minus; mod 2 are the same) the output of A<sub>(receiv.)</sub> will be the previous input to A<sub>(trans.)</sub> from the input to the transmitter, i.e., it will be the clear or unciphered message."
+  "en": "So the adder A in the receiver gets: (1) the out-put of A in the transmitter, and (2) the <u>previous</u> input from P<sub>(trans.)</sub> to A<sub>(trans)</sub>. Now since binary addition is the same as binary subtraction (i.e. + &amp; - mod 2 are the same) the output of A<sub>(receiv.)</sub> will be the previous input to A<sub>(trans.)</sub> from the input to the transmitter, i.e., it will be the clear or unciphered message."
  },
  {
   "id": "49a20235a7",
@@ -4897,10 +4897,10 @@
   "en": "The permuter, P, and \"decider\", D, work as follows, illustrated by example:"
  },
  {
-  "id": "f4400f880f",
+  "id": "33c1055b4b",
   "page": "letters.html",
   "kind": "html",
-  "en": "[Drawing: D feeds the first of seven storage circles inside a dashed outline marked P. Red and blue arrows join the circles, each arrow carrying a small box marked + or &minus;. A key beside D reads &ldquo;0 blue perm., 1 red perm.&rdquo; Two arrows leave the outline to the right, marked &ldquo;out&rdquo;]"
+  "en": "[Drawing: D feeds the first of seven storage circles inside a dashed outline marked P. Red and blue arrows join the circles, each arrow carrying a small box marked + or -. A key beside D reads &ldquo;0 blue perm., 1 red perm.&rdquo; Two arrows leave the outline to the right, marked &ldquo;out&rdquo;]"
  },
  {
   "id": "f479836891",
@@ -4939,10 +4939,10 @@
   "en": "In addition to moving digits around the permutations can change 1's to 0's and v.v. For example"
  },
  {
-  "id": "977c4d0831",
+  "id": "104ac5efb3",
   "page": "letters.html",
   "kind": "html",
-  "en": "[Drawing: a circle, an arrow carrying a box marked &minus;, a second circle]"
+  "en": "[Drawing: a circle, an arrow carrying a box marked -, a second circle]"
  },
  {
   "id": "b1161f0415",
@@ -4951,10 +4951,10 @@
   "en": "represents a shift of the digit in the left circle to the right with this change"
  },
  {
-  "id": "9c2e7a8edd",
+  "id": "aba24f7c54",
   "page": "letters.html",
   "kind": "html",
-  "en": "[&minus;] &nbsp; 1 &rarr; 0 &nbsp;&nbsp; 0 &rarr; 1<br>(For [+] &nbsp; 1 &rarr; 1 &nbsp;&nbsp; 0 &rarr; 0)"
+  "en": "[-] &nbsp; 1 &rarr; 0 &nbsp;&nbsp; 0 &rarr; 1<br>(For [+] &nbsp; 1 &rarr; 1 &nbsp;&nbsp; 0 &rarr; 0)"
  },
  {
   "id": "a78fea1fed",
