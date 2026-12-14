@@ -1372,6 +1372,102 @@
   "en": "<a href=\"https://mises.org/library/denationalisation-money-argument-refined\"><i>Denationalisation of Money</i></a>. End the state monopoly. Let private issuers compete, each keeping its currency stable against a basket of commodity prices. With free choice, good money drives out bad."
  },
  {
+  "id": "cdb8ead53a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How Hayek's money would work"
+ },
+ {
+  "id": "5c5ba4b1e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Anyone may issue money.</b> A bank puts out notes under its own name. Hayek's example was a Swiss bank issuing \"ducats\"."
+ },
+ {
+  "id": "4a3b2afaf2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Each issuer makes a public promise.</b> Its note will keep buying the same basket of wholesale goods: grain, metals, fuel and other raw materials whose prices are published every day."
+ },
+ {
+  "id": "6e68ac45ef",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>It keeps the promise by controlling how many notes are out.</b> If the basket starts to cost more in its notes, the bank lends less and buys notes back. If the basket costs less, it lends more."
+ },
+ {
+  "id": "d30fc03a6d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Users choose.</b> The rates between the competing monies are public, so people and firms can move to whichever holds its value best. An issuer that prints for its own profit sees its note fall and its customers leave. Competition does the job that no law could make the state do."
+ },
+ {
+  "id": "08fcd9fd17",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What $100 would buy today"
+ },
+ {
+  "id": "7d6531bf21",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Put $100 away and leave it until 2026. The blue line keeps it in dollars. The purple line keeps it in a Hayek money that holds steady against wholesale commodity prices. Both show how much of the original shopping it still buys."
+ },
+ {
+  "id": "a9c2d9a594",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Year the $100 is put away:"
+ },
+ {
+  "id": "a0b8c1eb41",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Watch the years pass"
+ },
+ {
+  "id": "e8ed4a7ca4",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Two lines from the chosen year to 2026. The dollar line falls steadily. The line for Hayek's money wanders around its starting level."
+ },
+ {
+  "id": "f2bbb5e277",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Kept in dollars"
+ },
+ {
+  "id": "48bc9b3f77",
+  "page": "index.html",
+  "kind": "html",
+  "en": "of the $100 of shopping still left"
+ },
+ {
+  "id": "7a219f836c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Kept in Hayek's money"
+ },
+ {
+  "id": "23d45a6d9b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "US data. Wholesale commodity prices: producer price index for all commodities, formerly the wholesale price index (Bureau of Labor Statistics, FRED series PPIACO). Shopping: consumer price index CPI-U (FRED series CPIAUCNS). Annual averages; 2026 averages the months published so far. Hayek's money is modelled as a unit whose dollar price moves exactly with the commodity index. That assumes its issuer always kept the promise, and that prices would have moved the same way in a world that used it. Neither can be tested."
+ },
+ {
+  "id": "0fe9a4a118",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The gap is large. $100 put away in 1931 now buys about $5 of shopping in dollars and about $103 in Hayek's money. From 1976, the year of his book, the figures are $17 and $79."
+ },
+ {
+  "id": "bf299dedb5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's money would not have been perfectly steady. It holds its value against raw materials, and since the 1950s everyday shopping, with rents and services in it, has grown dearer than raw materials. So it tends to drift down slowly, and it swings when commodities boom or slump: counted from 1976 it would have stood at $101 in 1980 and at $68 in 2002. Those swings are why the choice of basket matters so much, the point Hayek made in 1943 and Nash took up later."
+ },
+ {
   "id": "4b446a47da",
   "page": "index.html",
   "kind": "html",
@@ -1494,12 +1590,6 @@
   "page": "index.html",
   "kind": "html",
   "en": "The <a href=\"https://en.wikipedia.org/wiki/Nash_equilibrium\">Nash equilibrium</a>: in any game there is a set of strategies where no player gains by changing course alone. The same year, the <a href=\"https://en.wikipedia.org/wiki/Nash_bargaining_game\">Nash bargaining solution</a>."
- },
- {
-  "id": "20ea18b789",
-  "page": "index.html",
-  "kind": "html",
-  "en": "<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1630570/national-cryptologic-museum-opens-new-exhibit-on-dr-john-nash/\">Letters to the NSA</a> proposing a cipher machine, and arguing that security should rest on computations too hard to carry out. Declassified in 2012."
  },
  {
   "id": "3a8c0ab1db",
@@ -3971,6 +4061,37 @@
   "page": "index.html",
   "kind": "js",
   "en": "Watch fifty years pass"
+ },
+ {
+  "id": "js.hkD",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Dollar"
+ },
+ {
+  "id": "js.hkH",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Hayek's money"
+ },
+ {
+  "id": "js.hkY",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Shopping the $100 still buys"
+ },
+ {
+  "id": "js.hkRange",
+  "page": "index.html",
+  "kind": "js",
+  "en": "In Hayek's money the $100 would have bought between {lo} ({ylo}) and {hi} ({yhi}) of shopping along the way.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.hkPlay",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Watch the years pass"
  },
  {
   "id": "b7bd4cde0b",
