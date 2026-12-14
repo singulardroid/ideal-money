@@ -3574,10 +3574,22 @@
   "en": "Was Nash Satoshi?"
  },
  {
-  "id": "d68dfd2908",
+  "id": "51e1be36c4",
   "page": "index.html",
   "kind": "html",
-  "en": "I find it hard to say so, and the reason is in the designs. Nash wanted money whose value stays level against an index of real goods, with inflation shrinking towards nothing. Bitcoin does something else. It caps the supply and lets any value at all attach to it, and its own asymptotic process, the slow issue of the last coins, is still running. A man who spent twenty years lecturing on stable value would not, I think, have built money that swings like this."
+  "en": "I find it hard to say so, and the reason is in the designs. Nash's whole proposal was a yardstick made of many goods: an index of internationally traded commodities, chosen so that their separate swings cancel out. He wanted a basket rather than gold because any single good drifts with its own supply and cost. Bitcoin has no yardstick at all. It fixes the number of coins and lets the value go wherever demand takes it."
+ },
+ {
+  "id": "eafe2ec68e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin is often said to be backed by energy. It is not. Energy is what it costs to produce new coins, and that cost follows the price, not the other way round. When the price rises, more mining machines switch on; when it falls, they switch off and the network makes mining easier, so blocks keep coming. Nothing ties one bitcoin to a kilowatt-hour, or to any other good."
+ },
+ {
+  "id": "b6169adc3a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "So Bitcoin is not one good standing in for many. It stands for none. A man who spent sixteen years lecturing that money must hold its value against a wide range of real goods would not, I think, have built money that measures itself against nothing and swings like this. That is a reason for doubt, not a proof: Satoshi's stated aim was payments that need no trusted bank, not stable value, and people do build tools for purposes other than their own ideal."
  },
  {
   "id": "372d41e584",
