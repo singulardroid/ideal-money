@@ -69,7 +69,7 @@ html.motion .ill text,html.motion .ill .f{opacity:var(--t,0)}
 html.motion .ill.art text{opacity:1}
 html.motion .ill.art .s{opacity:clamp(0,calc(var(--t,0)*2.4 - var(--i,0)*.6),1)}
 @media(max-width:699px){html.motion .stick>p.fine:last-child{display:none}html.motion .hero .lede{font-size:1.05rem}}
-/* bicycle and piano */
+/* bicycle and house */
 .bsvg{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;max-width:520px}
 .bsvg text{fill:var(--ink);stroke:none;font-family:var(--display);font-style:italic;font-size:15px;text-anchor:middle}
 .bsvg #bx3 text{font-style:normal;font-weight:700;font-size:17px}
@@ -503,25 +503,24 @@ html.motion .bar.then{transition:none}
   
  </div>
  <div class="layer" id="barter">
-  <svg class="bsvg" id="bsvg" viewBox="0 0 360 200" role="img" aria-label="A bicycle on the left and a grand piano on the right, with a coin passing between them">
+  <svg class="bsvg" id="bsvg" viewBox="0 0 360 200" role="img" aria-label="A bicycle on the left and a house on the right, with a coin passing between them">
    <g id="bx1">
     <circle class="d" pathLength="1" cx="42" cy="142" r="26"/><circle class="d" pathLength="1" cx="112" cy="142" r="26"/>
     <path class="d" pathLength="1" d="M42 142L72 100H100L112 142M72 100L88 142H42M100 100l-6-16h14M72 100l-5-13h-11"/>
-    <path class="d" pathLength="1" d="M226 100H326C344 100 352 106 352 114V122H226Z"/>
-    <path class="d" pathLength="1" d="M232 98L344 50L348 57L240 102"/>
-    <path class="d" pathLength="1" d="M318 100V64"/>
-    <path class="d" pathLength="1" d="M240 100L248 84"/>
-    <path class="d" pathLength="1" d="M208 104H226V116H208Z"/>
-    <path class="d" pathLength="1" d="M213 104V110M218 104V110M223 104V110"/>
-    <path class="d" pathLength="1" d="M236 122V176M340 122V176M230 176H242M334 176H346"/>
-    <path class="d" pathLength="1" d="M276 122L279 160M286 122L283 160M272 162H290"/>
+    <path class="d" pathLength="1" d="M222 176H354"/>
+    <path class="d" pathLength="1" d="M226 110L288 56L350 110"/>
+    <path class="d" pathLength="1" d="M318 82V62H332V94"/>
+    <path class="d" pathLength="1" d="M238 100V176H338V100"/>
+    <path class="d" pathLength="1" d="M276 176V138H300V176"/>
+    <path class="d" pathLength="1" d="M248 120H268V140H248ZM258 120V140M248 130H268"/>
+    <path class="d" pathLength="1" d="M308 120H328V140H308ZM318 120V140M308 130H328"/>
    </g>
-   <g id="bx2"><path d="M288 50V184" stroke-dasharray="6 7"/><text x="288" y="40">half a piano?</text></g>
+   <g id="bx2"><path d="M288 50V184" stroke-dasharray="6 7"/><text x="288" y="40">half a house?</text></g>
    <g id="bx3" stroke="#A87B1E"><circle cx="180" cy="130" r="19" fill="#F6F9F6"/><path d="M148 130H158m-10 0l6-5m-6 5l6 5M202 130H214m0 0l-6-5m6 5l-6 5"/><text x="180" y="136" fill="#A87B1E">1</text></g>
   </svg>
   <div class="steps caps">
-   <p class="layer cap" id="bc1">Start with two people. One owns a bicycle. The other owns a piano. Each would like what the other has.</p>
-   <p class="layer cap" id="bc2">How do they trade? Half a piano for a bicycle makes no sense. Several bicycles for the piano? There is only one. And they may never agree on what either is worth.</p>
+   <p class="layer cap" id="bc1">Start with two people. One owns a bicycle. The other owns a house. Each would like what the other has.</p>
+   <p class="layer cap" id="bc2">How do they trade? Half a house for a bicycle makes no sense, and a whole house for one bicycle is a terrible deal. And they may never agree on what either is worth.</p>
    <p class="layer cap" id="bc3">They need an intermediary: something that carries value between them in any amount. That is the first job of money.</p>
   </div>
  </div>
@@ -1020,7 +1019,7 @@ html.motion .bar.then{transition:none}
     hz.setAttribute('viewBox','0 0 '+W+' '+H);
     var share=[0.46,0.22,0.16,0.10,0.06],heads=['Now','Months','Years','Decades','Centuries'],
         subs=[['groceries'],['wages, rent'],['a factory','loan'],['a house'],['a bridge,','a school']];
-    var ex=[{b:0,t:'A bicycle for a piano',fx:0.16,fy:0.22},{b:0,t:'Groceries',fx:0.74,fy:0.10},{b:2,t:'A loan to build a factory',fx:0.66,fy:0.46},{b:3,t:'A house',fx:0.20,fy:0.66},{b:4,t:'A bridge',fx:0.62,fy:0.90}];
+    var ex=[{b:0,t:'A bicycle for a house',fx:0.16,fy:0.22},{b:0,t:'Groceries',fx:0.74,fy:0.10},{b:2,t:'A loan to build a factory',fx:0.66,fy:0.46},{b:3,t:'A house',fx:0.20,fy:0.66},{b:4,t:'A bridge',fx:0.62,fy:0.90}];
     var gs='',gl='',lab='',ax='';hzD=[];
     for(var b=0;b<5;b++){var cnt=Math.round(n*share[b]),cx=L+(b+0.5)*cw;
       for(var j=0;j<cnt;j++){var e=null;ex.forEach(function(x){if(x.b===b&&!x.used&&!e){e=x;x.used=1}});
@@ -1167,7 +1166,7 @@ html.motion .bar.then{transition:none}
     function lay(e,a,sc){e.style.opacity=a;e.style.visibility=a<=0?'hidden':'visible';e.style.transform=sc}
     var f=1-st(p,0.03,0.06);lay(fw,f,'translateY('+(-(1-f)*50)+'px)');
     var tin=st(p,0.05,0.10),tout=st(p,0.15,0.20);lay(hT,tin*(1-tout),'scale('+(0.9+0.1*tin+tout*0.9)+')');
-    /* bicycle and piano: the barter problem, then the intermediary */
+    /* bicycle and house: the barter problem, then the intermediary */
     var bin=st(p,0.19,0.23),bout=st(p,0.50,0.54);lay(bar,bin*(1-bout),'translateY('+((1-bin)*40-bout*50)+'px)');
     bsvg.style.setProperty('--t',st(p,0.21,0.28));
     var s2=st(p,0.30,0.33),s3=st(p,0.40,0.43);
