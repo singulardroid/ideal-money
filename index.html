@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What is money? From Newton's gold to Bitcoin</title>
+<link rel="alternate" hreflang="en" href="https://singulardroid.github.io/ideal-money/">
+<link rel="alternate" hreflang="ru" href="https://singulardroid.github.io/ideal-money/ru/">
+<link rel="alternate" hreflang="zh" href="https://singulardroid.github.io/ideal-money/zh/">
+<link rel="alternate" hreflang="ar" href="https://singulardroid.github.io/ideal-money/ar/">
 <meta name="description" content="A visual history of ideas about what money is: Newton's gold standard, Keynes, Hayek, John Nash's Ideal Money, and Bitcoin.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -190,7 +194,7 @@ h1,h2,.yrs,.fw blockquote{font-variation-settings:"opsz" 28}
 .pg i{display:block;height:100%;width:0;background:var(--c,var(--ink))}
 .today .pg{display:block;height:5px;margin-top:8px;background:var(--line);max-width:130px}
 .rt{display:block;font-size:.8rem;color:var(--soft);margin-top:2px}
-.gb.done .rt::after,.today.done .rt::after{content:" \2713 read"}
+.gb.done .rt::after,.today.done .rt::after{content:" \2713 " var(--t-read)}
 #cp{position:fixed;left:0;right:0;top:0;height:5px;z-index:6;pointer-events:none}
 #cp i{display:block;height:100%;width:0;background:var(--ink)}
 #cpl{position:fixed;top:12px;right:12px;z-index:6;font-size:.8rem;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px;display:none;pointer-events:none}
@@ -293,7 +297,7 @@ html:not(.motion) .epi.fw{padding:0}
 .pin2 .tr.coin{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22none%22 stroke=%22%23B9C7C1%22 stroke-width=%221.3%22 stroke-dasharray=%223 2.5%22%3E%3Crect x=%225%22 y=%2222%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%2215.5%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%229%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3C/g%3E%3C/svg%3E");background-size:10% 100%}.pin2 .tr.coin .fill{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22%23E2AE3A%22 stroke=%22%237A5A14%22 stroke-width=%221.3%22%3E%3Crect x=%225%22 y=%2222%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%2215.5%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%229%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3C/g%3E%3C/svg%3E");background-size:10% 100%}
 .pin2 .tr.apple{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 10c-3-3-11-2-11 7 0 7 5 13 8 13 1.5 0 2-1 3-1s1.5 1 3 1c3 0 8-6 8-13 0-9-8-10-11-7z%22 fill=%22none%22 stroke=%22%23B9C7C1%22 stroke-width=%221.5%22 stroke-dasharray=%223 2.5%22/%3E%3C/svg%3E");background-size:12.5% 100%}.pin2 .tr.apple .fill{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 10c-3-3-11-2-11 7 0 7 5 13 8 13 1.5 0 2-1 3-1s1.5 1 3 1c3 0 8-6 8-13 0-9-8-10-11-7z%22 fill=%22%23C0392B%22/%3E%3Cpath d=%22M16 10c0-3 1-5 3-6.5%22 stroke=%22%235B3A1E%22 stroke-width=%222%22 fill=%22none%22/%3E%3Cpath d=%22M17.5 7c2-2.5 5-2.5 6.5-1.5-1.2 2.3-4.3 3.3-6.5 1.5z%22 fill=%22%233F7D45%22/%3E%3Cpath d=%22M10 15c0-2 1-3.5 2.5-4%22 stroke=%22%23fff%22 stroke-width=%221.6%22 opacity=%22.5%22 fill=%22none%22/%3E%3C/svg%3E");background-size:12.5% 100%}
 .pin2 .tr::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;border-left:2px dashed var(--soft);opacity:.6}
-.pp2 .brow em{line-height:1.2}.pp2 .pinned em::after{content:"held still";display:inline-block;margin:3px 0 0 6px;font-size:.68rem;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 7px}
+.pp2 .brow em{line-height:1.2}.pp2 .pinned em::after{content:var(--t-held);display:inline-block;margin:3px 0 0 6px;font-size:.68rem;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 7px}
 .pp2 p{font-size:.9rem;color:var(--soft);margin:10px 0 0;max-width:none}
 .say2{font-weight:600;margin:16px 0 4px;min-height:3.2em}
 .wfg{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin:14px 0;max-width:420px}
@@ -389,6 +393,12 @@ html.motion #chart{max-height:40svh}
 @media(max-width:1099px){.sign a.ended{display:none}}
 .hint{font-size:.95rem;color:var(--soft);margin-top:26px}
 html:not(.motion) .hint .m{display:none}
+/* language bar */
+.langs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:14px 0 0;position:relative;z-index:5;font-size:.92rem}
+.langs svg{width:20px;height:20px;fill:none;stroke:var(--soft);stroke-width:1.5;margin-right:6px;flex:none}
+.langs a{padding:5px 13px;border-radius:999px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.3}
+.langs a:hover{border-color:var(--ink)}
+.langs a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 /* hero */
 html:not(.motion) .hero{padding:64px 0 30px}
 html.motion .hero .stick{margin-top:0}
@@ -499,7 +509,7 @@ html.motion .bar.then{transition:none}
 </head>
 <body>
 <div id="cp" aria-hidden="true"><i></i></div><div id="cpl" aria-hidden="true"></div>
-<svg id="route" aria-hidden="true"></svg>
+<svg id="route" class="mir" aria-hidden="true"></svg>
 <nav class="sign" aria-label="Follow the lines">
   <span class="t">Follow the lines</span>
   <a href="#gold" data-k="gold" style="--c:var(--gold)"><i></i>Gold standard</a>
@@ -510,6 +520,7 @@ html.motion .bar.then{transition:none}
 </nav>
 
 <div class="wrap">
+<nav class="langs" aria-label="Language" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.6 4.2 5.8 4.2 9.5s-1.4 6.9-4.2 9.5c-2.8-2.6-4.2-5.8-4.2-9.5s1.4-6.9 4.2-9.5z"/></svg><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="ru/" hreflang="ru" lang="ru">Русский</a><a href="zh/" hreflang="zh" lang="zh">中文</a><a href="ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a></nav>
 <header class="hero scene" id="top" style="--len:920vh"><div class="pin">
  <div class="layer fw" id="fw">
   <blockquote>I never paid much attention to money. Looking at the next ten years, I can no longer ignore it. So first, a baseline: where our ideas about money came from.</blockquote>
@@ -521,7 +532,7 @@ html.motion .bar.then{transition:none}
   
  </div>
  <div class="layer" id="barter">
-  <svg class="bsvg" id="bsvg" viewBox="0 0 360 200" role="img" aria-label="A bicycle on the left and a house on the right, with a coin passing between them">
+  <svg class="bsvg mir" id="bsvg" viewBox="0 0 360 200" role="img" aria-label="A bicycle on the left and a house on the right, with a coin passing between them">
    <g id="bx1">
     <circle class="d" pathLength="1" cx="42" cy="142" r="26"/><circle class="d" pathLength="1" cx="112" cy="142" r="26"/>
     <path class="d" pathLength="1" d="M42 142L72 100H100L112 142M72 100L88 142H42M100 100l-6-16h14M72 100l-5-13h-11"/>
@@ -543,7 +554,7 @@ html.motion .bar.then{transition:none}
   </div>
  </div>
  <div class="layer" id="pre">
-  <svg id="hz" role="img" aria-label="Many transactions sorted by how long the money in them must keep its value. Most are immediate. A few last decades or centuries."></svg>
+  <svg id="hz" class="mir" role="img" aria-label="Many transactions sorted by how long the money in them must keep its value. Most are immediate. A few last decades or centuries."></svg>
   <div class="steps caps">
    <p class="layer cap" id="hc1">Now multiply it. Thousands of exchanges like that happen every hour: groceries, a house, a loan to build a factory, a bridge.</p>
    <p class="layer cap" id="hc2">They differ in many ways. One property stands out: how long the money has to keep its value.</p>
@@ -599,7 +610,7 @@ html.motion .bar.then{transition:none}
   <p class="yrs">1717 to 1914</p>
   <h2>Money was a weight of gold</h2>
   <div class="lead"><p class="sum">Under the gold standard a pound or a dollar was a legal promise to hand over a fixed amount of metal. Governments could not create money faster than they could find gold.</p>
-  <figure class="ill art"><svg viewBox="0 0 360 250" role="img" aria-label="A level balance scale. On one pan, banknotes worth 3 pounds 17 shillings and 10 and a half pence. On the other, one ounce of gold. A tag reads: fixed by law."><circle cx="180" cy="132" r="112" fill="#F6F9F6"/><g class="s" style="--i:0"><path d="M136 228H224L211 211H149Z" fill="#7A5A14"/><rect x="174" y="74" width="12" height="140" rx="3" fill="#7A5A14"/><rect x="54" y="70" width="252" height="9" rx="4.5" fill="#7A5A14"/><circle cx="180" cy="74" r="7" fill="#E9C766"/><path d="M78 79L44 150M78 79L112 150M282 79L248 150M282 79L316 150" stroke="#7A5A14" stroke-width="2" fill="none"/><path d="M34 150H122Q78 182 34 150Z" fill="#C9962B"/><path d="M238 150H326Q282 182 238 150Z" fill="#C9962B"/></g><g class="s" style="--i:1"><rect x="50" y="138" width="58" height="12" rx="2" fill="#CFE0D2" stroke="#4A5C59" stroke-width="1.2"/><rect x="47" y="125" width="58" height="13" rx="2" fill="#DDEADF" stroke="#4A5C59" stroke-width="1.2" transform="rotate(-4 76 131)"/><rect x="51" y="111" width="58" height="14" rx="2" fill="#EEF5EF" stroke="#4A5C59" stroke-width="1.2" transform="rotate(3 80 118)"/><text x="80" y="123" class="k" style="font-size:12px;fill:#4A5C59">&#163;</text><circle cx="106" cy="143" r="7" fill="#D5D9D7" stroke="#4A5C59" stroke-width="1.2"/><circle cx="114" cy="146" r="6" fill="#D5D9D7" stroke="#4A5C59" stroke-width="1.2"/><path d="M252 150L260 126H304L312 150Z" fill="#E9C766" stroke="#A87B1E" stroke-width="1.5"/><path d="M263 131H301" stroke="#FFF4C8" stroke-width="2.5"/><text x="282" y="146" class="k" style="font-size:13px;fill:#7A5A14">Au</text></g><g class="s" style="--i:2"><text x="78" y="200" class="b">&#163;3 17s 10&#189;d</text><text x="282" y="200" class="b">1 ounce of gold</text><rect x="126" y="22" width="108" height="26" rx="13" fill="#A87B1E"/><text x="180" y="39.5" class="w">fixed by law</text></g></svg><figcaption>1717: money becomes a weight. Newton's rate puts gold near &#163;3 17s 10&#189;d an ounce.</figcaption></figure></div>
+  <figure class="ill art"><svg class="mir" viewBox="0 0 360 250" role="img" aria-label="A level balance scale. On one pan, banknotes worth 3 pounds 17 shillings and 10 and a half pence. On the other, one ounce of gold. A tag reads: fixed by law."><circle cx="180" cy="132" r="112" fill="#F6F9F6"/><g class="s" style="--i:0"><path d="M136 228H224L211 211H149Z" fill="#7A5A14"/><rect x="174" y="74" width="12" height="140" rx="3" fill="#7A5A14"/><rect x="54" y="70" width="252" height="9" rx="4.5" fill="#7A5A14"/><circle cx="180" cy="74" r="7" fill="#E9C766"/><path d="M78 79L44 150M78 79L112 150M282 79L248 150M282 79L316 150" stroke="#7A5A14" stroke-width="2" fill="none"/><path d="M34 150H122Q78 182 34 150Z" fill="#C9962B"/><path d="M238 150H326Q282 182 238 150Z" fill="#C9962B"/></g><g class="s" style="--i:1"><rect x="50" y="138" width="58" height="12" rx="2" fill="#CFE0D2" stroke="#4A5C59" stroke-width="1.2"/><rect x="47" y="125" width="58" height="13" rx="2" fill="#DDEADF" stroke="#4A5C59" stroke-width="1.2" transform="rotate(-4 76 131)"/><rect x="51" y="111" width="58" height="14" rx="2" fill="#EEF5EF" stroke="#4A5C59" stroke-width="1.2" transform="rotate(3 80 118)"/><text x="80" y="123" class="k" style="font-size:12px;fill:#4A5C59">&#163;</text><circle cx="106" cy="143" r="7" fill="#D5D9D7" stroke="#4A5C59" stroke-width="1.2"/><circle cx="114" cy="146" r="6" fill="#D5D9D7" stroke="#4A5C59" stroke-width="1.2"/><path d="M252 150L260 126H304L312 150Z" fill="#E9C766" stroke="#A87B1E" stroke-width="1.5"/><path d="M263 131H301" stroke="#FFF4C8" stroke-width="2.5"/><text x="282" y="146" class="k" style="font-size:13px;fill:#7A5A14">Au</text></g><g class="s" style="--i:2"><text x="78" y="200" class="b">&#163;3 17s 10&#189;d</text><text x="282" y="200" class="b">1 ounce of gold</text><rect x="126" y="22" width="108" height="26" rx="13" fill="#A87B1E"/><text x="180" y="39.5" class="w">fixed by law</text></g></svg><figcaption>1717: money becomes a weight. Newton's rate puts gold near &#163;3 17s 10&#189;d an ounce.</figcaption></figure></div>
   <div class="setting"><b>The problem of the day</b><p>In Newton's England two metals served as money, and the official rate between them was wrong. Silver was worth more abroad than at the Mint, so merchants melted coins and shipped them out. The country was running short of the small change it used every day. Settling on one metal was the way out.</p></div>
   <ul class="dates">
     <li><span class="y">1717</span><span>Isaac Newton, Master of the Mint in London, sets the <a href="https://en.wikipedia.org/wiki/Guinea_(coin)">gold guinea</a> at 21 shillings. Britain drifts onto gold, and the price he fixed holds, with wartime breaks, for two centuries. <a href="https://newtonproject.ox.ac.uk/catalogue/record/MINT00322">Read his 1717 report</a>.</span></li>
@@ -636,7 +647,7 @@ html.motion .bar.then{transition:none}
   <p class="yrs">1914 to 1971</p>
   <h2>Keynes and the managed currency</h2>
   <div class="lead"><p class="sum">John Maynard Keynes argued that stable jobs and stable prices at home matter more than a fixed price of gold, and that the state should manage money to get them.</p>
-  <figure class="ill art"><svg viewBox="0 0 360 250" role="img" aria-label="In 1931 the chain between a gold bar and the pound note snaps. The note is wired instead to a control panel, where a dial sets how much money there is, beside meters for jobs and prices."><g class="s" style="--i:0"><path d="M18 50L25 32H61L68 50Z" fill="#E9C766" stroke="#A87B1E" stroke-width="1.5"/><ellipse cx="84" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><ellipse cx="102" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><path d="M109 41H113" stroke="#8C9692" stroke-width="3"/><path d="M131 41H135" stroke="#8C9692" stroke-width="3"/><ellipse cx="146" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><path d="M122 26V33M122 49V56M114 30l3 4M130 30l-3 4M114 52l3-4M130 52l-3-4" stroke="#B93A26" stroke-width="2.2"/><rect x="164" y="24" width="70" height="36" rx="3" fill="#DDEADF" stroke="#4A5C59" stroke-width="1.5"/><circle cx="199" cy="42" r="11" fill="none" stroke="#2B4C7E" stroke-width="1.5"/><text x="199" y="47" class="k" style="font-size:14px;fill:#2B4C7E">&#163;</text><text x="250" y="38" class="st m">1931: the link</text><text x="250" y="54" class="st m">to gold snaps</text></g><g class="s" style="--i:1"><path d="M199 60V92" stroke="#2B4C7E" stroke-width="3"/><rect x="14" y="90" width="332" height="150" rx="14" fill="#2B4C7E"/><path d="M143.6 193.0L137.6 196.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M138.0 172.0L131.0 172.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M143.6 151.0L137.6 147.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M159.0 135.6L155.5 129.6" stroke="#9FB4D3" stroke-width="2.5"/><path d="M180.0 130.0L180.0 123.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M201.0 135.6L204.5 129.6" stroke="#9FB4D3" stroke-width="2.5"/><path d="M216.4 151.0L222.4 147.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M222.0 172.0L229.0 172.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M216.4 193.0L222.4 196.5" stroke="#9FB4D3" stroke-width="2.5"/><circle cx="180" cy="172" r="35" fill="#1E3A63"/><circle cx="180" cy="172" r="27" fill="#E8EEE9"/><path d="M180 172L196.9 157.9" stroke="#2B4C7E" stroke-width="5"/><text x="126" y="222" class="w m2">less</text><text x="234" y="222" class="w m2">more</text><text x="180" y="117" class="w b">how much money</text></g><g class="s" style="--i:2"><path d="M40 170A30 30 0 0 1 100 170Z" fill="#F6F9F6"/><path d="M70 170L87.0 153.0" stroke="#12211F" stroke-width="3"/><circle cx="70" cy="170" r="4" fill="#12211F"/><text x="70" y="192" class="w">jobs</text><path d="M260 170A30 30 0 0 1 320 170Z" fill="#F6F9F6"/><path d="M311.3 153.4A27 27 0 0 1 317 170" stroke="#B93A26" stroke-width="6" fill="none"/><path d="M290 170L303.8 150.3" stroke="#12211F" stroke-width="3"/><circle cx="290" cy="170" r="4" fill="#12211F"/><text x="290" y="192" class="w">prices</text></g></svg><figcaption>1931: money becomes a dial. With gold gone, officials set its value.</figcaption></figure></div>
+  <figure class="ill art"><svg class="mir" viewBox="0 0 360 250" role="img" aria-label="In 1931 the chain between a gold bar and the pound note snaps. The note is wired instead to a control panel, where a dial sets how much money there is, beside meters for jobs and prices."><g class="s" style="--i:0"><path d="M18 50L25 32H61L68 50Z" fill="#E9C766" stroke="#A87B1E" stroke-width="1.5"/><ellipse cx="84" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><ellipse cx="102" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><path d="M109 41H113" stroke="#8C9692" stroke-width="3"/><path d="M131 41H135" stroke="#8C9692" stroke-width="3"/><ellipse cx="146" cy="41" rx="10" ry="5.5" stroke="#8C9692" stroke-width="3" fill="none"/><path d="M122 26V33M122 49V56M114 30l3 4M130 30l-3 4M114 52l3-4M130 52l-3-4" stroke="#B93A26" stroke-width="2.2"/><rect x="164" y="24" width="70" height="36" rx="3" fill="#DDEADF" stroke="#4A5C59" stroke-width="1.5"/><circle cx="199" cy="42" r="11" fill="none" stroke="#2B4C7E" stroke-width="1.5"/><text x="199" y="47" class="k" style="font-size:14px;fill:#2B4C7E">&#163;</text><text x="250" y="38" class="st m">1931: the link</text><text x="250" y="54" class="st m">to gold snaps</text></g><g class="s" style="--i:1"><path d="M199 60V92" stroke="#2B4C7E" stroke-width="3"/><rect x="14" y="90" width="332" height="150" rx="14" fill="#2B4C7E"/><path d="M143.6 193.0L137.6 196.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M138.0 172.0L131.0 172.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M143.6 151.0L137.6 147.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M159.0 135.6L155.5 129.6" stroke="#9FB4D3" stroke-width="2.5"/><path d="M180.0 130.0L180.0 123.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M201.0 135.6L204.5 129.6" stroke="#9FB4D3" stroke-width="2.5"/><path d="M216.4 151.0L222.4 147.5" stroke="#9FB4D3" stroke-width="2.5"/><path d="M222.0 172.0L229.0 172.0" stroke="#9FB4D3" stroke-width="2.5"/><path d="M216.4 193.0L222.4 196.5" stroke="#9FB4D3" stroke-width="2.5"/><circle cx="180" cy="172" r="35" fill="#1E3A63"/><circle cx="180" cy="172" r="27" fill="#E8EEE9"/><path d="M180 172L196.9 157.9" stroke="#2B4C7E" stroke-width="5"/><text x="126" y="222" class="w m2">less</text><text x="234" y="222" class="w m2">more</text><text x="180" y="117" class="w b">how much money</text></g><g class="s" style="--i:2"><path d="M40 170A30 30 0 0 1 100 170Z" fill="#F6F9F6"/><path d="M70 170L87.0 153.0" stroke="#12211F" stroke-width="3"/><circle cx="70" cy="170" r="4" fill="#12211F"/><text x="70" y="192" class="w">jobs</text><path d="M260 170A30 30 0 0 1 320 170Z" fill="#F6F9F6"/><path d="M311.3 153.4A27 27 0 0 1 317 170" stroke="#B93A26" stroke-width="6" fill="none"/><path d="M290 170L303.8 150.3" stroke="#12211F" stroke-width="3"/><circle cx="290" cy="170" r="4" fill="#12211F"/><text x="290" y="192" class="w">prices</text></g></svg><figcaption>1931: money becomes a dial. With gold gone, officials set its value.</figcaption></figure></div>
   <div class="setting"><b>The problem of the day</b><p>Under gold, a country that lost gold had to shrink its money. That meant falling prices, falling wages and lost jobs, and before 1914 governments accepted it. The war broke the rule: no state could pay for it in gold, so all of them suspended payment and printed. When Britain went back to gold at the old rate in 1925, prices and wages had to be forced down by about a tenth. Keynes watched the unemployment that followed and concluded the rule cost more than it was worth.</p></div>
   <p class="note">Keynes did not abolish the gold standard. The war and the Great Depression did. He supplied the argument for not going back.</p>
   <ul class="dates">
@@ -656,7 +667,7 @@ html.motion .bar.then{transition:none}
   <p class="yrs">1931 to 1978</p>
   <h2>Hayek's objection</h2>
   <div class="lead"><p class="sum">Friedrich Hayek, Keynes's great rival, held that governments will always be tempted to inflate, because inflation quietly helps debtors, and the state is the biggest debtor of all.</p>
-  <figure class="ill art"><svg viewBox="0 0 360 250" role="img" aria-label="Three banks each issue their own money. Bank A's note lost half its value, Bank C's jumps around, Bank B's held steady. Most people choose Bank B."><g class="s" style="--i:0"><rect x="14" y="46" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#B9C7C1" stroke-width="1.5"/><path d="M22 46H110Q118 46 118 54V72H14V54Q14 46 22 46Z" fill="#6B3A5B"/><text x="66.0" y="64" class="w">Bank A</text><text x="66.0" y="90" class="m">value of its note</text><path d="M24 148H108" stroke="#B9C7C1" stroke-width="1.5"/><path d="M24 108H108" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M26 108L54 114L80 130L106 142" stroke="#B93A26" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="66.0" y="170" class="b" style="fill:#B93A26">lost half</text><text x="66.0" y="187" class="m">of its value</text><rect x="242" y="46" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#B9C7C1" stroke-width="1.5"/><path d="M250 46H338Q346 46 346 54V72H242V54Q242 46 250 46Z" fill="#6B3A5B"/><text x="294.0" y="64" class="w">Bank C</text><text x="294.0" y="90" class="m">value of its note</text><path d="M252 148H336" stroke="#B9C7C1" stroke-width="1.5"/><path d="M252 108H336" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M254 108L266 102L278 136L292 106L306 144L320 114L334 132" stroke="#D9790B" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="294.0" y="170" class="b" style="fill:#D9790B">jumps around</text><text x="294.0" y="187" class="m">hard to plan</text></g><g class="s" style="--i:1"><rect x="128" y="30" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#6B3A5B" stroke-width="3"/><path d="M136 30H224Q232 30 232 38V56H128V38Q128 30 136 30Z" fill="#6B3A5B"/><text x="180.0" y="48" class="w">Bank B</text><text x="180.0" y="74" class="m">value of its note</text><path d="M138 132H222" stroke="#B9C7C1" stroke-width="1.5"/><path d="M138 92H222" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M140 92L156 90L172 93L188 91L204 93L220 92" stroke="#0F6B62" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="180.0" y="154" class="b" style="fill:#0F6B62">held steady</text><text x="180.0" y="171" class="m">year after year</text><circle cx="226" cy="32" r="13" fill="#0F6B62"/><path d="M220.15 32l4.55 4.55 7.8 -9.1" stroke="#fff" stroke-width="3" fill="none"/></g><g class="s" style="--i:2"><circle cx="66" cy="206" r="6" fill="#4A5C59"/><path d="M57 231Q57 215 66 215Q75 215 75 231Z" fill="#4A5C59"/><circle cx="294" cy="206" r="6" fill="#4A5C59"/><path d="M285 231Q285 215 294 215Q303 215 303 231Z" fill="#4A5C59"/><circle cx="150" cy="206" r="6" fill="#6B3A5B"/><path d="M141 231Q141 215 150 215Q159 215 159 231Z" fill="#6B3A5B"/><circle cx="170" cy="206" r="6" fill="#6B3A5B"/><path d="M161 231Q161 215 170 215Q179 215 179 231Z" fill="#6B3A5B"/><circle cx="190" cy="206" r="6" fill="#6B3A5B"/><path d="M181 231Q181 215 190 215Q199 215 199 231Z" fill="#6B3A5B"/><circle cx="210" cy="206" r="6" fill="#6B3A5B"/><path d="M201 231Q201 215 210 215Q219 215 219 231Z" fill="#6B3A5B"/></g></svg><figcaption>1976: money becomes a product. Issuers compete and users choose.</figcaption></figure></div>
+  <figure class="ill art"><svg class="mir" viewBox="0 0 360 250" role="img" aria-label="Three banks each issue their own money. Bank A's note lost half its value, Bank C's jumps around, Bank B's held steady. Most people choose Bank B."><g class="s" style="--i:0"><rect x="14" y="46" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#B9C7C1" stroke-width="1.5"/><path d="M22 46H110Q118 46 118 54V72H14V54Q14 46 22 46Z" fill="#6B3A5B"/><text x="66.0" y="64" class="w">Bank A</text><text x="66.0" y="90" class="m">value of its note</text><path d="M24 148H108" stroke="#B9C7C1" stroke-width="1.5"/><path d="M24 108H108" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M26 108L54 114L80 130L106 142" stroke="#B93A26" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="66.0" y="170" class="b" style="fill:#B93A26">lost half</text><text x="66.0" y="187" class="m">of its value</text><rect x="242" y="46" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#B9C7C1" stroke-width="1.5"/><path d="M250 46H338Q346 46 346 54V72H242V54Q242 46 250 46Z" fill="#6B3A5B"/><text x="294.0" y="64" class="w">Bank C</text><text x="294.0" y="90" class="m">value of its note</text><path d="M252 148H336" stroke="#B9C7C1" stroke-width="1.5"/><path d="M252 108H336" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M254 108L266 102L278 136L292 106L306 144L320 114L334 132" stroke="#D9790B" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="294.0" y="170" class="b" style="fill:#D9790B">jumps around</text><text x="294.0" y="187" class="m">hard to plan</text></g><g class="s" style="--i:1"><rect x="128" y="30" width="104" height="150" rx="8" fill="#F6F9F6" stroke="#6B3A5B" stroke-width="3"/><path d="M136 30H224Q232 30 232 38V56H128V38Q128 30 136 30Z" fill="#6B3A5B"/><text x="180.0" y="48" class="w">Bank B</text><text x="180.0" y="74" class="m">value of its note</text><path d="M138 132H222" stroke="#B9C7C1" stroke-width="1.5"/><path d="M138 92H222" stroke="#4A5C59" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M140 92L156 90L172 93L188 91L204 93L220 92" stroke="#0F6B62" stroke-width="3" fill="none" stroke-linejoin="round"/><text x="180.0" y="154" class="b" style="fill:#0F6B62">held steady</text><text x="180.0" y="171" class="m">year after year</text><circle cx="226" cy="32" r="13" fill="#0F6B62"/><path d="M220.15 32l4.55 4.55 7.8 -9.1" stroke="#fff" stroke-width="3" fill="none"/></g><g class="s" style="--i:2"><circle cx="66" cy="206" r="6" fill="#4A5C59"/><path d="M57 231Q57 215 66 215Q75 215 75 231Z" fill="#4A5C59"/><circle cx="294" cy="206" r="6" fill="#4A5C59"/><path d="M285 231Q285 215 294 215Q303 215 303 231Z" fill="#4A5C59"/><circle cx="150" cy="206" r="6" fill="#6B3A5B"/><path d="M141 231Q141 215 150 215Q159 215 159 231Z" fill="#6B3A5B"/><circle cx="170" cy="206" r="6" fill="#6B3A5B"/><path d="M161 231Q161 215 170 215Q179 215 179 231Z" fill="#6B3A5B"/><circle cx="190" cy="206" r="6" fill="#6B3A5B"/><path d="M181 231Q181 215 190 215Q199 215 199 231Z" fill="#6B3A5B"/><circle cx="210" cy="206" r="6" fill="#6B3A5B"/><path d="M201 231Q201 215 210 215Q219 215 219 231Z" fill="#6B3A5B"/></g></svg><figcaption>1976: money becomes a product. Issuers compete and users choose.</figcaption></figure></div>
   <div class="setting"><b>The problem of the day</b><p>Hayek had seen the opposite failure. In Vienna after the war the government printed money to pay its bills, and within two years the savings of a lifetime bought almost nothing. For him the danger was never too little money. It was a state with no limit on creating it.</p></div>
   <ul class="dates">
     <li><span class="y">1931</span><span><a href="https://en.wikipedia.org/wiki/Prices_and_Production"><i>Prices and Production</i></a>. Cheap central-bank credit distorts investment and causes the boom and the bust.</span></li>
@@ -728,7 +739,7 @@ html.motion .bar.then{transition:none}
         <div class="layer" id="cc2"><h3>Together they steady</h3><p>Average goods that do not move together and most of the jumps cancel. Smooth what is left, as Nash proposed, and one calm line remains.</p></div>
         <div class="layer" id="cc3"><h3>That line is the ICPI</h3><p>It becomes the unit. Money is held to it, and the price of everything else is measured against it.</p></div>
       </div>
-      <svg id="chart" viewBox="0 0 640 280" role="img" aria-label="Illustrative chart: eight commodity prices each swinging widely, and their smoothed average, the ICPI, running almost flat through the middle."></svg>
+      <svg id="chart" class="mir" viewBox="0 0 640 280" role="img" aria-label="Illustrative chart: eight commodity prices each swinging widely, and their smoothed average, the ICPI, running almost flat through the middle."></svg>
       <p class="fine">Illustration with made-up numbers, not market data.</p>
     </div>
   </div></div></div>
@@ -754,7 +765,7 @@ html.motion .bar.then{transition:none}
   <p>A basket spreads that risk over many goods, but only if the goods are unrelated. Coffee and cocoa both travel by ship, so when shipping gets dearer both rise together and the index jumps with them. The more independent the parts, the more their ups and downs cancel out.</p>
   <figure>
     <h3>Why the parts of an index should be unrelated</h3>
-    <svg id="corr" role="img" aria-label="Two illustrative baskets. In the first, three prices that share a common cost move together and the index swings. In the second, three unrelated prices offset each other and the index stays nearly flat."></svg>
+    <svg id="corr" class="mir" role="img" aria-label="Two illustrative baskets. In the first, three prices that share a common cost move together and the index swings. In the second, three unrelated prices offset each other and the index stays nearly flat."></svg>
     <figcaption>Illustration with made-up numbers. Thin lines are three prices in a basket, the thick line is their average. Nash asked for goods with stable, easily measured prices and proposed smoothing. Choosing parts that do not move together is this page's extension of his idea, borrowed from how investors spread risk.</figcaption>
   </figure>
   <div class="two">
@@ -790,7 +801,7 @@ html.motion .bar.then{transition:none}
   <p class="yrs">2008 to now</p>
   <h2>Bitcoin</h2>
   <div class="lead"><p class="sum">On 31 October 2008, in the middle of the banking crisis, someone using the name Satoshi Nakamoto posted a nine-page paper: <a href="https://bitcoin.org/bitcoin.pdf">"Bitcoin: A Peer-to-Peer Electronic Cash System"</a>.</p>
-  <figure class="ill art"><svg viewBox="0 0 360 250" role="img" aria-label="Three ledger pages, blocks 41 to 43, each listing payments. Each block ends with a seal code, and the next block begins by repeating that code, which links them in a chain."><g class="s" style="--i:0"><rect x="8" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M15 30H101Q108 30 108 37V56H8V37Q8 30 15 30Z" fill="#D9790B"/><text x="58.0" y="48" class="w">Block 41</text><rect x="16" y="64" width="84" height="18" rx="9" fill="#8C9692"/><text x="58.0" y="77" class="w mono">after 19c2</text><text x="18" y="104" class="st m" style="fill:#12211F">Ann &#8594; Bob 0.5</text><text x="18" y="121" class="st m" style="fill:#12211F">Cy &#8594; Dee 1.2</text><text x="18" y="138" class="st m" style="fill:#12211F">Eve &#8594; Fay 0.1</text><path d="M18 147H98" stroke="#B9C7C1" stroke-width="1"/><rect x="16" y="154" width="84" height="22" rx="4" fill="#0F6B62"/><text x="58.0" y="169" class="w mono">seal 7f3a</text></g><g class="s" style="--i:1"><ellipse cx="114" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><ellipse cx="124" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><rect x="130" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M137 30H223Q230 30 230 37V56H130V37Q130 30 137 30Z" fill="#D9790B"/><text x="180.0" y="48" class="w">Block 42</text><rect x="138" y="64" width="84" height="18" rx="9" fill="#0F6B62"/><text x="180.0" y="77" class="w mono">after 7f3a</text><text x="140" y="104" class="st m" style="fill:#12211F">Bob &#8594; Gil 0.2</text><text x="140" y="121" class="st m" style="fill:#12211F">Dee &#8594; Ann 0.7</text><text x="140" y="138" class="st m" style="fill:#12211F">Hal &#8594; Cy 2.0</text><path d="M140 147H220" stroke="#B9C7C1" stroke-width="1"/><rect x="138" y="154" width="84" height="22" rx="4" fill="#2B4C7E"/><text x="180.0" y="169" class="w mono">seal b81e</text></g><g class="s" style="--i:2"><ellipse cx="236" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><ellipse cx="246" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><rect x="252" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M259 30H345Q352 30 352 37V56H252V37Q252 30 259 30Z" fill="#D9790B"/><text x="302.0" y="48" class="w">Block 43</text><rect x="260" y="64" width="84" height="18" rx="9" fill="#2B4C7E"/><text x="302.0" y="77" class="w mono">after b81e</text><text x="262" y="104" class="st m" style="fill:#12211F">Fay &#8594; Ivy 0.3</text><text x="262" y="121" class="st m" style="fill:#12211F">Gil &#8594; Eve 0.1</text><text x="262" y="138" class="st m" style="fill:#12211F">Ann &#8594; Jo 0.4</text><path d="M262 147H342" stroke="#B9C7C1" stroke-width="1"/><rect x="260" y="154" width="84" height="22" rx="4" fill="#6B3A5B"/><text x="302.0" y="169" class="w mono">seal 4d07</text><text x="180" y="216" class="m">Each block repeats the seal of the one before.</text><text x="180" y="233" class="m">Change an old entry and the seals stop matching.</text></g></svg><figcaption>2009: money becomes a ledger. Each block locks the one before it.</figcaption></figure></div>
+  <figure class="ill art"><svg class="mir" viewBox="0 0 360 250" role="img" aria-label="Three ledger pages, blocks 41 to 43, each listing payments. Each block ends with a seal code, and the next block begins by repeating that code, which links them in a chain."><g class="s" style="--i:0"><rect x="8" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M15 30H101Q108 30 108 37V56H8V37Q8 30 15 30Z" fill="#D9790B"/><text x="58.0" y="48" class="w">Block 41</text><rect x="16" y="64" width="84" height="18" rx="9" fill="#8C9692"/><text x="58.0" y="77" class="w mono">after 19c2</text><text x="18" y="104" class="st m" style="fill:#12211F">Ann &#8594; Bob 0.5</text><text x="18" y="121" class="st m" style="fill:#12211F">Cy &#8594; Dee 1.2</text><text x="18" y="138" class="st m" style="fill:#12211F">Eve &#8594; Fay 0.1</text><path d="M18 147H98" stroke="#B9C7C1" stroke-width="1"/><rect x="16" y="154" width="84" height="22" rx="4" fill="#0F6B62"/><text x="58.0" y="169" class="w mono">seal 7f3a</text></g><g class="s" style="--i:1"><ellipse cx="114" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><ellipse cx="124" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><rect x="130" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M137 30H223Q230 30 230 37V56H130V37Q130 30 137 30Z" fill="#D9790B"/><text x="180.0" y="48" class="w">Block 42</text><rect x="138" y="64" width="84" height="18" rx="9" fill="#0F6B62"/><text x="180.0" y="77" class="w mono">after 7f3a</text><text x="140" y="104" class="st m" style="fill:#12211F">Bob &#8594; Gil 0.2</text><text x="140" y="121" class="st m" style="fill:#12211F">Dee &#8594; Ann 0.7</text><text x="140" y="138" class="st m" style="fill:#12211F">Hal &#8594; Cy 2.0</text><path d="M140 147H220" stroke="#B9C7C1" stroke-width="1"/><rect x="138" y="154" width="84" height="22" rx="4" fill="#2B4C7E"/><text x="180.0" y="169" class="w mono">seal b81e</text></g><g class="s" style="--i:2"><ellipse cx="236" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><ellipse cx="246" cy="108" rx="7" ry="4.5" stroke="#4A5C59" stroke-width="2.5" fill="none"/><rect x="252" y="30" width="100" height="156" rx="7" fill="#F6F9F6" stroke="#D9790B" stroke-width="2"/><path d="M259 30H345Q352 30 352 37V56H252V37Q252 30 259 30Z" fill="#D9790B"/><text x="302.0" y="48" class="w">Block 43</text><rect x="260" y="64" width="84" height="18" rx="9" fill="#2B4C7E"/><text x="302.0" y="77" class="w mono">after b81e</text><text x="262" y="104" class="st m" style="fill:#12211F">Fay &#8594; Ivy 0.3</text><text x="262" y="121" class="st m" style="fill:#12211F">Gil &#8594; Eve 0.1</text><text x="262" y="138" class="st m" style="fill:#12211F">Ann &#8594; Jo 0.4</text><path d="M262 147H342" stroke="#B9C7C1" stroke-width="1"/><rect x="260" y="154" width="84" height="22" rx="4" fill="#6B3A5B"/><text x="302.0" y="169" class="w mono">seal 4d07</text><text x="180" y="216" class="m">Each block repeats the seal of the one before.</text><text x="180" y="233" class="m">Change an old entry and the seals stop matching.</text></g></svg><figcaption>2009: money becomes a ledger. Each block locks the one before it.</figcaption></figure></div>
   <div class="setting"><b>The problem of the day</b><p>In 2008 banks trusted to hold other people's money failed, and were rescued with newly created money. Decades of work on digital cash had stalled on one point: every design still needed a trusted company in the middle. Satoshi's paper removed it.</p></div>
   <p>It described money with no issuer. A network of computers keeps a shared ledger, new coins appear on a schedule fixed in code, and the total can never pass 21 million. The first block, mined on 3 January 2009, carries a newspaper headline about a second bailout for banks.</p>
 
@@ -975,6 +986,188 @@ html.motion .bar.then{transition:none}
 </footer>
 </div>
 
+<script id="i18n" type="application/json">
+{
+ "lang": "en",
+ "cpm": 1000,
+ "say0": "Today: 400 coins, 100 pizzas. Scroll, or move the sliders.",
+ "sayNoInfl": "With no inflation, the 400 coins still buy 100 pizzas after {y}.",
+ "sayInfl": "After {y} at {r}% inflation, the same 400 coins buy {n}.",
+ "years": {
+  "one": "# year",
+  "other": "# years"
+ },
+ "pizzas": {
+  "one": "# pizza",
+  "other": "# pizzas"
+ },
+ "icpiNames": [
+  "Copper",
+  "Nickel",
+  "Silver",
+  "Tungsten",
+  "Platinum",
+  "Crude oil",
+  "Shipping",
+  "Gold"
+ ],
+ "icpiStart": "start",
+ "icpiTime": "Time →",
+ "icpiY": "Price, against its starting level",
+ "icpiLabel": "ICPI: the average, smoothed",
+ "hzHeads": [
+  "Now",
+  "Months",
+  "Years",
+  "Decades",
+  "Centuries"
+ ],
+ "hzSubs": [
+  [
+   "groceries"
+  ],
+  [
+   "wages, rent"
+  ],
+  [
+   "a factory",
+   "loan"
+  ],
+  [
+   "a house"
+  ],
+  [
+   "a bridge,",
+   "a school"
+  ]
+ ],
+ "hzEx": [
+  "A bicycle for a house",
+  "Groceries",
+  "A loan to build a factory",
+  "A house",
+  "A bridge"
+ ],
+ "hzQ": "How long must the money keep its value?",
+ "moreTiles": "More to the right",
+ "prevTiles": "Previous tiles",
+ "nextTiles": "Next tiles",
+ "corrTitles": [
+  "Related: coffee, cocoa, shipping",
+  "Unrelated parts"
+ ],
+ "corrNotes": [
+  "The index swings with the shared cost",
+  "The swings largely cancel"
+ ],
+ "chapters": [
+  "Newton and gold",
+  "Keynes",
+  "Hayek",
+  "Nash",
+  "Satoshi and Bitcoin",
+  "Today"
+ ],
+ "readMin": "about {n} min",
+ "readPct": "{c}, {p}% read",
+ "read": "read",
+ "held": "held still",
+ "btcAria": "Bitcoin price in US dollars, weekly, 2012 to December 2026",
+ "btcLowest": "Lowest {v}",
+ "btcRecord": "Record {v}",
+ "btcEvents": [
+  "Mt. Gox exchange collapses",
+  "FTX exchange collapses",
+  "US approves bitcoin funds"
+ ],
+ "btcNow": "Now",
+ "btcLog": "Growth scale: each line up is ten times the one below, so every boom and crash shows at its true proportion.",
+ "btcLin": "Dollar scale: equal steps in dollars. The early years flatten to nothing, which is why the growth scale is the default.",
+ "dm0": "Demand is at its starting level. Both moneys are worth 100.",
+ "dmUp": "Demand is up {p}%. Under Nash the issuer creates {p}% more money and the value stays at 100. Bitcoin cannot create coins, so its value rises {p}%.",
+ "dmDown": "Demand is down {p}%. Under Nash the issuer withdraws {p}% of the money and the value stays at 100. Bitcoin cannot withdraw coins, so its value falls {p}%.",
+ "dmPlay": "Play a boom and a bust",
+ "stop": "Stop",
+ "wf": {
+  "age": {
+   "key": "<b>6.8 million coins</b>, about a third of all there will ever be, have not moved in five years or more.",
+   "cap": "Coin ages from the Glassnode supply-by-age record for October 2026, when 20.1 million coins had been mined. The darkest group includes the coins usually counted as lost, estimated at 3 to 4 million, and Satoshi's. Tap a row to pick out its dots.",
+   "rows": [
+    [
+     "Not moved in 10 years or more",
+     "3.6 million",
+     "Includes Satoshi's 1.1 million and most lost coins"
+    ],
+    [
+     "Not moved in 5 to 10 years",
+     "3.2 million",
+     "Long-held, or lost"
+    ],
+    [
+     "Moved in the last 5 years",
+     "13.3 million",
+     "Includes coins bought and locked away by funds and companies"
+    ],
+    [
+     "Not yet mined",
+     "0.9 million",
+     "Released slowly until about 2140"
+    ]
+   ]
+  },
+  "who": {
+   "key": "Individuals hold about <b>two thirds</b>. Companies, funds and governments together hold about a sixth.",
+   "cap": "Ownership estimates from River for 1 December 2026. The last group is what remains of 21 million after the four named groups. Tap a row to pick out its dots.",
+   "rows": [
+    [
+     "Individuals",
+     "13.8 million",
+     "About two thirds of all the coins there will ever be"
+    ],
+    [
+     "Businesses",
+     "1.7 million",
+     "Up about 275,000 in a year. One firm, Strategy, holds about 853,000"
+    ],
+    [
+     "Funds and ETFs",
+     "1.5 million",
+     "Largest is BlackRock's fund, about 710,000"
+    ],
+    [
+     "Governments",
+     "0.5 million",
+     "Mostly seized coins. The United States holds the most"
+    ],
+    [
+     "Lost, Satoshi's, or not yet mined",
+     "about 3.5 million",
+     "Out of reach of the market"
+    ]
+   ]
+  }
+ },
+ "figure": "Figure {n}",
+ "figSep": " | ",
+ "figEnd": ". ",
+ "jStill": "Still buys everything it did, and a little more.",
+ "jLost": "Lost {p}% of what it could buy.",
+ "jMost": "Most of it gone: {p}% of what it could buy.",
+ "jPlay": "Watch fifty years pass"
+}
+</script>
+<script>
+/* text and direction helpers shared by the scripts below */
+var TR=JSON.parse(document.getElementById('i18n').textContent),RTL=document.documentElement.dir==='rtl';
+function fm(s,o){return s.replace(/\{(\w+)\}/g,function(_,k){return o[k]})}
+function pl(n,f){var c='other';try{c=new Intl.PluralRules(TR.lang).select(n)}catch(e){}return (f[c]||f.other).replace('#',n)}
+/* in right-to-left pages the charts are mirrored and CSS flips each label back; a label written in a
+   right-to-left script reads from its anchor the other way, so swap start and end to keep it in place */
+var RTLCH=/[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
+function rtlText(svg){if(!RTL||!svg)return;[].forEach.call(svg.querySelectorAll('text'),function(t){if(t.getAttribute('data-r')||!RTLCH.test(t.textContent))return;t.setAttribute('data-r','1');var a=getComputedStyle(t).textAnchor;t.style.direction='rtl';if(a==='start')t.style.textAnchor='end';else if(a==='end')t.style.textAnchor='start'})}
+document.documentElement.style.setProperty('--t-held',JSON.stringify(TR.held));
+document.documentElement.style.setProperty('--t-read',JSON.stringify(TR.read));
+</script>
 <script>
 (function(){
   var root=document.documentElement;
@@ -993,10 +1186,10 @@ html.motion .bar.then{transition:none}
     $('rateo').textContent=r+'%';$('yrso').textContent=y;
     rate.style.setProperty('--p',(r*10)+'%');yrs.style.setProperty('--p',y+'%');
     pz.forEach(function(e,i){e.classList.toggle('off',i>=n)});
-    var yy=y+(y===1?' year':' years');
-    $('say').textContent=y===0?'Today: 400 coins, 100 pizzas. Scroll, or move the sliders.'
-      :r===0?'With no inflation, the 400 coins still buy 100 pizzas after '+yy+'.'
-      :'After '+yy+' at '+r+'% inflation, the same 400 coins buy '+n+(n===1?' pizza.':' pizzas.');
+    var yy=pl(y,TR.years);
+    $('say').textContent=y===0?TR.say0
+      :r===0?fm(TR.sayNoInfl,{y:yy})
+      :fm(TR.sayInfl,{y:yy,r:r,n:pl(n,TR.pizzas)});
   }
   rate.addEventListener('input',upd);yrs.addEventListener('input',upd);upd();
 
@@ -1005,7 +1198,7 @@ html.motion .bar.then{transition:none}
   var gSer=null,gNames=null,cc=[$('cc1'),$('cc2'),$('cc3')];
   function drawChart(){
     var s=5;function rnd(){s=(s*16807)%2147483647;return s/2147483647-0.5}
-    var names=['Copper','Nickel','Silver','Tungsten','Platinum','Crude oil','Shipping','Gold'],
+    var names=TR.icpiNames,
         cols=['#B5651D','#6B3A5B','#7A8B99','#2B4C7E','#8C7A3B','#3D3D3D','#D9790B','#A87B1E'];
     var n=110,K=names.length,ser=[],mean=[],icpi=[],i,j,k;
     for(k=0;k<K;k++){var a=[],v=rnd()*30;for(i=0;i<n;i++){v=v*0.9+rnd()*24;a.push(100+v)}ser.push(a)}
@@ -1024,17 +1217,20 @@ html.motion .bar.then{transition:none}
     for(k=1;k<K;k++)if(ends[k].y<ends[k-1].y+gap)ends[k].y=ends[k-1].y+gap;
     var over=ends[K-1].y-(H-B-2);if(over>0)ends.forEach(function(e){e.y-=over});
     ends.forEach(function(e){nm+='<text x="'+(W-R+8)+'" y="'+(e.y+4).toFixed(1)+'" font-size="'+(wide?12.5:11)+'" font-weight="600" fill="'+cols[e.k]+'">'+names[e.k]+'</text>'});
-    var grid='';[[150,'+50%'],[100,'start'],[50,'-50%']].forEach(function(g){var y=Y(g[0]).toFixed(1);
+    var grid='';[[150,'+50%'],[100,TR.icpiStart],[50,'-50%']].forEach(function(g){var y=Y(g[0]).toFixed(1);
       grid+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="#B9C7C1" stroke-dasharray="'+(g[0]==100?'':'3 4')+'"/><text x="'+(L-6)+'" y="'+(+y+4)+'" text-anchor="end" font-size="11" fill="#4A5C59">'+g[1]+'</text>'});
     var yI=Y(icpi[n-1]);
     svg.innerHTML='<defs>'+defs+'</defs>'+
-      grid+'<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="#B9C7C1"/><text x="'+L+'" y="'+(H-7)+'" font-size="12" fill="#4A5C59">Time \u2192</text><text x="'+L+'" y="'+(T+2)+'" font-size="11" fill="#4A5C59" dy="-2">Price, against its starting level</text>'+
+      grid+'<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="#B9C7C1"/><text x="'+L+'" y="'+(H-7)+'" font-size="12" fill="#4A5C59">'+TR.icpiTime+'</text><text x="'+L+'" y="'+(T+2)+'" font-size="11" fill="#4A5C59" dy="-2">'+TR.icpiY+'</text>'+
       '<g id="gser"'+(motion?'':' opacity="0.28"')+'>'+lines+'</g><g id="gnames"'+(motion?'':' opacity="0"')+'>'+nm+'</g>'+
       '<g id="clab"><rect x="'+L+'" y="'+(Y(100)-13)+'" width="'+(W-L-R)+'" height="26" fill="#0F6B62" opacity="0.10"/></g>'+
       '<polyline clip-path="url(#cc'+K+')" points="'+pts(icpi)+'" fill="none" stroke="#0F6B62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>'+
-      '<g id="clab2"><rect x="'+(L+6)+'" y="'+(yI-38)+'" width="'+(wide?218:196)+'" height="22" rx="11" fill="#0F6B62"/><text x="'+(L+16)+'" y="'+(yI-23)+'" font-size="'+(wide?13:12)+'" font-weight="700" fill="#fff">ICPI: the average, smoothed</text></g>';
+      '<g id="clab2"><rect x="'+(L+6)+'" y="'+(yI-38)+'" width="'+(wide?218:196)+'" height="22" rx="11" fill="#0F6B62"/><text x="'+(L+16)+'" y="'+(yI-23)+'" font-size="'+(wide?13:12)+'" font-weight="700" fill="#fff">'+TR.icpiLabel+'</text></g>';
     clips=[].slice.call(svg.querySelectorAll('clipPath rect'));labs=[svg.querySelector('#clab'),svg.querySelector('#clab2')];
     gSer=svg.querySelector('#gser');gNames=svg.querySelector('#gnames');
+    /* size the label pill to its text, whatever the language */
+    var pt=svg.querySelector('#clab2 text'),pr=svg.querySelector('#clab2 rect'),pw=0;try{pw=pt.getComputedTextLength()}catch(e){}if(pw>0)pr.setAttribute('width',(pw+20).toFixed(1));
+    rtlText(svg);
   }
   drawChart();
 
@@ -1045,9 +1241,8 @@ html.motion .bar.then{transition:none}
     var wide=hz.clientWidth>=560,W=wide?720:360,H=wide?330:372,n=wide?170:100,k=wide?7:4,sp=wide?11:10,r=wide?3.6:3.2;
     var L=10,cw=(W-20)/5,base=H-(wide?58:70),s=11;function rnd(){s=(s*16807)%2147483647;return s/2147483647}
     hz.setAttribute('viewBox','0 0 '+W+' '+H);
-    var share=[0.46,0.22,0.16,0.10,0.06],heads=['Now','Months','Years','Decades','Centuries'],
-        subs=[['groceries'],['wages, rent'],['a factory','loan'],['a house'],['a bridge,','a school']];
-    var ex=[{b:0,t:'A bicycle for a house',fx:0.16,fy:0.22},{b:0,t:'Groceries',fx:0.74,fy:0.10},{b:2,t:'A loan to build a factory',fx:0.66,fy:0.46},{b:3,t:'A house',fx:0.20,fy:0.66},{b:4,t:'A bridge',fx:0.62,fy:0.90}];
+    var share=[0.46,0.22,0.16,0.10,0.06],heads=TR.hzHeads,subs=TR.hzSubs;
+    var ex=[{b:0,t:TR.hzEx[0],fx:0.16,fy:0.22},{b:0,t:TR.hzEx[1],fx:0.74,fy:0.10},{b:2,t:TR.hzEx[2],fx:0.66,fy:0.46},{b:3,t:TR.hzEx[3],fx:0.20,fy:0.66},{b:4,t:TR.hzEx[4],fx:0.62,fy:0.90}];
     var gs='',gl='',lab='',ax='';hzD=[];
     for(var b=0;b<5;b++){var cnt=Math.round(n*share[b]),cx=L+(b+0.5)*cw;
       for(var j=0;j<cnt;j++){var e=null;ex.forEach(function(x){if(x.b===b&&!x.used&&!e){e=x;x.used=1}});
@@ -1063,11 +1258,12 @@ html.motion .bar.then{transition:none}
     hz.innerHTML='<g id="hzs" fill="#12211F" opacity="0.4">'+gs+'</g><g id="hzl" fill="#12211F" opacity="0.4">'+gl+'</g>'+
       '<g id="hzt" font-size="13" font-weight="500" fill="#12211F" stroke="#E8EEE9" stroke-width="4" paint-order="stroke" stroke-linejoin="round">'+lab+'</g>'+
       '<g id="hza" font-size="13" fill="#4A5C59" text-anchor="middle" opacity="0"><line x1="'+L+'" y1="'+base+'" x2="'+(W-L)+'" y2="'+base+'" stroke="#B9C7C1"/>'+
-      '<text x="'+(W/2)+'" y="'+(base-162)+'" font-style="italic" font-size="'+(wide?15:13)+'" fill="#12211F">How long must the money keep its value?</text>'+ax+'</g>';
+      '<text x="'+(W/2)+'" y="'+(base-162)+'" font-style="italic" font-size="'+(wide?15:13)+'" fill="#12211F">'+TR.hzQ+'</text>'+ax+'</g>';
     hzG={s:hz.querySelector('#hzs'),l:hz.querySelector('#hzl'),t:hz.querySelector('#hzt'),a:hz.querySelector('#hza')};
     var cs=hz.querySelectorAll('#hzs circle'),cl2=hz.querySelectorAll('#hzl circle'),a=0,b2=0;
     hzD.forEach(function(d){d.el=d.long?cl2[b2++]:cs[a++]});
     hzLast=-1;if(!motion)hzSet(1,1);
+    rtlText(hz);
   }
   function hzSet(t,hi){
     var key=t+'|'+hi;if(key===hzLast||!hzG.s)return;hzLast=key;
@@ -1084,11 +1280,12 @@ html.motion .bar.then{transition:none}
   var chev=function(d){return '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="'+d+'"/></svg>'};
   [].forEach.call(document.querySelectorAll('.lpanel'),function(pn){
     var tl=pn.querySelector('.tiles'),nav=document.createElement('div');nav.className='tnav';
-    nav.innerHTML='<span>More to the right</span><button type="button" aria-label="Previous tiles">'+chev('M10 3L5 8l5 5')+'</button><button type="button" aria-label="Next tiles">'+chev('M6 3l5 5-5 5')+'</button>';
+    nav.innerHTML='<span>'+TR.moreTiles+'</span><button type="button" aria-label="'+TR.prevTiles+'">'+chev('M10 3L5 8l5 5')+'</button><button type="button" aria-label="'+TR.nextTiles+'">'+chev('M6 3l5 5-5 5')+'</button>';
     pn.appendChild(nav);var bs=nav.querySelectorAll('button');
-    function st(){var max=tl.scrollWidth-tl.clientWidth-2;bs[0].disabled=tl.scrollLeft<=2;bs[1].disabled=tl.scrollLeft>=max;tl.classList.toggle('more',tl.scrollLeft<max);nav.firstChild.style.visibility=tl.scrollLeft<max?'visible':'hidden'}
-    bs[0].addEventListener('click',function(){tl.scrollBy({left:-444,behavior:'smooth'})});
-    bs[1].addEventListener('click',function(){tl.scrollBy({left:444,behavior:'smooth'})});
+    function st(){var max=tl.scrollWidth-tl.clientWidth-2,x=Math.abs(tl.scrollLeft);bs[0].disabled=x<=2;bs[1].disabled=x>=max;tl.classList.toggle('more',x<max);nav.firstChild.style.visibility=x<max?'visible':'hidden'}
+    var dx=RTL?-444:444;
+    bs[0].addEventListener('click',function(){tl.scrollBy({left:-dx,behavior:'smooth'})});
+    bs[1].addEventListener('click',function(){tl.scrollBy({left:dx,behavior:'smooth'})});
     tl.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);pn._st=st;
   });
   if(lrows[0])openLife(lrows[0],true);
@@ -1100,7 +1297,7 @@ html.motion .bar.then{transition:none}
     function walk(k,d){var a=[],v=0;for(var i=0;i<n;i++){v=v*(d||0.86)+rnd()*k;a.push(v)}return a}
     var common=walk(26),sets=[[],[]],cols=['#6B3A5B','#A87B1E','#2B4C7E'],i,j;
     for(j=0;j<3;j++){var own=walk(9),ind=walk(34,0.62);sets[0].push(common.map(function(c,i){return c*0.95+own[i]}));sets[1].push(ind)}
-    var titles=['Related: coffee, cocoa, shipping','Unrelated parts'],out='';
+    var titles=TR.corrTitles,out='';
     sets.forEach(function(set,pi){var ox=wide?pi*(pw+40):10,oy=wide?0:pi*215,mid=oy+34+ph/2;
       function X(i){return ox+i*pw/(n-1)}function Y(v){return mid-v*1.15}
       var avg=set[0].map(function(_,i){return(set[0][i]+set[1][i]+set[2][i])/3});
@@ -1109,9 +1306,9 @@ html.motion .bar.then{transition:none}
       set.forEach(function(a,k){out+='<polyline fill="none" stroke="'+cols[k]+'" stroke-width="1.3" opacity="0.75" points="'+a.map(function(v,i){return X(i).toFixed(1)+','+Y(v).toFixed(1)}).join(' ')+'"/>'});
       out+='<polyline fill="none" stroke="#0F6B62" stroke-width="4" stroke-linejoin="round" points="'+avg.map(function(v,i){return X(i).toFixed(1)+','+Y(v).toFixed(1)}).join(' ')+'"/>';
       var sd=Math.sqrt(avg.reduce(function(t,v){return t+v*v},0)/n);
-      out+='<text x="'+ox+'" y="'+(oy+34+ph+4)+'" font-size="'+(wide?12.5:15)+'" fill="#4A5C59">'+(pi===0?'The index swings with the shared cost':'The swings largely cancel')+'</text>';
+      out+='<text x="'+ox+'" y="'+(oy+34+ph+4)+'" font-size="'+(wide?12.5:15)+'" fill="#4A5C59">'+TR.corrNotes[pi]+'</text>';
     });
-    sv.setAttribute('viewBox','0 0 '+W+' '+H);sv.innerHTML=out;
+    sv.setAttribute('viewBox','0 0 '+W+' '+H);sv.innerHTML=out;rtlText(sv);
   }
   drawCorr();
 
@@ -1149,19 +1346,20 @@ html.motion .bar.then{transition:none}
   }
 
   /* ---------- chapter progress ---------- */
-  var GR=[{id:'gold',n:'Newton and gold',c:COL.gold,secs:['gold']},{id:'keynes',n:'Keynes',c:COL.keynes,secs:['keynes']},{id:'hayek',n:'Hayek',c:COL.hayek,secs:['hayek']},
-          {id:'nash',n:'Nash',c:COL.nash,secs:['nash','ideal','close']},{id:'bitcoin',n:'Satoshi and Bitcoin',c:COL.btc,secs:['bitcoin']},{id:'now',n:'Today',c:INK,secs:['now']}];
+  var GR=[{id:'gold',n:TR.chapters[0],c:COL.gold,secs:['gold']},{id:'keynes',n:TR.chapters[1],c:COL.keynes,secs:['keynes']},{id:'hayek',n:TR.chapters[2],c:COL.hayek,secs:['hayek']},
+          {id:'nash',n:TR.chapters[3],c:COL.nash,secs:['nash','ideal','close']},{id:'bitcoin',n:TR.chapters[4],c:COL.btc,secs:['bitcoin']},{id:'now',n:TR.chapters[5],c:INK,secs:['now']}];
   var roadEls=[].slice.call(document.querySelectorAll('.gantt>a:not(.nc)')),cp=$('cp').firstChild,cpl=$('cpl');
   GR.forEach(function(g,i){g.el=roadEls[i];g.bar=g.el.querySelector('.pg i');g.max=0;
-    var w=0;g.secs.forEach(function(id){w+=$(id).textContent.trim().split(/\s+/).length});
-    var rt=document.createElement('small');rt.className='rt';rt.textContent='about '+Math.max(1,Math.round(w/200))+' min';
+    /* reading time from the length of the text, so it works for languages written without spaces */
+    var w=0;g.secs.forEach(function(id){w+=$(id).textContent.replace(/\s+/g,' ').trim().length});
+    var rt=document.createElement('small');rt.className='rt';rt.textContent=fm(TR.readMin,{n:Math.max(1,Math.round(w/TR.cpm))});
     (g.el.querySelector('span:last-of-type')||g.el).appendChild(rt);if(g.id==='now')g.el.insertBefore(rt,g.el.querySelector('.pg'))});
   function groupBounds(){GR.forEach(function(g,i){g.a=$(g.id).getBoundingClientRect().top+scrollY;});
     GR.forEach(function(g,i){g.b=i<GR.length-1?GR[i+1].a:document.querySelector('footer').getBoundingClientRect().top+scrollY})}
   function chapterProgress(vh){var y=scrollY+vh*0.5,cur=null;
     GR.forEach(function(g){var p=cl((y-g.a)/(g.b-g.a-vh*0.3));if(p>g.max){g.max=p;g.bar.style.width=(p*100)+'%';if(p>=0.98)g.el.classList.add('done')}
       if(y>=g.a&&y<g.b)cur={g:g,p:p}});
-    if(cur){cp.style.width=(cur.p*100)+'%';cp.style.background=cur.g.c;cpl.style.display='block';cpl.textContent=cur.g.n+', '+Math.round(cur.p*100)+'% read'}
+    if(cur){cp.style.width=(cur.p*100)+'%';cp.style.background=cur.g.c;cpl.style.display='block';cpl.textContent=fm(TR.readPct,{c:cur.g.n,p:Math.round(cur.p*100)})}
     else{cp.style.width='0';cpl.style.display='none'}}
 
   /* ---------- scroll-linked elements ---------- */
@@ -1173,7 +1371,8 @@ html.motion .bar.then{transition:none}
   var zoom=[].slice.call(document.querySelectorAll('.ch>.yrs'));
   var rise=[].slice.call(document.querySelectorAll('.ch>h2,.gantt>a'));
   var evs=[].slice.call(document.querySelectorAll('.ev'));
-  var dots=[].slice.call(document.querySelectorAll('.spec .trk i')).map(function(e){return{e:e,v:parseFloat(e.style.left)}});
+  var SIDE=RTL?'right':'left';
+  var dots=[].slice.call(document.querySelectorAll('.spec .trk i')).map(function(e){return{e:e,v:parseFloat(e.style[SIDE])}});
   var bars=[].slice.call(document.querySelectorAll('.price .b,.life .bar')).map(function(e){return{e:e,v:parseFloat(e.style.width)}});
   function prog(el,vh){var r=el.getBoundingClientRect();return cl(-r.top/(r.height-vh))}
   function seen(el,vh,span){var r=el.getBoundingClientRect();if(r.top>vh*1.1||r.bottom<-vh*0.1)return r.top>vh?0:1;return ease(cl((vh*0.96-r.top)/(vh*(span||0.4))))}
@@ -1224,8 +1423,8 @@ html.motion .bar.then{transition:none}
     draws.forEach(function(e){var r=e.getBoundingClientRect();e.style.setProperty('--t',cl((vh*0.9-r.top)/(vh*0.32)))});
     usdR.forEach(function(e){e.style.setProperty('--g',seen(e,vh,0.35))});
     var wideEv=innerWidth>=820;
-    evs.forEach(function(e){var t=seen(e,vh,0.3),d=(1-t)*(e.classList.contains('n')?-46:46);e.style.opacity=t;e.style.transform=wideEv?'translateX('+d+'px)':'translateY('+((1-t)*24)+'px)'});
-    dots.forEach(function(d){var t=seen(d.e.parentNode,vh,0.45);d.e.style.left=(d.v*t)+'%'});
+    evs.forEach(function(e){var t=seen(e,vh,0.3),d=(1-t)*(e.classList.contains('n')?-46:46)*(RTL?-1:1);e.style.opacity=t;e.style.transform=wideEv?'translateX('+d+'px)':'translateY('+((1-t)*24)+'px)'});
+    dots.forEach(function(d){var t=seen(d.e.parentNode,vh,0.45);d.e.style[SIDE]=(d.v*t)+'%'});
     bars.forEach(function(b){var t=seen(b.e.parentNode,vh,0.5);b.e.style.width=(b.v*t)+'%'});
   }
   var ticking=false,lastP=-1;
@@ -1236,6 +1435,7 @@ html.motion .bar.then{transition:none}
   addEventListener('load',rebuild);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rebuild);
   if(window.ResizeObserver){var lastH=0;new ResizeObserver(function(){var h=document.body.scrollHeight;if(Math.abs(h-lastH)>4){lastH=h;buildRoute();req()}}).observe(document.body)}
+  [].forEach.call(document.querySelectorAll('svg.mir'),rtlText);
   buildRoute();frame();
 })();
 </script>
@@ -1255,7 +1455,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
     function X(d){return ml+(d-x0)/(x1-x0)*pw}
     var lo=Math.log10(3),hi=Math.log10(250000),top=140000;
     function Y(v){return mode=='log'?mt+(1-(Math.log10(v)-lo)/(hi-lo))*ph:mt+(1-v/top)*ph}
-    var s=el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,role:'img','aria-label':'Bitcoin price in US dollars, weekly, 2012 to December 2026'});
+    var s=el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,role:'img','class':'mir','aria-label':TR.btcAria});
     var ticks=mode=='log'?[10,100,1000,10000,100000]:[25000,50000,75000,100000,125000];
     ticks.forEach(function(t){var y=Y(t);
       s.appendChild(el('line',{x1:ml,x2:ml+pw,y1:y,y2:y,class:'g'}));
@@ -1277,7 +1477,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
       var x=X(m[0]),y=Y(m[1]),t=m[2]=='t',last=i>=7;
       s.appendChild(el('circle',{cx:x,cy:y,r:4,class:'pt'}));
       if(small) return;
-      var lab=(i==0?(small?'':'Lowest '):i==7?(small?'':'Record '):'')+money(m[1]);
+      var lab=i==0?fm(TR.btcLowest,{v:money(m[1])}):i==7?fm(TR.btcRecord,{v:money(m[1])}):money(m[1]);
       s.appendChild(el('text',{x:x+(i==0?8:last?-7:0),y:y+(i==0?4:last?(t?-9:17):(t?-10:18)),class:'lb','text-anchor':i==0?'start':last?'end':'middle'},lab));});
     /* events that moved the price, and the four halvings */
     function dt(y,m,d){return Date.UTC(y,m-1,d)/864e5}
@@ -1286,7 +1486,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
       s.appendChild(el('text',{x:x,y:mt+ph-18,class:'hvt','text-anchor':'middle'},'\u00bd'));});
     /* labels go where the line is not: low on the growth scale, high on the dollar scale */
     var lg=mode=='log';
-    if(!small)[[dt(2014,2,28),'Mt. Gox exchange collapses',0,0],[dt(2022,11,11),'FTX exchange collapses',0,lg?0:1],[dt(2024,1,10),'US approves bitcoin funds',1,1]].forEach(function(e){
+    if(!small)[[dt(2014,2,28),TR.btcEvents[0],0,0],[dt(2022,11,11),TR.btcEvents[1],0,lg?0:1],[dt(2024,1,10),TR.btcEvents[2],1,1]].forEach(function(e){
       var x=X(e[0]),y=lg?mt+ph-40-e[2]*18:mt+12+e[2]*ph*0.22,left=e[3];
       s.appendChild(el('line',{x1:x,x2:x,y1:mt,y2:mt+ph,class:'bev'}));
       s.appendChild(el('circle',{cx:x,cy:y,r:3,class:'bevd'}));
@@ -1294,15 +1494,15 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
     var nx=X(B.last),ny=Y(B.now);
     s.appendChild(el('circle',{cx:nx,cy:ny,r:9,class:'halo'}));
     s.appendChild(el('circle',{cx:nx,cy:ny,r:5,class:'now'}));
-    s.appendChild(el('text',{x:nx+12,y:ny-3,class:'lb nowt'},'Now'));
+    s.appendChild(el('text',{x:nx+12,y:ny-3,class:'lb nowt'},TR.btcNow));
     s.appendChild(el('text',{x:nx+12,y:ny+13,class:'lb nowt'},money(B.now)));
-    host.innerHTML='';host.appendChild(s);
+    host.innerHTML='';host.appendChild(s);rtlText(s);
     if(shown||reduce) host.classList.add('in');
   }
   var btns=[].slice.call(document.querySelectorAll('.btcmode button'));
   btns.forEach(function(b){b.addEventListener('click',function(){mode=b.getAttribute('data-m');
     btns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});
-    document.getElementById('btcnote').textContent=mode=='log'?'Growth scale: each line up is ten times the one below, so every boom and crash shows at its true proportion.':'Dollar scale: equal steps in dollars. The early years flatten to nothing, which is why the growth scale is the default.';
+    document.getElementById('btcnote').textContent=mode=='log'?TR.btcLog:TR.btcLin;
     draw();});});
   draw();
   var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(draw,150)});
@@ -1317,26 +1517,26 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
   function g(i){return document.getElementById(i)}
   function set(d){
     /* each row is a strip of pictures; show the share of the strip that matches the number */
-    function w(id,v){g(id).style.clipPath='inset(0 '+(100-Math.min(100,v/2)).toFixed(1)+'% 0 0)'}
+    function w(id,v){var c=(100-Math.min(100,v/2)).toFixed(1)+'%';g(id).style.clipPath=RTL?'inset(0 0 0 '+c+')':'inset(0 '+c+' 0 0)'}
     w('dmP',d); g('dmPv').textContent=Math.round(d);
     w('pnS',d); g('pnSv').textContent=Math.round(d);
     w('pnV',100); g('pnVv').textContent='100';
     w('pbS',100); g('pbSv').textContent='100';
     w('pbV',d); g('pbVv').textContent=Math.round(d);
     var p=Math.round(d-100),say;
-    if(p===0) say='Demand is at its starting level. Both moneys are worth 100.';
-    else if(p>0) say='Demand is up '+p+'%. Under Nash the issuer creates '+p+'% more money and the value stays at 100. Bitcoin cannot create coins, so its value rises '+p+'%.';
-    else say='Demand is down '+(-p)+'%. Under Nash the issuer withdraws '+(-p)+'% of the money and the value stays at 100. Bitcoin cannot withdraw coins, so its value falls '+(-p)+'%.';
+    if(p===0) say=TR.dm0;
+    else if(p>0) say=fm(TR.dmUp,{p:p});
+    else say=fm(TR.dmDown,{p:-p});
     g('dmsay').textContent=say;
   }
   dm.addEventListener('input',function(){stop();set(+dm.value)});
   var raf=0,btn=g('dmplay');
-  function stop(){if(raf){cancelAnimationFrame(raf);raf=0;btn.textContent='Play a boom and a bust'}}
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0;btn.textContent=TR.dmPlay}}
   btn.addEventListener('click',function(){
     if(raf){stop();return}
-    var t0=performance.now(),D=7000;btn.textContent='Stop';
+    var t0=performance.now(),D=7000;btn.textContent=TR.stop;
     (function step(t){var k=(t-t0)/D;
-      if(k>=1){dm.value=100;set(100);raf=0;btn.textContent='Play a boom and a bust';return}
+      if(k>=1){dm.value=100;set(100);raf=0;btn.textContent=TR.dmPlay;return}
       var d=k<.4?100+95*Math.sin(k/.4*Math.PI/2):k<.75?195-140*((k-.4)/.35):55+45*((k-.75)/.25);
       dm.value=d;set(d);raf=requestAnimationFrame(step)})(t0);
   });
@@ -1346,18 +1546,9 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
 <script>
 (function(){
   var g=document.getElementById('wfg'); if(!g) return;
-  var V={
-   age:{key:'<b>6.8 million coins</b>, about a third of all there will ever be, have not moved in five years or more.',cap:'Coin ages from the Glassnode supply-by-age record for October 2026, when 20.1 million coins had been mined. The darkest group includes the coins usually counted as lost, estimated at 3 to 4 million, and Satoshi\'s. Tap a row to pick out its dots.',
-    rows:[['Not moved in 10 years or more','3.6 million',36,'#12211F','Includes Satoshi\'s 1.1 million and most lost coins'],
-          ['Not moved in 5 to 10 years','3.2 million',32,'#6F7F7B','Long-held, or lost'],
-          ['Moved in the last 5 years','13.3 million',133,'#D9790B','Includes coins bought and locked away by funds and companies'],
-          ['Not yet mined','0.9 million',9,'','Released slowly until about 2140']]},
-   who:{key:'Individuals hold about <b>two thirds</b>. Companies, funds and governments together hold about a sixth.',cap:'Ownership estimates from River for 1 December 2026. The last group is what remains of 21 million after the four named groups. Tap a row to pick out its dots.',
-    rows:[['Individuals','13.8 million',138,'#D9790B','About two thirds of all the coins there will ever be'],
-          ['Businesses','1.7 million',17,'#0F6B62','Up about 275,000 in a year. One firm, Strategy, holds about 853,000'],
-          ['Funds and ETFs','1.5 million',15,'#2B4C7E','Largest is BlackRock\'s fund, about 710,000'],
-          ['Governments','0.5 million',5,'#6B3A5B','Mostly seized coins. The United States holds the most'],
-          ['Lost, Satoshi\'s, or not yet mined','about 3.5 million',35,'','Out of reach of the market']]}};
+  /* counts (in units of 100,000 coins) and colours; the words come from TR.wf */
+  var N={age:[[36,'#12211F'],[32,'#6F7F7B'],[133,'#D9790B'],[9,'']],who:[[138,'#D9790B'],[17,'#0F6B62'],[15,'#2B4C7E'],[5,'#6B3A5B'],[35,'']]};
+  var V={};for(var vk in N)V[vk]={key:TR.wf[vk].key,cap:TR.wf[vk].cap,rows:N[vk].map(function(n,i){var w=TR.wf[vk].rows[i];return [w[0],w[1],n[0],n[1],w[2]]})};
   var cells=[];for(var i=0;i<210;i++){var c=document.createElement('i');g.appendChild(c);cells.push(c)}
   var L=document.getElementById('wfl'),cap=document.getElementById('wfc'),view='age',pick=-1;
   function render(){
@@ -1378,7 +1569,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
 <script>
 /* number the figures, as in a book */
 (function(){var n=0;[].forEach.call(document.querySelectorAll('figure'),function(f){var c=f.querySelector('figcaption');if(!c)return;n++;f.id=f.id||('fig'+n);
-  var h=f.querySelector('h3'),b=document.createElement('span');b.className='fign';var ht=h?h.textContent.trim():'';b.textContent='Figure '+n+(ht?' | '+ht+(/[?!.]$/.test(ht)?' ':'. '):'. ');c.insertBefore(b,c.firstChild)})})();
+  var h=f.querySelector('h3'),b=document.createElement('span');b.className='fign';var ht=h?h.textContent.trim():'';b.textContent=fm(TR.figure,{n:n})+(ht?TR.figSep+ht+(/[?!.\u061F\u3002\uFF1F\uFF01]$/.test(ht)?' ':TR.figEnd):TR.figEnd);c.insertBefore(b,c.firstChild)})})();
 </script>
 <script>
 (function(){
@@ -1397,16 +1588,16 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
       /* bags empty from the last one back, each from the top down */
       j.fs.forEach(function(f,i){var k=Math.max(0,Math.min(1,v/10-i));f.style.clipPath='inset('+((1-k)*100).toFixed(1)+'% 0 0 0)'});
       j.plus.textContent='+\u00a3'+(n-100);j.plus.classList.toggle('on',n>100);
-      j.v.textContent=t<1?'':n>=100?'Still buys everything it did, and a little more.':n>=60?'Lost '+(100-n)+'% of what it could buy.':'Most of it gone: '+(100-n)+'% of what it could buy.'});
+      j.v.textContent=t<1?'':n>=100?TR.jStill:n>=60?fm(TR.jLost,{p:100-n}):fm(TR.jMost,{p:100-n})});
   }
   var raf=0,btn=document.getElementById('jplay');
-  function stop(){if(raf){cancelAnimationFrame(raf);raf=0;btn.textContent='Watch fifty years pass'}}
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0;btn.textContent=TR.jPlay}}
   sl.addEventListener('input',function(){stop();set(+sl.value)});
   btn.addEventListener('click',function(){
     if(raf){stop();return}
-    var t0=performance.now(),D=6000;btn.textContent='Stop';
+    var t0=performance.now(),D=6000;btn.textContent=TR.stop;
     (function step(t){var k=Math.min(1,(t-t0)/D);sl.value=k*50;set(k*50);
-      if(k<1)raf=requestAnimationFrame(step);else{raf=0;btn.textContent='Watch fifty years pass'}})(t0);
+      if(k<1)raf=requestAnimationFrame(step);else{raf=0;btn.textContent=TR.jPlay}})(t0);
   });
   set(50);
 })();

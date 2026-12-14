@@ -1,0 +1,5169 @@
+[
+ {
+  "id": "a260555334",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What is money? From Newton's gold to Bitcoin"
+ },
+ {
+  "id": "79dabcb6ee",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "A visual history of ideas about what money is: Newton's gold standard, Keynes, Hayek, John Nash's Ideal Money, and Bitcoin."
+ },
+ {
+  "id": "3d9687c7c9",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Follow the lines"
+ },
+ {
+  "id": "e1b9c296bf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Follow the lines"
+ },
+ {
+  "id": "c8c948fd60",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold standard"
+ },
+ {
+  "id": "8d75565f02",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Managed money"
+ },
+ {
+  "id": "cf8701976d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Ideal Money"
+ },
+ {
+  "id": "e4091680cb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Competing money"
+ },
+ {
+  "id": "da59c7f373",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin"
+ },
+ {
+  "id": "5ade65f94b",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Language"
+ },
+ {
+  "id": "b87ee9a3a7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "I never paid much attention to money. Looking at the next ten years, I can no longer ignore it. So first, a baseline: where our ideas about money came from."
+ },
+ {
+  "id": "7df7bbedf6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A note from the author"
+ },
+ {
+  "id": "aed2a7cbcf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What is money?"
+ },
+ {
+  "id": "b8ac4a6e9c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The most influential ideas about money, and the people who shaped them, from Newton's gold standard to Bitcoin."
+ },
+ {
+  "id": "e5be81f159",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "A bicycle on the left and a house on the right, with a coin passing between them"
+ },
+ {
+  "id": "28a5408d41",
+  "page": "index.html",
+  "kind": "html",
+  "en": "half a house?",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "c1131382e8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Start with two people. One owns a bicycle. The other owns a house. Each would like what the other has."
+ },
+ {
+  "id": "194c5e9d3d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How do they trade? Half a house for a bicycle makes no sense, and a whole house for one bicycle is a terrible deal. And they may never agree on what either is worth."
+ },
+ {
+  "id": "aaeed2ec0b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "They need an intermediary: something that carries value between them in any amount. That is the first job of money."
+ },
+ {
+  "id": "bb9557b425",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Many transactions sorted by how long the money in them must keep its value. Most are immediate. A few last decades or centuries."
+ },
+ {
+  "id": "7c5295a761",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Now multiply it. Thousands of exchanges like that happen every hour: groceries, a house, a loan to build a factory, a bridge."
+ },
+ {
+  "id": "fc791153cf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "They differ in many ways. One property stands out: how long the money has to keep its value."
+ },
+ {
+  "id": "c3ded83810",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Investment and public goods sit at the long end. They are built over years, decades, even centuries, and only work if money still means what it meant."
+ },
+ {
+  "id": "c5a4e27193",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Inflation calculator"
+ },
+ {
+  "id": "8d7bca2baf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The long run in one picture"
+ },
+ {
+  "id": "89ed271105",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Imagine 400 coins buy 100 pizzas today. You put the 400 coins in a drawer."
+ },
+ {
+  "id": "7f642d3c43",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "One hundred pizzas. The ones the same money can no longer buy are greyed out."
+ },
+ {
+  "id": "5c980dce84",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Inflation"
+ },
+ {
+  "id": "3571605f50",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Years"
+ },
+ {
+  "id": "8c9f23a4ec",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's own example: at the 2 to 3% a year that commentators call \"under control\", a currency loses three quarters or more of its value over a 70-year lifetime."
+ },
+ {
+  "id": "cbddba86da",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What really happened: the US dollar since 1913"
+ },
+ {
+  "id": "45259bdf43",
+  "page": "index.html",
+  "kind": "html",
+  "en": "If $100 bought 100 pizzas in 1913, this is how many $100 bought in later years."
+ },
+ {
+  "id": "81d46d3027",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1933: the US stops paying gold to its citizens"
+ },
+ {
+  "id": "d24ce132c7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1971: the dollar's last link to gold is cut"
+ },
+ {
+  "id": "1329da14ba",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The pizzas stand for the average basket of goods in the US consumer price index, not the price of pizza. From 1920 to 1940 prices fell and the dollar gained. At every point shown after 1940 it buys less. Source: US Bureau of Labor Statistics, CPI-U annual averages (2025 average excludes October, which was not published)."
+ },
+ {
+  "id": "b75abb4085",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1643 to today"
+ },
+ {
+  "id": "5ad2c89263",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The people, and the worlds they lived in"
+ },
+ {
+  "id": "4ea18ee63e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "We should not weigh these ideas without knowing where their authors stood. Each was answering the economy around him. That background explains the ideas reviewed in the rest of this page."
+ },
+ {
+  "id": "3e8155d0a2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Outstanding economists of three eras"
+ },
+ {
+  "id": "90b0a11ea6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Select a name to open that life."
+ },
+ {
+  "id": "ba6711b09a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold standard era"
+ },
+ {
+  "id": "dc1c1642d3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynesian era"
+ },
+ {
+  "id": "685bf82c04",
+  "page": "index.html",
+  "kind": "html",
+  "en": "After Keynes"
+ },
+ {
+  "id": "8509df2e9c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "IN"
+ },
+ {
+  "id": "5eb97bb924",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Isaac Newton"
+ },
+ {
+  "id": "036693c5c8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1643 to 1727"
+ },
+ {
+  "id": "b7f79b5cb0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "His world"
+ },
+ {
+  "id": "dcaecab49b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "England was at war with France and short of money. The Bank of England was two years old when he reached the Mint in 1696. Silver coins had been clipped so badly that the whole coinage had to be reminted."
+ },
+ {
+  "id": "401022e8a8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "His problem"
+ },
+ {
+  "id": "b22b596a0e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Stop good silver draining abroad, where it bought more than at home."
+ },
+ {
+  "id": "1c4951ff70",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> Without small silver coins, ordinary people could not be paid their wages or buy bread."
+ },
+ {
+  "id": "84691e9482",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Publishes the <a href=\"https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica\"><i>Principia</i></a>: the laws of motion and gravity."
+ },
+ {
+  "id": "be973f6cf7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Warden of the <a href=\"https://en.wikipedia.org/wiki/Royal_Mint\">Mint</a>. Runs the <a href=\"https://en.wikipedia.org/wiki/Great_Recoinage_of_1696\">great recoinage</a> and hunts counterfeiters himself."
+ },
+ {
+  "id": "799b741a58",
+  "page": "index.html",
+  "kind": "html",
+  "en": "As Master of the Mint, sets the <a href=\"https://en.wikipedia.org/wiki/Guinea_(coin)\">gold guinea</a> at 21 shillings. Britain slides onto gold by accident."
+ },
+ {
+  "id": "dfd4569639",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Loses heavily in the <a href=\"https://en.wikipedia.org/wiki/South_Sea_Company\">South Sea Bubble</a>."
+ },
+ {
+  "id": "0f60119026",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Isaac Newton on Wikipedia"
+ },
+ {
+  "id": "5db3452f87",
+  "page": "index.html",
+  "kind": "html",
+  "en": "DR"
+ },
+ {
+  "id": "f85b3b99a8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "David Ricardo"
+ },
+ {
+  "id": "549a39e5c9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1772 to 1823"
+ },
+ {
+  "id": "92ab204ebb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://en.wikipedia.org/wiki/Napoleonic_Wars\">wars with Napoleon</a>. In 1797 the Bank of England <a href=\"https://en.wikipedia.org/wiki/Bank_Restriction_Act_1797\">stopped paying its notes in gold</a>. Britain ran on paper for over twenty years while prices rose."
+ },
+ {
+  "id": "819c3665ee",
+  "page": "index.html",
+  "kind": "html",
+  "en": "End the wartime inflation and make the pound trustworthy again."
+ },
+ {
+  "id": "544d81c7dc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> Rising prices were eating wages and savings, and anyone who had lent money was being repaid in pounds worth less."
+ },
+ {
+  "id": "ffc6baa559",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://archive.org/details/economicessays00rica\"><i>The High Price of Bullion</i></a>: too many notes have been printed."
+ },
+ {
+  "id": "0c2b213f1e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/On_the_Principles_of_Political_Economy_and_Taxation\"><i>Principles of Political Economy</i></a>, with the idea of comparative advantage."
+ },
+ {
+  "id": "83a774e86a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Enters Parliament and backs the return to gold."
+ },
+ {
+  "id": "3196ec03d8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Britain <a href=\"https://en.wikipedia.org/wiki/Special:Search/Resumption_of_Cash_Payments_Act_1819\">resumes gold payments</a>, two years before his death."
+ },
+ {
+  "id": "8a797a8f4d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "David Ricardo on Wikipedia"
+ },
+ {
+  "id": "98009255de",
+  "page": "index.html",
+  "kind": "html",
+  "en": "JK"
+ },
+ {
+  "id": "33682cbd94",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Maynard Keynes"
+ },
+ {
+  "id": "34f60be508",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1883 to 1946"
+ },
+ {
+  "id": "bfd343bf43",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The First World War, <a href=\"https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic\">German hyperinflation</a> in 1923, then British unemployment above one in ten through the 1920s and far worse after 1929."
+ },
+ {
+  "id": "00eff37819",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Put people back to work now. To him gold was what kept wages falling and factories shut."
+ },
+ {
+  "id": "12514fada2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> Years of mass unemployment were wasting a generation and feeding political extremism across Europe."
+ },
+ {
+  "id": "79b6b15784",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.gutenberg.org/ebooks/15776\"><i>The Economic Consequences of the Peace</i></a> warns that the Versailles terms will ruin Germany."
+ },
+ {
+  "id": "20f61866fa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.gutenberg.org/ebooks/65278\"><i>A Tract on Monetary Reform</i></a> calls for a managed currency."
+ },
+ {
+  "id": "53a1ffe7a0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money\"><i>The General Theory</i></a>: in a slump, the state should spend."
+ },
+ {
+  "id": "33d2d340b0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Helps design <a href=\"https://en.wikipedia.org/wiki/Bretton_Woods_system\">Bretton Woods</a>, the post-war money system."
+ },
+ {
+  "id": "d9f2c34c44",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Maynard Keynes on Wikipedia"
+ },
+ {
+  "id": "7ca1cf3b3b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "FH"
+ },
+ {
+  "id": "fcfce125d1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Friedrich Hayek"
+ },
+ {
+  "id": "8bf63d6d47",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1899 to 1992"
+ },
+ {
+  "id": "6f9a0a9a02",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Came home from the war to <a href=\"https://en.wikipedia.org/wiki/Special:Search/Hyperinflation_in_Austria\">Austria's hyperinflation</a> of 1921 and 1922, which wiped out the savings of the middle class he grew up in. Saw inflation return in the 1970s."
+ },
+ {
+  "id": "e0eb023348",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Stop governments destroying money. He had watched them do it twice."
+ },
+ {
+  "id": "4f918e0577",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> When money dies, the careful lose everything, and trust in contracts and in the state goes with it."
+ },
+ {
+  "id": "3236110447",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Prices_and_Production\"><i>Prices and Production</i></a>, and a public quarrel with Keynes."
+ },
+ {
+  "id": "92d9dc87e9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The Road to Serfdom"
+ },
+ {
+  "id": "cf25253e73",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.nobelprize.org/prizes/economic-sciences/1974/summary/\">Nobel Prize in economics</a>, shared with Gunnar Myrdal."
+ },
+ {
+  "id": "8e9efed276",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://mises.org/library/denationalisation-money-argument-refined\"><i>Denationalisation of Money</i></a>: let private currencies compete."
+ },
+ {
+  "id": "1abcc399d2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Friedrich Hayek on Wikipedia"
+ },
+ {
+  "id": "10ef076729",
+  "page": "index.html",
+  "kind": "html",
+  "en": "JN"
+ },
+ {
+  "id": "783e4b49f9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Nash"
+ },
+ {
+  "id": "0525f8fcb5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1928 to 2015"
+ },
+ {
+  "id": "773105e349",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Born a year before the 1929 crash, raised in Depression-era West Virginia. Worked under fixed exchange rates, then watched the 1971 break with gold, 1970s inflation and the launch of the euro."
+ },
+ {
+  "id": "5e6d87cdea",
+  "page": "index.html",
+  "kind": "html",
+  "en": "No emergency. He asked what makes money good over decades, as a mathematician looking at a standard of measure."
+ },
+ {
+  "id": "d6c7824fa8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> If money cannot be trusted over time, nobody lends for long, and the projects that need long loans do not get built."
+ },
+ {
+  "id": "6219d17a88",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://en.wikipedia.org/wiki/Nash_equilibrium\">Nash equilibrium</a>, in a thesis of under 30 pages."
+ },
+ {
+  "id": "ec1c8f8234",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Writes to the NSA proposing a <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">cipher machine</a> and the idea that good codes are exponentially hard to break. Kept secret until 2012."
+ },
+ {
+  "id": "5335b1a0da",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1950s"
+ },
+ {
+  "id": "58c1c124fd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Major theorems in <a href=\"https://en.wikipedia.org/wiki/Nash_embedding_theorems\">geometry</a> and differential equations. Illness from 1959."
+ },
+ {
+  "id": "0096adbaed",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.nobelprize.org/prizes/economic-sciences/1994/summary/\">Nobel Prize in economics</a> for the equilibrium."
+ },
+ {
+  "id": "096f639d1b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1995 to 2011"
+ },
+ {
+  "id": "968c2b3297",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Lectures on <a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">Ideal Money</a> around the world."
+ },
+ {
+  "id": "e72ff9acf2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Abel_Prize\">Abel Prize</a>. Dies days later."
+ },
+ {
+  "id": "766df243f5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Nash on Wikipedia"
+ },
+ {
+  "id": "8e8c04c558",
+  "page": "index.html",
+  "kind": "html",
+  "en": "AB"
+ },
+ {
+  "id": "a5e0da3835",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Adam Back"
+ },
+ {
+  "id": "71f8ef2835",
+  "page": "index.html",
+  "kind": "html",
+  "en": "born 1970"
+ },
+ {
+  "id": "cbba8f0af4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The early internet. In the 1990s a mailing list of cryptographers, the <a href=\"https://en.wikipedia.org/wiki/Cypherpunk\">cypherpunks</a>, was trying to build private digital cash. The first attempts, such as <a href=\"https://en.wikipedia.org/wiki/DigiCash\">DigiCash</a>, had failed."
+ },
+ {
+  "id": "a451b5c5ac",
+  "page": "index.html",
+  "kind": "html",
+  "en": "At first, email spam: make each message cost the sender's computer a little work."
+ },
+ {
+  "id": "5dc4614ce1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> Sending was free, so inboxes filled with junk, and there was no way to put a price on it without a central gatekeeper."
+ },
+ {
+  "id": "096eb5ec07",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"http://www.hashcash.org/papers/hashcash.pdf\">Hashcash</a>, his proof-of-work scheme. Bitcoin mining is built on it."
+ },
+ {
+  "id": "09b7ee730a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Among the first people Satoshi emails. Hashcash is cited in the Bitcoin paper."
+ },
+ {
+  "id": "4678debdf5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Co-founds the Bitcoin company <a href=\"https://en.wikipedia.org/wiki/Blockstream\">Blockstream</a>."
+ },
+ {
+  "id": "43296ba867",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A <a href=\"https://www.theblock.co/post/396663\">New York Times investigation</a> names him as Satoshi. He denies it."
+ },
+ {
+  "id": "dcec3c2337",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Adam Back on Wikipedia"
+ },
+ {
+  "id": "1f047e2141",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Satoshi Nakamoto"
+ },
+ {
+  "id": "196bc8a44d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "active 2008 to 2011"
+ },
+ {
+  "id": "ba376e4cf5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Their world"
+ },
+ {
+  "id": "f2c6fabb10",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The banking crisis of 2008. <a href=\"https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers\">Lehman Brothers failed</a>, governments rescued banks with public money, and central banks created money on a new scale."
+ },
+ {
+  "id": "d45a0b94b8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Their problem"
+ },
+ {
+  "id": "13b1a2d0f2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Remove the need to trust a bank or an issuer at all."
+ },
+ {
+  "id": "e40523b87d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<strong>Why it mattered.</strong> Every earlier digital cash needed a company in the middle, and a company can fail, freeze accounts or be shut down."
+ },
+ {
+  "id": "dc75f090d4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Publishes the nine-page <a href=\"https://bitcoin.org/bitcoin.pdf\">Bitcoin paper</a> on 31 October."
+ },
+ {
+  "id": "6e8bddd1b7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Mines the <a href=\"https://en.wikipedia.org/wiki/History_of_bitcoin\">first block</a> on 3 January and releases the software."
+ },
+ {
+  "id": "d500842db4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hands the project to other developers. Last forum post in December."
+ },
+ {
+  "id": "9bf484d8f7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Since"
+ },
+ {
+  "id": "69d127955a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "About 1.1 million coins, mined early, have never moved. Nobody knows who Satoshi is."
+ },
+ {
+  "id": "67fc433708",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Satoshi Nakamoto on Wikipedia"
+ },
+ {
+  "id": "22d5ff4dfe",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold standard era, to 1931"
+ },
+ {
+  "id": "da872641f3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynesian era, 1931 to 2008"
+ },
+ {
+  "id": "3398cda6a7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "After Keynes, from 2008"
+ },
+ {
+  "id": "f37a0f8b6b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The eras are this page's shorthand: gold until Britain left it in 1931, managed money until the 2008 crisis, and the years since Bitcoin appeared. Managed money did not end in 2008. Nash is the only one here whose life crosses all three."
+ },
+ {
+  "id": "0285530a13",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How the rest of this page goes"
+ },
+ {
+  "id": "9062b93ace",
+  "page": "index.html",
+  "kind": "html",
+  "en": "We take these people one at a time, each with the problem he faced in his own day. At the end we set out the problems that are still open now."
+ },
+ {
+  "id": "11e5fcbbe3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Newton</b><em>1717</em>A country running out of coins"
+ },
+ {
+  "id": "8090e8fe54",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Keynes</b><em>1914</em>Millions out of work"
+ },
+ {
+  "id": "fe04ec5a80",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Hayek</b><em>1931</em>Savings wiped out by printing"
+ },
+ {
+  "id": "f04079057d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Nash</b><em>1950</em>Money that must hold for decades"
+ },
+ {
+  "id": "02e272fe65",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Back</b><em>1997</em>Proof of effort that cannot be faked"
+ },
+ {
+  "id": "3025b9f5cf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "in Satoshi's chapter"
+ },
+ {
+  "id": "075e1a8134",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Satoshi</b><em>2008</em>Money without a trusted middleman"
+ },
+ {
+  "id": "039f2a3ed6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Today</b>What is still unsolved"
+ },
+ {
+  "id": "70236127af",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1717 to 1914"
+ },
+ {
+  "id": "11f5463592",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Money was a weight of gold"
+ },
+ {
+  "id": "2dc2457bda",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Under the gold standard a pound or a dollar was a legal promise to hand over a fixed amount of metal. Governments could not create money faster than they could find gold."
+ },
+ {
+  "id": "9438227271",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "A level balance scale. On one pan, banknotes worth 3 pounds 17 shillings and 10 and a half pence. On the other, one ounce of gold. A tag reads: fixed by law."
+ },
+ {
+  "id": "f7cdae8b0a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Au",
+  "note": "label inside a drawing: keep it about as long as the English (2 characters) or shorter"
+ },
+ {
+  "id": "f66ed9a42a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "&#163;3 17s 10&#189;d",
+  "note": "label inside a drawing: keep it about as long as the English (11 characters) or shorter"
+ },
+ {
+  "id": "01fb80e311",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1 ounce of gold",
+  "note": "label inside a drawing: keep it about as long as the English (15 characters) or shorter"
+ },
+ {
+  "id": "b083130444",
+  "page": "index.html",
+  "kind": "html",
+  "en": "fixed by law",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "de0501aac7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1717: money becomes a weight. Newton's rate puts gold near &#163;3 17s 10&#189;d an ounce."
+ },
+ {
+  "id": "6aabf4728b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The problem of the day"
+ },
+ {
+  "id": "394259b196",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In Newton's England two metals served as money, and the official rate between them was wrong. Silver was worth more abroad than at the Mint, so merchants melted coins and shipped them out. The country was running short of the small change it used every day. Settling on one metal was the way out."
+ },
+ {
+  "id": "523dfbb659",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Isaac Newton, Master of the Mint in London, sets the <a href=\"https://en.wikipedia.org/wiki/Guinea_(coin)\">gold guinea</a> at 21 shillings. Britain drifts onto gold, and the price he fixed holds, with wartime breaks, for two centuries. <a href=\"https://newtonproject.ox.ac.uk/catalogue/record/MINT00322\">Read his 1717 report</a>."
+ },
+ {
+  "id": "b327c0b69a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Britain makes the pound <a href=\"https://en.wikipedia.org/wiki/Gold_standard\">fully convertible into gold</a> by law."
+ },
+ {
+  "id": "3d93945c67",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1870s"
+ },
+ {
+  "id": "c7197d0db5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Germany, the United States and most trading nations follow. An <a href=\"https://en.wikipedia.org/wiki/Special:Search/Classical_gold_standard\">international gold standard</a> links their currencies at fixed rates."
+ },
+ {
+  "id": "fcdb9ed255",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://en.wikipedia.org/wiki/World_War_I\">First World War</a> begins. The warring states suspend gold payments within weeks so they can print money to pay for it."
+ },
+ {
+  "id": "b1270271b6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What it gave"
+ },
+ {
+  "id": "315ccacb9b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Long-run trust. British prices in 1914 were roughly where they had been a century earlier. A 50-year bond was a reasonable thing to buy, and trade between countries needed no guesswork about exchange rates."
+ },
+ {
+  "id": "8cc3696ae4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What it cost"
+ },
+ {
+  "id": "3d037869aa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Rigidity. The money supply depended on mining luck. Prices swung through long deflations, and banking panics in 1873, 1893 and 1907 could not be met with new money. The burden of every adjustment fell on wages and jobs."
+ },
+ {
+  "id": "c719d4567f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What it built"
+ },
+ {
+  "id": "fed858030a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The same century made Britain the largest empire in history. By 1914 it governed about a quarter of the world's people and about a quarter of its land."
+ },
+ {
+  "id": "58377c1448",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Money that kept its value was part of how. London could borrow and lend for fifty years at low rates, and that long money paid for the railways, ports and telegraph cables that tied the empire together. An empire is a public project measured in generations, and a project that long needs a unit that still means the same when the bill comes due. This is the far end of the time-horizon chart from the opening."
+ },
+ {
+  "id": "d753fd789d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The planning horizon, in numbers"
+ },
+ {
+  "id": "d48bb36f17",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Put &#163;100 away and come back years later. At the start it buys ten bags of shopping, &#163;10 each. This is how many bags it still buys, at the average British inflation of each era."
+ },
+ {
+  "id": "f583844e7e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Years the &#163;100 is put away:"
+ },
+ {
+  "id": "cb30e6e36f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Watch fifty years pass"
+ },
+ {
+  "id": "470302570e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1821 to 1914<br>Prices fell 0.05% a year"
+ },
+ {
+  "id": "26ee84dd51",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>&#163;103</b> of shopping still left"
+ },
+ {
+  "id": "1432d0ed77",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1931 to 2008<br>Prices rose 5.2% a year"
+ },
+ {
+  "id": "60c9e871aa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>&#163;8</b> of shopping still left"
+ },
+ {
+  "id": "9cfe78a56a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2008 to 2026<br>Prices rose 3.1% a year"
+ },
+ {
+  "id": "959e92f3e6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>&#163;22</b> of shopping still left"
+ },
+ {
+  "id": "b0f7d491ec",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Each bag is &#163;10 of shopping at the start. A bag empties as rising prices eat into what the &#163;100 can buy."
+ },
+ {
+  "id": "482b1ead70",
+  "page": "index.html",
+  "kind": "html",
+  "en": "With money like that, long lending became normal. By 1914 Britain's assets abroad were worth between &#163;3.1 and &#163;4.5 billion, more than everything the country produced in a year (&#163;2.5 billion). The same share of today's British economy would be over &#163;4 trillion, more than $5 trillion."
+ },
+ {
+  "id": "0c07a67cd4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Inflation from the UK composite price index (Office for National Statistics; index 10.3 in 1821, 9.8 in 1914, 16.6 in 1931, 847.5 in 2008, 1,467.8 in 2026). Overseas assets and 1914 output from Ferguson and Schularick, citing Cain and Hopkins. The modern equivalent is this page's own scaling by size of economy, not an inflation adjustment and not an estimate of value created."
+ },
+ {
+  "id": "8b2ea532d3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Stable money was one cause among several. The empire also rested on conquest and force."
+ },
+ {
+  "id": "69d7fbc4e1",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chapter navigation"
+ },
+ {
+  "id": "88f7ca0abd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Back to the overview"
+ },
+ {
+  "id": "8d7cc350ce",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Next: Keynes"
+ },
+ {
+  "id": "8a902aca76",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1914 to 1971"
+ },
+ {
+  "id": "7b20f921e4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes and the managed currency"
+ },
+ {
+  "id": "6da6f57ffc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Maynard Keynes argued that stable jobs and stable prices at home matter more than a fixed price of gold, and that the state should manage money to get them."
+ },
+ {
+  "id": "9f689afee3",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "In 1931 the chain between a gold bar and the pound note snaps. The note is wired instead to a control panel, where a dial sets how much money there is, beside meters for jobs and prices."
+ },
+ {
+  "id": "8fa4f54e40",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1931: the link",
+  "note": "label inside a drawing: keep it about as long as the English (14 characters) or shorter"
+ },
+ {
+  "id": "0ea7b35273",
+  "page": "index.html",
+  "kind": "html",
+  "en": "to gold snaps",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "1bb6a9a6c1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "less",
+  "note": "label inside a drawing: keep it about as long as the English (4 characters) or shorter"
+ },
+ {
+  "id": "d8ab86570c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "more",
+  "note": "label inside a drawing: keep it about as long as the English (4 characters) or shorter"
+ },
+ {
+  "id": "cb93e5aa9e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "how much money",
+  "note": "label inside a drawing: keep it about as long as the English (14 characters) or shorter"
+ },
+ {
+  "id": "93d611de70",
+  "page": "index.html",
+  "kind": "html",
+  "en": "jobs",
+  "note": "label inside a drawing: keep it about as long as the English (4 characters) or shorter"
+ },
+ {
+  "id": "83a134101f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "prices",
+  "note": "label inside a drawing: keep it about as long as the English (6 characters) or shorter"
+ },
+ {
+  "id": "88d65c149c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1931: money becomes a dial. With gold gone, officials set its value."
+ },
+ {
+  "id": "c8c945b98b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Under gold, a country that lost gold had to shrink its money. That meant falling prices, falling wages and lost jobs, and before 1914 governments accepted it. The war broke the rule: no state could pay for it in gold, so all of them suspended payment and printed. When Britain went back to gold at the old rate in 1925, prices and wages had to be forced down by about a tenth. Keynes watched the unemployment that followed and concluded the rule cost more than it was worth."
+ },
+ {
+  "id": "25ff57972a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes did not abolish the gold standard. The war and the Great Depression did. He supplied the argument for not going back."
+ },
+ {
+  "id": "1e5638fd07",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In <a href=\"https://www.gutenberg.org/ebooks/65278\"><i>A Tract on Monetary Reform</i></a> he calls the gold standard a \"barbarous relic\" and asks for a currency managed to keep prices steady."
+ },
+ {
+  "id": "4130d7781a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Churchill returns Britain to gold at the pre-war rate. <a href=\"https://en.wikipedia.org/wiki/The_Economic_Consequences_of_Mr._Churchill\">Keynes attacks the decision</a>. Wages are forced down, and a <a href=\"https://en.wikipedia.org/wiki/1926_United_Kingdom_general_strike\">general strike</a> follows in 1926."
+ },
+ {
+  "id": "2d4805e193",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In the <a href=\"https://en.wikipedia.org/wiki/Great_Depression\">Depression</a>, Britain is forced off gold. The United States ends gold payments to its citizens in 1933. Countries that leave gold earlier recover earlier."
+ },
+ {
+  "id": "129ffb5249",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money\"><i>The General Theory</i></a>: in a slump, governments should spend and loosen money to restore employment."
+ },
+ {
+  "id": "becdcda64f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Bretton_Woods_system\">Bretton Woods</a>, which Keynes helps design: other currencies are pegged to the dollar, the dollar to gold at $35 an ounce. His own plan for a world unit, the \"bancor\", is turned down."
+ },
+ {
+  "id": "b66cb73073",
+  "page": "index.html",
+  "kind": "html",
+  "en": "President Nixon ends the dollar's link to gold. Since 1973 the major currencies have floated, backed by nothing but the issuing state. US prices have risen about eightfold since."
+ },
+ {
+  "id": "20c7132b51",
+  "page": "index.html",
+  "kind": "html",
+  "en": "This is the world Nash later criticised: a central bank and treasury that steer the economy year by year, and accept a slowly weakening currency as the price."
+ },
+ {
+  "id": "d8ac51c19b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Next: Hayek"
+ },
+ {
+  "id": "6543042008",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1931 to 1978"
+ },
+ {
+  "id": "15c4fccf98",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's objection"
+ },
+ {
+  "id": "bb9e7783d6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Friedrich Hayek, Keynes's great rival, held that governments will always be tempted to inflate, because inflation quietly helps debtors, and the state is the biggest debtor of all."
+ },
+ {
+  "id": "21f5564ecd",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Three banks each issue their own money. Bank A's note lost half its value, Bank C's jumps around, Bank B's held steady. Most people choose Bank B."
+ },
+ {
+  "id": "86b3296bad",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bank A",
+  "note": "label inside a drawing: keep it about as long as the English (6 characters) or shorter"
+ },
+ {
+  "id": "4c1a789137",
+  "page": "index.html",
+  "kind": "html",
+  "en": "value of its note",
+  "note": "label inside a drawing: keep it about as long as the English (17 characters) or shorter"
+ },
+ {
+  "id": "e7c95facd3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "lost half",
+  "note": "label inside a drawing: keep it about as long as the English (9 characters) or shorter"
+ },
+ {
+  "id": "48d13ad807",
+  "page": "index.html",
+  "kind": "html",
+  "en": "of its value",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "9eac3d45af",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bank C",
+  "note": "label inside a drawing: keep it about as long as the English (6 characters) or shorter"
+ },
+ {
+  "id": "f71f613ef0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "jumps around",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "e7095aaaf9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "hard to plan",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "54dc91ba0b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bank B",
+  "note": "label inside a drawing: keep it about as long as the English (6 characters) or shorter"
+ },
+ {
+  "id": "fd19b83fdb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "held steady",
+  "note": "label inside a drawing: keep it about as long as the English (11 characters) or shorter"
+ },
+ {
+  "id": "36155cbea2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "year after year",
+  "note": "label inside a drawing: keep it about as long as the English (15 characters) or shorter"
+ },
+ {
+  "id": "5fcaeda960",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1976: money becomes a product. Issuers compete and users choose."
+ },
+ {
+  "id": "a9a862f06a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek had seen the opposite failure. In Vienna after the war the government printed money to pay its bills, and within two years the savings of a lifetime bought almost nothing. For him the danger was never too little money. It was a state with no limit on creating it."
+ },
+ {
+  "id": "2ceb7c01e5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Prices_and_Production\"><i>Prices and Production</i></a>. Cheap central-bank credit distorts investment and causes the boom and the bust."
+ },
+ {
+  "id": "b66f275a1c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://mises.org/library/book/monetary-nationalism-and-international-stability\"><i>Monetary Nationalism and International Stability</i></a>. Against each country running its money for domestic goals."
+ },
+ {
+  "id": "bb6c6d1468",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://doi.org/10.2307/2226314\">\"A Commodity Reserve Currency\"</a>. Back money with a basket of raw materials, not gold alone. This is Nash's index idea, sixty years early."
+ },
+ {
+  "id": "80abfce51f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nobel Prize. His lecture, <a href=\"https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/\">\"The Pretence of Knowledge\"</a>, says economists cannot know enough to fine-tune an economy."
+ },
+ {
+  "id": "a0f12ca3e0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://mises.org/library/denationalisation-money-argument-refined\"><i>Denationalisation of Money</i></a>. End the state monopoly. Let private issuers compete, each keeping its currency stable against a basket of commodity prices. With free choice, good money drives out bad."
+ },
+ {
+  "id": "4b446a47da",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's idea today: stablecoins"
+ },
+ {
+  "id": "d4c4c698c4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Private money now exists on a large scale. A <a href=\"https://en.wikipedia.org/wiki/Stablecoin\">stablecoin</a> is a digital token issued by a company that promises it will always be worth one dollar. The largest, <a href=\"https://en.wikipedia.org/wiki/Tether_(cryptocurrency)\">Tether's USDT</a>, stands at about $172 billion, and <a href=\"https://en.wikipedia.org/wiki/USD_Coin\">Circle's USDC</a> at about $69 billion. Together they are more than four fifths of a market of roughly $280 billion."
+ },
+ {
+  "id": "7f26c73ea0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "This is close to what Hayek described: issuers compete and users choose. Three things differ, and they are the open questions."
+ },
+ {
+  "id": "bd2c097495",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>They copy the dollar.</b> Hayek's issuers were to hold their money steady against a basket of commodities. Stablecoins are pegged to the dollar, so they lose value exactly as fast as the dollar does."
+ },
+ {
+  "id": "3ed295e17e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Someone still controls the supply.</b> The issuing company creates tokens, redeems them and can freeze them. <a href=\"https://en.wikipedia.org/wiki/XRP_Ledger\">XRP</a>, often named beside them, is not a stablecoin, but it shows the same point: all 100 billion units were created at the start in 2012, and the company Ripple received most of them and still releases its share over time."
+ },
+ {
+  "id": "84ac0f0762",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<b>Trust is unproven.</b> <a href=\"https://en.wikipedia.org/wiki/Terra_(blockchain)\">TerraUSD</a> collapsed in May 2022 and destroyed tens of billions of dollars. USDC fell to about 87 cents for a weekend in March 2023 when a bank holding part of its reserves failed. Since July 2025 a US law, the <a href=\"https://en.wikipedia.org/wiki/GENIUS_Act\">GENIUS Act</a>, requires issuers to hold full reserves, which puts the state back in the room as supervisor."
+ },
+ {
+  "id": "f6a17aff33",
+  "page": "index.html",
+  "kind": "html",
+  "en": "So private money has arrived, but not the kind Hayek asked for. How stable these tokens are, and how far their issuers can be trusted, is still an open question."
+ },
+ {
+  "id": "e2ceadf454",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek wanted to remove the state from money. Nash, as we will see, wanted to discipline it. Both ended up at the same anchor: a basket of commodities."
+ },
+ {
+  "id": "91b647323b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Next: Nash"
+ },
+ {
+  "id": "a0b26a21da",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1950 to 1994"
+ },
+ {
+  "id": "e5a4597b32",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, before money"
+ },
+ {
+  "id": "f011ad52dd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Forbes Nash Jr. was a mathematician. His fame rests on a 1950 Princeton thesis of under 30 pages that changed economics."
+ },
+ {
+  "id": "b854ab2a91",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "A two-lane road seen from above. Two cars pass safely, each keeping to its right. A dashed outline shows one car switching lanes alone and crashing into the other."
+ },
+ {
+  "id": "c3d95de6d4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Both keep right",
+  "note": "label inside a drawing: keep it about as long as the English (15 characters) or shorter"
+ },
+ {
+  "id": "e14ae27a08",
+  "page": "index.html",
+  "kind": "html",
+  "en": "nobody gains by switching alone",
+  "note": "label inside a drawing: keep it about as long as the English (31 characters) or shorter"
+ },
+ {
+  "id": "6021d90a1f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Switch alone",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "4c567b3755",
+  "page": "index.html",
+  "kind": "html",
+  "en": "and you crash",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "0425ae7e6d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1950: every game has a resting point, where no player gains by moving alone."
+ },
+ {
+  "id": "54df9794a6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash worked through the calmest money system of the century, then watched it end in 1971 and prices more than double in ten years. He was not answering a crisis. He asked a mathematician's question: what property must money have for long agreements to work at all?"
+ },
+ {
+  "id": "3369dbc94f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://en.wikipedia.org/wiki/Nash_equilibrium\">Nash equilibrium</a>: in any game there is a set of strategies where no player gains by changing course alone. The same year, the <a href=\"https://en.wikipedia.org/wiki/Nash_bargaining_game\">Nash bargaining solution</a>."
+ },
+ {
+  "id": "20ea18b789",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1630570/national-cryptologic-museum-opens-new-exhibit-on-dr-john-nash/\">Letters to the NSA</a> proposing a cipher machine, and arguing that security should rest on computations too hard to carry out. Declassified in 2012."
+ },
+ {
+  "id": "3a8c0ab1db",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">Letters to the US National Security Agency</a>. Nash describes a cipher machine and conjectures that a well-built code takes exponentially more work to break as its key grows, so it can be made unbreakable in practice. The agency declines. The letters stay secret until 2012."
+ },
+ {
+  "id": "7bbd693bed",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Schizophrenia\">Schizophrenia</a>. Three decades largely lost to illness, then a slow recovery at Princeton."
+ },
+ {
+  "id": "540546b6d4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences\">Nobel Memorial Prize in Economics</a>, shared with <a href=\"https://en.wikipedia.org/wiki/John_Harsanyi\">John Harsanyi</a> and <a href=\"https://en.wikipedia.org/wiki/Reinhard_Selten\">Reinhard Selten</a>."
+ },
+ {
+  "id": "09dc283594",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The 1955 letters, in his own hand"
+ },
+ {
+  "id": "c96d8e8075",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Scan of page 4 of the letters"
+ },
+ {
+  "id": "e4a3c23fb4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Page 4. The first letter: a general principle of enciphering"
+ },
+ {
+  "id": "b8da97d152",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Scan of page 7 of the letters"
+ },
+ {
+  "id": "2322f9d6e3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Page 7. The conjecture: effectively unbreakable ciphers"
+ },
+ {
+  "id": "bf84027b58",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Scan of page 12 of the letters"
+ },
+ {
+  "id": "9c372628de",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Page 12. The machine, drawn"
+ },
+ {
+  "id": "832323ab5f",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Scan of page 14 of the letters"
+ },
+ {
+  "id": "7cfc97df72",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Page 14. Red and blue permutations"
+ },
+ {
+  "id": "57a01d928d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Four of the 18 pages Nash exchanged with the National Security Agency in early 1955, when he was 26. The agency called his machine ingenious and turned it down. The file was released in 2012."
+ },
+ {
+  "id": "684c75a91a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Read all 18 pages with a transcript"
+ },
+ {
+  "id": "f2727c245b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "His game theory is the root of what came next. In a game, players can share gains exactly only if value can be passed between them in any amount. Money is what makes that possible. He called it the lubricant that lets utility be transferred. A lubricant that changes thickness from year to year does its job badly."
+ },
+ {
+  "id": "61e489195a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "After the Nobel, Nash spent about sixteen years lecturing on one idea: money should be a standard of measurement that no government can bend."
+ },
+ {
+  "id": "8a52d1596d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "He accused \"Keynesians\" of teaching the public that \"bad money is better than good money\". He described central banks as pardoners: by printing money they forgive debts, including their own, and savers pay. His remedy has three parts."
+ },
+ {
+  "id": "4567d109fd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1. An index no politician controls"
+ },
+ {
+  "id": "55cd635646",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Tie the value of money to an Industrial Consumption Price Index, the ICPI: world prices of goods that industry uses everywhere. A gold standard grown beyond gold, with no vault of metal needed."
+ },
+ {
+  "id": "2f75aea65b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Copper"
+ },
+ {
+  "id": "e43b718db3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Named in the 2002 paper"
+ },
+ {
+  "id": "6fadd54f09",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Silver"
+ },
+ {
+  "id": "81f7f5fc88",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Named; its price moves smoothly"
+ },
+ {
+  "id": "3681ff41ae",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Tungsten"
+ },
+ {
+  "id": "cc86c07a9d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Crude oil"
+ },
+ {
+  "id": "b43584a4ef",
+  "page": "index.html",
+  "kind": "html",
+  "en": "\"A proper component\" today"
+ },
+ {
+  "id": "86f53e8e79",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Platinum"
+ },
+ {
+  "id": "60299d3451",
+  "page": "index.html",
+  "kind": "html",
+  "en": "More value per gram than gold"
+ },
+ {
+  "id": "42a7852e6f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Shipping cost"
+ },
+ {
+  "id": "07c7983522",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Moving cargo across oceans"
+ },
+ {
+  "id": "e4e03cdf70",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash gave examples, not weights. He expected the basket to be revised as trade changes, and warned that whoever revises it could corrupt it, unless the standard is guarded like the metre and the kilogram."
+ },
+ {
+  "id": "af385e56c5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2. Many prices, each one restless"
+ },
+ {
+  "id": "1fb20d9801",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Take the goods in the basket one at a time. Every one of them jumps around."
+ },
+ {
+  "id": "49ccd6fe02",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Together they steady"
+ },
+ {
+  "id": "6c72a640fb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Average goods that do not move together and most of the jumps cancel. Smooth what is left, as Nash proposed, and one calm line remains."
+ },
+ {
+  "id": "2a08d49793",
+  "page": "index.html",
+  "kind": "html",
+  "en": "That line is the ICPI"
+ },
+ {
+  "id": "280e6762b7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "It becomes the unit. Money is held to it, and the price of everything else is measured against it."
+ },
+ {
+  "id": "1470b59420",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Illustrative chart: eight commodity prices each swinging widely, and their smoothed average, the ICPI, running almost flat through the middle."
+ },
+ {
+  "id": "0f6c0266e4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Illustration with made-up numbers, not market data."
+ },
+ {
+  "id": "9408a1fd91",
+  "page": "index.html",
+  "kind": "html",
+  "en": "3. No revolution needed"
+ },
+ {
+  "id": "084e87c4e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash called the realistic path \"asymptotically ideal money\". Savers and traders move toward currencies that hold value. Governments that want their currency used must compete on quality. He saw central banks' inflation targets as a first step, and expected the target to creep toward zero."
+ },
+ {
+  "id": "7635aaaa49",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Who decides what money is worth?"
+ },
+ {
+  "id": "2a127ae156",
+  "page": "index.html",
+  "kind": "html",
+  "en": "People decide"
+ },
+ {
+  "id": "8e001f595b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "officials can change it"
+ },
+ {
+  "id": "a6eb7e7965",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A rule decides"
+ },
+ {
+  "id": "4288ef22ad",
+  "page": "index.html",
+  "kind": "html",
+  "en": "nobody can change it"
+ },
+ {
+  "id": "e3aac2a3dc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynesian managed money<small>Officials can change it any day</small>"
+ },
+ {
+  "id": "bdf8f403dc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Inflation targeting, about 2%<small>Officials, inside a published target</small>"
+ },
+ {
+  "id": "8b5b2d0f12",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Classical gold standard<small>Officials fix the gold price and can suspend it. Mining moves the rest</small>"
+ },
+ {
+  "id": "e71781fe33",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's ICPI money<small>A basket that can include gold. How steady it is depends on what goes in</small>"
+ },
+ {
+  "id": "136b44eab0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin<small>Nobody; the supply is fixed in code</small>"
+ },
+ {
+  "id": "a27962c705",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Positions are a judgement, shown to make the comparison visible. The shaded bands show a range. Gold is one commodity with large swings of its own, and officials still set its price in money. Nash's basket can hold gold as one item among many, so with well-chosen, unrelated goods it sits to the right of gold alone. With a poor basket it would be no better, which is why its band is the widest. It stops short of the far end because people would revise the basket from time to time."
+ },
+ {
+  "id": "31ca61b82d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Even a fixed rule drifts"
+ },
+ {
+  "id": "c7f573452b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold takes the decision away from officials, but its value is still not fixed. It follows the cost of getting gold out of the ground. Deeper mines, more machinery and longer transport push that cost up. A new extraction method pushes it down. Over a hundred years nobody can say which will win, and that uncertainty was one of Nash's reasons for leaving gold behind."
+ },
+ {
+  "id": "da99930c55",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A basket spreads that risk over many goods, but only if the goods are unrelated. Coffee and cocoa both travel by ship, so when shipping gets dearer both rise together and the index jumps with them. The more independent the parts, the more their ups and downs cancel out."
+ },
+ {
+  "id": "9a96241b03",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Why the parts of an index should be unrelated"
+ },
+ {
+  "id": "353976f898",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Two illustrative baskets. In the first, three prices that share a common cost move together and the index swings. In the second, three unrelated prices offset each other and the index stays nearly flat."
+ },
+ {
+  "id": "f44041d88c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Illustration with made-up numbers. Thin lines are three prices in a basket, the thick line is their average. Nash asked for goods with stable, easily measured prices and proposed smoothing. Choosing parts that do not move together is this page's extension of his idea, borrowed from how investors spread risk."
+ },
+ {
+  "id": "b4dccc0ccb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "His own warning"
+ },
+ {
+  "id": "364a85aca5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Money can be too good. If a currency reliably gains value, the world hoards it as a free safe-deposit box and it stops circulating. Nash's answer: what long contracts need is a predictable rate, not necessarily zero."
+ },
+ {
+  "id": "d441a658be",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What critics say"
+ },
+ {
+  "id": "d02939c95d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Commodity prices swing far more than shop prices, so an ICPI peg could force deflation after an oil shock. It removes the power to respond to a crisis. And the idea is close to older plans by Benjamin Graham and Hayek. Most monetary economists ignored the paper."
+ },
+ {
+  "id": "640c1dfc40",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash wrote that he learned of Hayek's work only after his 1997 lectures, and found his own thinking close to it."
+ },
+ {
+  "id": "776fc403f0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Today"
+ },
+ {
+  "id": "4d4007cc46",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What comes closest"
+ },
+ {
+  "id": "54a23a8f58",
+  "page": "index.html",
+  "kind": "html",
+  "en": "No country runs an ICPI currency. Several existing arrangements share one feature of it each. From here the Ideal Money line beside the text turns dotted: the idea lives on, unbuilt."
+ },
+ {
+  "id": "a36adccd00",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Anchor"
+ },
+ {
+  "id": "77e3ca4fdb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Who controls it"
+ },
+ {
+  "id": "92bb0fb1a3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Distance from Nash"
+ },
+ {
+  "id": "2ce512f2a1",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Anchor"
+ },
+ {
+  "id": "df73641a69",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Basket of industrial commodity prices"
+ },
+ {
+  "id": "0a4eddeee3",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Control"
+ },
+ {
+  "id": "3e7a433d44",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A published rule, revised rarely"
+ },
+ {
+  "id": "cd063d34c5",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Distance"
+ },
+ {
+  "id": "b75bbddc29",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The proposal itself. Never built."
+ },
+ {
+  "id": "7e945756ed",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gold"
+ },
+ {
+  "id": "1cafc3cbca",
+  "page": "index.html",
+  "kind": "html",
+  "en": "One metal"
+ },
+ {
+  "id": "da997368af",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nobody; supply depends on mining"
+ },
+ {
+  "id": "456d6e61c7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The ancestor. Nash rejected a single commodity as too erratic."
+ },
+ {
+  "id": "b895a3688b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Petrodollar"
+ },
+ {
+  "id": "b04f9d680d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "None. Oil is priced and sold in dollars under arrangements dating from 1974."
+ },
+ {
+  "id": "8af78e6f86",
+  "page": "index.html",
+  "kind": "html",
+  "en": "US Federal Reserve"
+ },
+ {
+  "id": "4ce50f63bd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Often mistaken for oil backing. Oil trade creates demand for dollars; it does not fix their value."
+ },
+ {
+  "id": "231c1a04e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "IMF's SDR"
+ },
+ {
+  "id": "f109530b1e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Basket of five currencies"
+ },
+ {
+  "id": "685ada7a26",
+  "page": "index.html",
+  "kind": "html",
+  "en": "IMF members"
+ },
+ {
+  "id": "054f0422b8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A basket and international, but made of paper currencies, so it inflates with them."
+ },
+ {
+  "id": "37134ae651",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Currency board"
+ },
+ {
+  "id": "bac6246a71",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Another currency, such as Hong Kong's peg to the dollar since 1983"
+ },
+ {
+  "id": "92db67f3b9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A fixed rule"
+ },
+ {
+  "id": "a6584c42eb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's \"states without sin\": no power to pardon. But they import the anchor currency's inflation."
+ },
+ {
+  "id": "5f82f49d67",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Inflation targeting"
+ },
+ {
+  "id": "c71256eda4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Consumer prices rising about 2% a year"
+ },
+ {
+  "id": "d010e233c2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Independent central bank"
+ },
+ {
+  "id": "cdeb7eff96",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's \"asymptotically ideal\" stage. Predictable, though not zero, and still discretionary in a crisis."
+ },
+ {
+  "id": "4719ceb2c6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Stablecoins"
+ },
+ {
+  "id": "f0f8212ee5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "One dollar each, held in reserves"
+ },
+ {
+  "id": "8fa129139b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Private issuers"
+ },
+ {
+  "id": "563be5794b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's private issuers, in a sense, but anchored to state money rather than commodities."
+ },
+ {
+  "id": "79efbd9723",
+  "page": "index.html",
+  "kind": "html",
+  "en": "None. Supply is capped at 21 million coins."
+ },
+ {
+  "id": "89328a9a5a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Software rules run by its users"
+ },
+ {
+  "id": "4fd676fd1b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "No pardoner at all. But it fixes quantity, not value, so its price is far from stable."
+ },
+ {
+  "id": "d64e9665ac",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Next: Satoshi and Bitcoin"
+ },
+ {
+  "id": "a9f77a5fb5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2008 to now"
+ },
+ {
+  "id": "2345bb4380",
+  "page": "index.html",
+  "kind": "html",
+  "en": "On 31 October 2008, in the middle of the banking crisis, someone using the name Satoshi Nakamoto posted a nine-page paper: <a href=\"https://bitcoin.org/bitcoin.pdf\">\"Bitcoin: A Peer-to-Peer Electronic Cash System\"</a>."
+ },
+ {
+  "id": "e540856e27",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Three ledger pages, blocks 41 to 43, each listing payments. Each block ends with a seal code, and the next block begins by repeating that code, which links them in a chain."
+ },
+ {
+  "id": "79e0e25097",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Block 41",
+  "note": "label inside a drawing: keep it about as long as the English (8 characters) or shorter"
+ },
+ {
+  "id": "67d21376c9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "after 19c2",
+  "note": "label inside a drawing: keep it about as long as the English (10 characters) or shorter"
+ },
+ {
+  "id": "953610d113",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Ann &#8594; Bob 0.5",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "7a7051f293",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Cy &#8594; Dee 1.2",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "7b5a3912fb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Eve &#8594; Fay 0.1",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "a23e42a4db",
+  "page": "index.html",
+  "kind": "html",
+  "en": "seal 7f3a",
+  "note": "label inside a drawing: keep it about as long as the English (9 characters) or shorter"
+ },
+ {
+  "id": "aded59d80c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Block 42",
+  "note": "label inside a drawing: keep it about as long as the English (8 characters) or shorter"
+ },
+ {
+  "id": "3ec58fcf28",
+  "page": "index.html",
+  "kind": "html",
+  "en": "after 7f3a",
+  "note": "label inside a drawing: keep it about as long as the English (10 characters) or shorter"
+ },
+ {
+  "id": "c8a2ec5534",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bob &#8594; Gil 0.2",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "9ac8498f4c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Dee &#8594; Ann 0.7",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "c5abfdff81",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hal &#8594; Cy 2.0",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "ea5be9a761",
+  "page": "index.html",
+  "kind": "html",
+  "en": "seal b81e",
+  "note": "label inside a drawing: keep it about as long as the English (9 characters) or shorter"
+ },
+ {
+  "id": "5c7c2caf3c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Block 43",
+  "note": "label inside a drawing: keep it about as long as the English (8 characters) or shorter"
+ },
+ {
+  "id": "2dbfd50ecf",
+  "page": "index.html",
+  "kind": "html",
+  "en": "after b81e",
+  "note": "label inside a drawing: keep it about as long as the English (10 characters) or shorter"
+ },
+ {
+  "id": "20fb731d5b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Fay &#8594; Ivy 0.3",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "907a2028ef",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Gil &#8594; Eve 0.1",
+  "note": "label inside a drawing: keep it about as long as the English (13 characters) or shorter"
+ },
+ {
+  "id": "de0ec4fcdb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Ann &#8594; Jo 0.4",
+  "note": "label inside a drawing: keep it about as long as the English (12 characters) or shorter"
+ },
+ {
+  "id": "da6bfb3289",
+  "page": "index.html",
+  "kind": "html",
+  "en": "seal 4d07",
+  "note": "label inside a drawing: keep it about as long as the English (9 characters) or shorter"
+ },
+ {
+  "id": "b8e222a7d8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Each block repeats the seal of the one before.",
+  "note": "label inside a drawing: keep it about as long as the English (46 characters) or shorter"
+ },
+ {
+  "id": "889407739c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Change an old entry and the seals stop matching.",
+  "note": "label inside a drawing: keep it about as long as the English (48 characters) or shorter"
+ },
+ {
+  "id": "131739e6a2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2009: money becomes a ledger. Each block locks the one before it."
+ },
+ {
+  "id": "9c5c2262e3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In 2008 banks trusted to hold other people's money failed, and were rescued with newly created money. Decades of work on digital cash had stalled on one point: every design still needed a trusted company in the middle. Satoshi's paper removed it."
+ },
+ {
+  "id": "445e051af4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "It described money with no issuer. A network of computers keeps a shared ledger, new coins appear on a schedule fixed in code, and the total can never pass 21 million. The first block, mined on 3 January 2009, carries a newspaper headline about a second bailout for banks."
+ },
+ {
+  "id": "6049bf0355",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Two stories on one timeline"
+ },
+ {
+  "id": "16ca08d2ae",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash and Ideal Money"
+ },
+ {
+  "id": "76cace4b9f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Digital cash and Bitcoin"
+ },
+ {
+  "id": "38a88b4e16",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash sends the NSA <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">hand-written letters</a> on a cipher machine and on codes that are exponentially hard to break. Declassified in 2012 (<a href=\"https://gwern.net/doc/cs/cryptography/nash/1955-nash\">transcript</a>)."
+ },
+ {
+  "id": "d24573542f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/David_Chaum\">David Chaum</a> publishes <a href=\"https://en.wikipedia.org/wiki/Blind_signature\">blind signatures</a>, the first design for untraceable digital payments."
+ },
+ {
+  "id": "e8467c4f77",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's first talk on Ideal Money, a year after <a href=\"https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences\">the Nobel</a>."
+ },
+ {
+  "id": "2e1428f727",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Adam Back's <a href=\"http://www.hashcash.org/papers/hashcash.pdf\">Hashcash</a>: make a computer do costly work to prove effort. Bitcoin mining uses it."
+ },
+ {
+  "id": "428c926ad1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Lectures at the <a href=\"https://en.wikipedia.org/wiki/European_School_of_Economics\">European School of Economics</a> in Italy, the basis of the later paper."
+ },
+ {
+  "id": "337895026a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Wei Dai's <a href=\"http://www.weidai.com/bmoney.txt\">b-money</a> and Nick Szabo's bit gold sketch money without a central issuer."
+ },
+ {
+  "id": "4f573f2586",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">\"Ideal Money\"</a> appears in the Southern Economic Journal, from a 2001 lecture in Tampa."
+ },
+ {
+  "id": "3cf43c2218",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)\">Hal Finney</a> builds reusable <a href=\"https://en.wikipedia.org/wiki/Proof_of_work\">proofs of work</a>."
+ },
+ {
+  "id": "f350982271",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2004 to 2005"
+ },
+ {
+  "id": "0c1947c6d1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Talks at Maryland, Dublin and Brown introduce \"asymptotically ideal money\"."
+ },
+ {
+  "id": "d632df48a1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm\">Lecture at NYU</a>. Central banks that target inflation admit they can control it, Nash says. Lower the targets step by step and money becomes \"asymptotically ideal\"."
+ },
+ {
+  "id": "ee598682b2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://bitcoin.org/bitcoin.pdf\">Bitcoin white paper</a>, 31 October."
+ },
+ {
+  "id": "96570d7147",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/History_of_bitcoin\">First block</a> on 3 January. First transaction, Satoshi to Hal Finney, on 12 January."
+ },
+ {
+  "id": "b1e9e8b3a7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://www.mathnet.ru/eng/cgtm56\">\"Ideal Money and Asymptotically Ideal Money\"</a> published."
+ },
+ {
+  "id": "a6a8e977cc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "10,000 bitcoin <a href=\"https://en.wikipedia.org/wiki/Special:Search/Bitcoin_Pizza_Day\">buy two pizzas</a> in May. Satoshi stops posting in December."
+ },
+ {
+  "id": "685ba5f556",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Last known Ideal Money lecture, in Hong Kong."
+ },
+ {
+  "id": "5c0d853a00",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The <a href=\"https://en.wikipedia.org/wiki/Mt._Gox\">Mt. Gox</a> exchange collapses. Forum rumours begin linking Nash to Bitcoin."
+ },
+ {
+  "id": "cdc97870cd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Abel_Prize\">Abel Prize</a> in May. Days later Nash and his wife Alicia die in a taxi crash in New Jersey."
+ },
+ {
+  "id": "bfe6c7ff6a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://en.wikipedia.org/wiki/Cryptocurrency_bubble\">First mass boom</a>. Price nears $20,000."
+ },
+ {
+  "id": "0101cb43f2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "El Salvador <a href=\"https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador\">makes Bitcoin legal tender</a>, then scales that back in 2025 under an IMF deal."
+ },
+ {
+  "id": "90ced457a9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "US regulators approve <a href=\"https://en.wikipedia.org/wiki/Special:Search/Bitcoin_exchange-traded_fund\">spot Bitcoin funds</a>. Price passes $100,000 in December."
+ },
+ {
+  "id": "665475a0ad",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The US creates a <a href=\"https://en.wikipedia.org/wiki/Special:Search/Strategic_bitcoin_reserve_(United_States)\">Strategic Bitcoin Reserve</a> from seized coins. Record high of $126,080 on 6 October."
+ },
+ {
+  "id": "a12b5d3362",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A <a href=\"https://www.theblock.co/post/396663\">New York Times investigation</a> names Adam Back as Satoshi. He denies it. Price falls by more than half."
+ },
+ {
+  "id": "9c3012d3c8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The people on the stage"
+ },
+ {
+  "id": "ba571f3c76",
+  "page": "index.html",
+  "kind": "html",
+  "en": "DC"
+ },
+ {
+  "id": "49e58f1dd8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "David Chaum"
+ },
+ {
+  "id": "f2487c406d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Cryptographer. Invented digital cash in the 1980s and founded DigiCash, which failed in 1998."
+ },
+ {
+  "id": "9fe2a1d8ed",
+  "page": "index.html",
+  "kind": "html",
+  "en": "British cryptographer. Hashcash is cited in the white paper. Now runs Blockstream."
+ },
+ {
+  "id": "2051b07679",
+  "page": "index.html",
+  "kind": "html",
+  "en": "WD"
+ },
+ {
+  "id": "ae8b26e575",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Wei Dai"
+ },
+ {
+  "id": "71aefefa9a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Proposed b-money in 1998, the first reference in the white paper."
+ },
+ {
+  "id": "1b55397a34",
+  "page": "index.html",
+  "kind": "html",
+  "en": "NS"
+ },
+ {
+  "id": "7126cd8e7c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nick Szabo"
+ },
+ {
+  "id": "05112371d9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Designed bit gold and coined \"smart contracts\". Often guessed to be Satoshi; denies it."
+ },
+ {
+  "id": "45cfc87c58",
+  "page": "index.html",
+  "kind": "html",
+  "en": "HF"
+ },
+ {
+  "id": "0617015529",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hal Finney"
+ },
+ {
+  "id": "b93f7eebde",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Received the first Bitcoin transaction and helped debug the software. Died in 2014."
+ },
+ {
+  "id": "e8dc99fe97",
+  "page": "index.html",
+  "kind": "html",
+  "en": "SN"
+ },
+ {
+  "id": "f8cf5e95d0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Author of the paper and the first software. Identity unknown. Holds about 1.1 million coins that have never moved."
+ },
+ {
+  "id": "70d9d68313",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Did Nash inspire it?"
+ },
+ {
+  "id": "b0598a61d3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "There is no documented link. The white paper lists eight references and Nash is not among them. Satoshi's messages never mention him. The shared ground is distrust of money that its issuer can dilute, which was common among cryptographers and readers of Hayek."
+ },
+ {
+  "id": "b61fe882a8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The designs point in opposite directions. Nash wanted the <em>value</em> of state money pinned to an index, with supply adjusting to keep it there. Bitcoin pins the <em>supply</em> and lets the value go wherever the market takes it. That is the \"too good\" money Nash warned about: built to be held."
+ },
+ {
+  "id": "8172a06f92",
+  "page": "index.html",
+  "kind": "html",
+  "en": "One change in demand, two designs"
+ },
+ {
+  "id": "acfbbb7964",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How many people want to hold this money"
+ },
+ {
+  "id": "1a7551184d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Less"
+ },
+ {
+  "id": "7f99d5f5f0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "More"
+ },
+ {
+  "id": "bbb78b397a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Play a boom and a bust"
+ },
+ {
+  "id": "cc31c53ee3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "People who want it"
+ },
+ {
+  "id": "43e9a4e619",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's way: the value is pinned"
+ },
+ {
+  "id": "45f236d109",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Coins in use"
+ },
+ {
+  "id": "2daf9dc8c0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "One coin buys"
+ },
+ {
+  "id": "f0a3b147ef",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The issuer mints coins when more people want them and withdraws coins when fewer do. Each coin keeps buying four apples."
+ },
+ {
+  "id": "2a440b8ec0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin's way: the supply is pinned"
+ },
+ {
+  "id": "aa54476bbd",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nobody can mint or withdraw coins, so the same coins go round more people or fewer, and what each one buys swings."
+ },
+ {
+  "id": "cc2f0de0a4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Demand is at its starting level. Both moneys are worth 100."
+ },
+ {
+  "id": "b7e7fea9ca",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A simplified model, with every number starting at 100: value equals demand divided by supply. The dashed line marks the start: five people, five stacks of coins, four apples a coin. The row marked \"held still\" is the one its design does not let move. Real markets are messier, but the direction is the point."
+ },
+ {
+  "id": "e915ec65cc",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How much Bitcoin actually moves?"
+ },
+ {
+  "id": "8160f69811",
+  "page": "index.html",
+  "kind": "html",
+  "en": "A fixed supply is only half the story, because much of that supply never comes to market. About 3.6 million coins have not moved in ten years or more, and Satoshi's 1.1 million have not moved since they were mined. Companies, funds and governments now hold about 3.6 million more, and companies added about 275,000 in the past year. Analysts class roughly two thirds of all mined coins as illiquid: held by owners who rarely sell."
+ },
+ {
+  "id": "ea8f71d604",
+  "page": "index.html",
+  "kind": "html",
+  "en": "All 21 million bitcoin, one dot for every 100,000"
+ },
+ {
+  "id": "59b0511022",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chart view"
+ },
+ {
+  "id": "c2cef6e3b3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "When it last moved"
+ },
+ {
+  "id": "812bf9862d",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Who holds it"
+ },
+ {
+  "id": "78a6294ac3",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "210 dots showing how the 21 million bitcoin divide"
+ },
+ {
+  "id": "ef6414c03b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "This is Nash's \"too good\" money at work. A coin expected to be worth more later is kept, so less and less of it is left to trade, and every change in demand lands on a thinner market. Two cautions belong here. A coin that has not moved may be lost, not held, and nobody can tell the two apart on the ledger. And holders do sell: in the first week of December 2026 long-term owners sent about 99,000 coins to exchanges."
+ },
+ {
+  "id": "159b4b6fb0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's word for the goal was <em>asymptotic</em>: money approaching a steady value step by step. Bitcoin has an asymptote too, but in its supply. The number of new coins halves about every four years and the last fraction is due around 2140, while the price is free to go anywhere."
+ },
+ {
+  "id": "cc992f4a1b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What the two do share is a rare mix of three subjects: game theory, the economics of money, and cryptography. Nash's interest in the third was unknown until 2012, when the NSA released <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">letters he wrote in 1955</a> proposing a cipher machine and arguing that good codes can be made too costly to break. That idea is the ground modern cryptography, and Bitcoin with it, stands on."
+ },
+ {
+  "id": "95e3018ec5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Next: Today"
+ },
+ {
+  "id": "1e53edddcb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "December 2026"
+ },
+ {
+  "id": "62aa7f17ae",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Where it stands"
+ },
+ {
+  "id": "6589c4b4f7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Each side of the old argument can point to evidence, and neither has won."
+ },
+ {
+  "id": "05b2551c5c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin in US dollars, 2012 to today"
+ },
+ {
+  "id": "da13baf230",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Record high"
+ },
+ {
+  "id": "350bfba2a0",
+  "page": "index.html",
+  "kind": "html",
+  "en": "6 October 2025"
+ },
+ {
+  "id": "720e3ac5c6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Low this month"
+ },
+ {
+  "id": "44f66d5d85",
+  "page": "index.html",
+  "kind": "html",
+  "en": "5 December 2026, 68% below the record"
+ },
+ {
+  "id": "37b35844e3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Now"
+ },
+ {
+  "id": "9eb675e2e7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "13 December 2026, 62% below the record"
+ },
+ {
+  "id": "381f471667",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Lowest on record"
+ },
+ {
+  "id": "566c21ff7e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "27 January 2012"
+ },
+ {
+  "id": "15778cebe8",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Chart scale"
+ },
+ {
+  "id": "987c066a5a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Growth scale"
+ },
+ {
+  "id": "18806f3f82",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Dollar scale"
+ },
+ {
+  "id": "1c1a646daa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Growth scale: each line up is ten times the one below, so every boom and crash shows at its true proportion."
+ },
+ {
+  "id": "306d173957",
+  "page": "index.html",
+  "kind": "html",
+  "en": "&#189; marks each halving, when the number of new coins paid to miners was cut in half. <span class=\"wideonly\">Dotted lines mark events that shook the market.</span>"
+ },
+ {
+  "id": "3b683372e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2013 to 2015"
+ },
+ {
+  "id": "28fbed517a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "$1,163 to $152"
+ },
+ {
+  "id": "cba6e46f6f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2017 to 2018"
+ },
+ {
+  "id": "c7e2e11210",
+  "page": "index.html",
+  "kind": "html",
+  "en": "$19,666 to $3,122"
+ },
+ {
+  "id": "b572732501",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2021 to 2022"
+ },
+ {
+  "id": "2b510c5a7b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "$69,000 to $15,479"
+ },
+ {
+  "id": "dd878629e2",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2025 to 2026"
+ },
+ {
+  "id": "51ef147b3f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "$126,272 to $40,782"
+ },
+ {
+  "id": "d21d3ea352",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The line is the weekly closing price and the pale band is each week's high and low. Grey stripes mark the four great falls, from each peak to the low that followed. Every peak has been higher than the last, and every fall has taken away most of it. The first exchange trades, in July 2010, were at about five cents. Prices are from the <a href=\"https://github.com/ff137/bitstamp-btcusd-minute-data\">Bitstamp exchange record</a>, which begins in 2012; other exchanges differ by a few hundred dollars, so CoinMarketCap gives the record as $126,080. The early-December fall was Bitcoin's worst week since 2022, and reports tied it partly to fears about quantum computing."
+ },
+ {
+  "id": "9d2b4f4798",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What has changed"
+ },
+ {
+  "id": "a185ece965",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin is now held by funds, companies and states. The US government holds roughly 328,000 coins in its reserve. Stablecoins, private tokens pegged to the dollar, total about $280 billion, down from a peak above $310 billion in May. A money with no pardoner exists and has survived seventeen years."
+ },
+ {
+  "id": "2b98e97438",
+  "page": "index.html",
+  "kind": "html",
+  "en": "What has not"
+ },
+ {
+  "id": "4455040382",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Every major economy still runs managed money with an inflation target near 2%. In a 2026 survey of central bank reserve managers, none had bought Bitcoin and just over half opposed a Bitcoin reserve. Nobody has built an ICPI."
+ },
+ {
+  "id": "b74b9db342",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The problems still open"
+ },
+ {
+  "id": "9882cb575a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Each question from the past has a version today."
+ },
+ {
+  "id": "b74d3bd866",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Newton's question: what is money tied to?"
+ },
+ {
+  "id": "7b231b994f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nothing fixed, since 1971. Its value rests on the promise of each central bank, and nobody has built a neutral anchor such as Nash's index."
+ },
+ {
+  "id": "9c1020bbb4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes's question: can it be managed well?"
+ },
+ {
+  "id": "0eef5e38e3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Managed money is still the rule everywhere. When the management slipped after the pandemic, US prices rose 8% in 2022 alone."
+ },
+ {
+  "id": "be0ea5f31a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek's question: who restrains the issuer?"
+ },
+ {
+  "id": "de79a47208",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Public debts are large, and inflation still quietly lightens them. Private issuers now exist as stablecoins, but each is a company that controls its own supply, and all of them copy the dollar."
+ },
+ {
+  "id": "26b4fe460a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash's question: does it hold for decades?"
+ },
+ {
+  "id": "6844c1f567",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Even at the 2% target, money loses half its value in 35 years. Pensions, mortgages and public works all sit at that long end."
+ },
+ {
+  "id": "69fcf9dbd4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Satoshi's question: can we do without trust?"
+ },
+ {
+  "id": "4071f0f4f9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin runs with no issuer, yet lost 68% of its price in fourteen months. It has removed the middleman, not the instability."
+ },
+ {
+  "id": "3754943b78",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Measured by Nash's own test, Bitcoin is a partial answer. It removed the pardoner, which he wanted. It is not a measuring stick: a unit that loses two thirds of its buying power in fourteen months cannot price a mortgage or a wage. Its supporters reply that stability comes with size and time. Its critics reply that a fixed supply guarantees swings. The ruler that does not shrink is still on the drawing board."
+ },
+ {
+  "id": "d867d428a8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Epilogue"
+ },
+ {
+  "id": "2de957ae38",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The author's view"
+ },
+ {
+  "id": "374da22537",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Everything above is history. What follows is my own reading of it, and you should weigh it as opinion."
+ },
+ {
+  "id": "acccfe41e1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "I believe money is leaving the Keynesian era for a post-Keynesian one, in the plain sense of whatever comes after Keynes."
+ },
+ {
+  "id": "dd2e0d3d30",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The Keynesian answer to every slump was to create money and to borrow. It worked for a long time. It also left a public debt so large that the usual tool, moving the base interest rate, has run out of room. Raise the rate and the debt becomes too heavy to carry. Cut it and money loses value faster. Governments need the borrowing and economies have been built around it, which is why neither can simply stop."
+ },
+ {
+  "id": "3bd43eed6a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The instability we live with now looks to me like a consequence of that corner, not a run of accidents."
+ },
+ {
+  "id": "b78a4245f6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Seen this way, Nash and Satoshi were working on one problem from two sides: how to move the world from one way of carrying value through time to another. In 2026 I think that move is under way everywhere: in how states borrow, in what people choose to save in, and in how public goods will be paid for."
+ },
+ {
+  "id": "969987f377",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Was Nash Satoshi?"
+ },
+ {
+  "id": "d68dfd2908",
+  "page": "index.html",
+  "kind": "html",
+  "en": "I find it hard to say so, and the reason is in the designs. Nash wanted money whose value stays level against an index of real goods, with inflation shrinking towards nothing. Bitcoin does something else. It caps the supply and lets any value at all attach to it, and its own asymptotic process, the slow issue of the last coins, is still running. A man who spent twenty years lecturing on stable value would not, I think, have built money that swings like this."
+ },
+ {
+  "id": "372d41e584",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Still, the two have a great deal in common. Both worked where game theory, the economics of money and cryptography meet, and very few people ever have. Nash's <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">1955 letters to the NSA</a> on codes that cannot be broken in practice, made public only in 2012, may turn out to be a key to the whole story."
+ },
+ {
+  "id": "2095db27ec",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Who, then?"
+ },
+ {
+  "id": "a893d83b9a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In my view it is not Adam Back, whatever the newspapers say. He was one of the very few who were in the movement from its first days, and his ideas, trials and errors paved the way. But I do not think he is Satoshi."
+ },
+ {
+  "id": "2c6be5a22f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Satoshi was active for a little over two years and then went silent. To me that points to an invented character. It may be a group of people behind one name. It may be someone who has since died and who wrote under an alter ego. Or it may have been an experiment that somebody set running. I cannot prove any of these."
+ },
+ {
+  "id": "3c9dd3a67f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "This page is my baseline for watching what happens next."
+ },
+ {
+  "id": "21b1bc48bb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The other reading. Many economists see the same facts differently: that public debt stays manageable while economies grow, and that central banks did bring the inflation of 2021 to 2023 back down with interest rates. Nothing on record links Nash to Bitcoin, and his NSA letters were still secret when Bitcoin was designed. Adam Back denies being Satoshi and no proof either way has been published. \"Post-Keynesian\" is also the name of an existing school of economics, which is not what is meant here."
+ },
+ {
+  "id": "1a0aca4daa",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Back to the start"
+ },
+ {
+  "id": "d92e53bb7b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The people"
+ },
+ {
+  "id": "da8ae764d1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Forbes Nash Jr."
+ },
+ {
+  "id": "f621a57f32",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John Harsanyi"
+ },
+ {
+  "id": "cd44c0af66",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Reinhard Selten"
+ },
+ {
+  "id": "9c6a40f598",
+  "page": "index.html",
+  "kind": "html",
+  "en": "All on Wikipedia."
+ },
+ {
+  "id": "63baa38b67",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The works"
+ },
+ {
+  "id": "187b77eb7c",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Newton, report on the gold and silver coin (1717): <a href=\"https://newtonproject.ox.ac.uk/catalogue/record/MINT00322\">The Newton Project, Oxford</a>; <a href=\"https://www.gold.org/sites/default/files/documents/1717sep21.pdf\">World Gold Council transcript</a>."
+ },
+ {
+  "id": "c36a45e247",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Ricardo, <i>The High Price of Bullion</i> (1810): in <a href=\"https://archive.org/details/economicessays00rica\">Economic Essays, Internet Archive</a>."
+ },
+ {
+  "id": "1d1dd81747",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes, <i>The Economic Consequences of the Peace</i> (1919): <a href=\"https://www.gutenberg.org/ebooks/15776\">Project Gutenberg</a>."
+ },
+ {
+  "id": "9de2426c78",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes, <i>A Tract on Monetary Reform</i> (1923): <a href=\"https://www.gutenberg.org/ebooks/65278\">Project Gutenberg</a>."
+ },
+ {
+  "id": "1af3c94b1e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynes, <i>The General Theory</i> (1936): <a href=\"https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money\">about the book</a> (still in copyright in some countries)."
+ },
+ {
+  "id": "05c4562315",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek, <i>Denationalisation of Money</i> (1976, third edition 1990): <a href=\"https://mises.org/library/denationalisation-money-argument-refined\">full text at the Mises Institute</a>, by arrangement with the Institute of Economic Affairs."
+ },
+ {
+  "id": "d8284bae3f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, \"Ideal Money\" (2002): <a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">Southern Economic Journal</a>."
+ },
+ {
+  "id": "22bf9b74fb",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, \"Ideal Money and Asymptotically Ideal Money\" (2009): <a href=\"https://www.mathnet.ru/eng/cgtm56\">Math-Net.Ru</a>; 2008 lecture text on his <a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm\">Princeton page</a>."
+ },
+ {
+  "id": "bcd25064af",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, letters to the National Security Agency on a cipher machine (1955, declassified 2012): <a href=\"letters.html\">all 18 pages with a transcript, on this site</a>; <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">scan of the originals (US government PDF)</a>; <a href=\"https://gwern.net/doc/cs/cryptography/nash/1955-nash\">typed transcript at gwern.net</a>; <a href=\"https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf\">notes by Rivest and Shamir</a>."
+ },
+ {
+  "id": "8cbcca5121",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Hayek, <i>Monetary Nationalism and International Stability</i> (1937): <a href=\"https://mises.org/library/book/monetary-nationalism-and-international-stability\">Mises Institute</a>. \"A Commodity Reserve Currency\" (1943): <a href=\"https://doi.org/10.2307/2226314\">Economic Journal</a>."
+ },
+ {
+  "id": "d8471e0c25",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Back, \"Hashcash: a denial of service counter-measure\" (2002): <a href=\"http://www.hashcash.org/papers/hashcash.pdf\">hashcash.org</a>."
+ },
+ {
+  "id": "553e7ad548",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Dai, \"b-money\" (1998): <a href=\"http://www.weidai.com/bmoney.txt\">weidai.com</a>."
+ },
+ {
+  "id": "0b4c734df1",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (2008): <a href=\"https://bitcoin.org/bitcoin.pdf\">bitcoin.org</a>."
+ },
+ {
+  "id": "144bb4ee07",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Sources and further reading"
+ },
+ {
+  "id": "fd93e5b637",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John F. Nash Jr., \"Ideal Money\", <i>Southern Economic Journal</i> 69(1), 2002, pp. 4 to 11. <a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">doi.org/10.1002/j.2325-8012.2002.tb00474.x</a>"
+ },
+ {
+  "id": "ac7e417a22",
+  "page": "index.html",
+  "kind": "html",
+  "en": "John F. Nash Jr., \"Ideal Money and Asymptotically Ideal Money\", <i>Contributions to Game Theory and Management</i> 2, 2009. <a href=\"https://www.mathnet.ru/eng/cgtm56\">mathnet.ru/eng/cgtm56</a>. The 2008 lecture text is on his <a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm\">Princeton page</a>."
+ },
+ {
+  "id": "f63bedaa1f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "J. M. Keynes, <a href=\"https://www.gutenberg.org/ebooks/65278\"><i>A Tract on Monetary Reform</i></a> (1923); <a href=\"https://en.wikipedia.org/wiki/The_Economic_Consequences_of_Mr._Churchill\"><i>The Economic Consequences of Mr Churchill</i></a> (1925); <a href=\"https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money\"><i>The General Theory of Employment, Interest and Money</i></a> (1936)."
+ },
+ {
+  "id": "a28093254e",
+  "page": "index.html",
+  "kind": "html",
+  "en": "F. A. Hayek, \"A Commodity Reserve Currency\", <i>Economic Journal</i> (1943); <a href=\"https://mises.org/library/denationalisation-money-argument-refined\"><i>Denationalisation of Money</i></a> (1976, expanded 1978)."
+ },
+ {
+  "id": "8cd6d0aa00",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Satoshi Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (2008). <a href=\"https://bitcoin.org/bitcoin.pdf\">bitcoin.org/bitcoin.pdf</a>"
+ },
+ {
+  "id": "f7514ce045",
+  "page": "index.html",
+  "kind": "html",
+  "en": "NSA, \"National Cryptologic Museum Opens New Exhibit on Dr. John Nash\" (2012). <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1630570/national-cryptologic-museum-opens-new-exhibit-on-dr-john-nash/\">nsa.gov</a>"
+ },
+ {
+  "id": "abf0d1bfa6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Sylvia Nasar, <i>A Beautiful Mind</i> (1998)."
+ },
+ {
+  "id": "87ba3916a5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The Block, \"NYT investigation suggests Adam Back may be Satoshi Nakamoto; he denies the claim\" (April 2026). <a href=\"https://www.theblock.co/post/396663\">theblock.co/post/396663</a>"
+ },
+ {
+  "id": "96087275d5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Portraits, from Wikimedia Commons, cropped: <a href=\"https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg\">Isaac Newton</a> by Godfrey Kneller, 1689 (public domain); <a href=\"https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg\">David Ricardo</a> by Thomas Phillips (public domain); <a href=\"https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg\">John Maynard Keynes</a>, 1929 (public domain); <a href=\"https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg\">Friedrich Hayek</a>, uploaded by DickClarkMises (<a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>); <a href=\"https://commons.wikimedia.org/wiki/File:John_Forbes_Nash,_Jr._by_Peter_Badge.jpg\">John Nash</a> by Peter Badge / Typos1 (<a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>). Full list in <a href=\"portraits/CREDITS.md\">portraits/CREDITS.md</a>."
+ },
+ {
+  "id": "e355738591",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin price history: Bitstamp BTC/USD record, 2012 to 13 December 2026, from the open dataset <a href=\"https://github.com/ff137/bitstamp-btcusd-minute-data\">ff137/bitstamp-btcusd-minute-data</a>."
+ },
+ {
+  "id": "25d558b0ed",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Bitcoin supply by age and ownership: <a href=\"https://coinpedia.org/research-report/bitcoins-idle-supply-how-much-btc-is-actually-working-in-the-economy/\">Coinpedia, \"Bitcoin's Idle Supply\"</a> (Glassnode data, October 2026); <a href=\"https://bitcoinyears.com/lost-bitcoin/\">The Lost Bitcoin Ledger</a>; <a href=\"https://river.com/research/bitcoin-ownership-data\">River, Bitcoin ownership distribution</a>; <a href=\"https://www.xapobank.com/en/blog/how-many-bitcoin-are-actually-left\">Xapo Bank, \"How many Bitcoin are actually left?\"</a>; <a href=\"https://cryptoslate.com/guides/who-owns-the-most-bitcoin/\">CryptoSlate</a>; <a href=\"https://gazewire.com/economy/fintech-and-crypto/bitcoin-s-december-selloff-reveals-shift-in-buyer-base-beyond-etfs\">GazeWire</a>."
+ },
+ {
+  "id": "db36d1cbe7",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Stablecoin sizes, December 2026: <a href=\"https://defillama.com/stablecoin/tether\">DefiLlama</a>; <a href=\"https://www.fool.com/research/largest-stablecoins/\">The Motley Fool</a>; <a href=\"https://university.cex.io/best-stablecoins/\">CEX.IO University</a>."
+ },
+ {
+  "id": "5e90917829",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Other price reports: <a href=\"https://coinmarketcap.com/currencies/bitcoin/historical-data/\">CoinMarketCap</a>; <a href=\"https://fortune.com/article/price-of-bitcoin-12-10-2026/\">Fortune</a>; <a href=\"https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-7-december-2026\">Admiral Markets</a>."
+ },
+ {
+  "id": "467663d280",
+  "page": "index.html",
+  "kind": "html",
+  "en": "US consumer prices since 1913: Federal Reserve Bank of Minneapolis, <a href=\"https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-\">Consumer Price Index, 1913 onward</a>, from US Bureau of Labor Statistics data."
+ },
+ {
+  "id": "19b67d6940",
+  "page": "index.html",
+  "kind": "html",
+  "en": "UK prices since 1750: Office for National Statistics composite price index, as tabulated at <a href=\"https://officialdata.org/articles/uk-composite-price-index-values-since-1750\">officialdata.org</a>."
+ },
+ {
+  "id": "3c9c9fa634",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Niall Ferguson and Moritz Schularick, \"The Empire Effect: The Determinants of Country Risk in the First Age of Globalization\" (2005). <a href=\"https://econwpa.ub.uni-muenchen.de/econ-wp/eh/papers/0509/0509002.pdf\">Working paper</a>."
+ },
+ {
+  "id": "6dfed319d4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Central Banking, \"Trends in reserve management 2026: survey results\". <a href=\"https://www.centralbanking.com/central-banks/reserves/7975827/trends-in-reserve-management-2026-survey-results\">centralbanking.com</a>"
+ },
+ {
+  "id": "db4931a81b",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Last updated 13 December 2026. This page explains ideas and history. It is not financial advice. Dates of early lectures follow Nash's own notes and university announcements; where sources differ, the earlier documented date is used."
+ },
+ {
+  "id": "js.say0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Today: 400 coins, 100 pizzas. Scroll, or move the sliders."
+ },
+ {
+  "id": "js.sayNoInfl",
+  "page": "index.html",
+  "kind": "js",
+  "en": "With no inflation, the 400 coins still buy 100 pizzas after {y}.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.sayInfl",
+  "page": "index.html",
+  "kind": "js",
+  "en": "After {y} at {r}% inflation, the same 400 coins buy {n}.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.years",
+  "page": "index.html",
+  "kind": "js",
+  "en": {
+   "one": "# year",
+   "other": "# years"
+  },
+  "note": "plural forms: return an object with the plural categories of your language (Intl.PluralRules), # is the number; keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.pizzas",
+  "page": "index.html",
+  "kind": "js",
+  "en": {
+   "one": "# pizza",
+   "other": "# pizzas"
+  },
+  "note": "plural forms: return an object with the plural categories of your language (Intl.PluralRules), # is the number; keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.icpiNames.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Copper",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Nickel",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Silver",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.3",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Tungsten",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.4",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Platinum",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.5",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Crude oil",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.6",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Shipping",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiNames.7",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Gold",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiStart",
+  "page": "index.html",
+  "kind": "js",
+  "en": "start",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiTime",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Time →",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiY",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Price, against its starting level",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.icpiLabel",
+  "page": "index.html",
+  "kind": "js",
+  "en": "ICPI: the average, smoothed",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzHeads.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Now",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzHeads.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Months",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzHeads.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Years",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzHeads.3",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Decades",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzHeads.4",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Centuries",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.0.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "groceries",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.1.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "wages, rent",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.2.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "a factory",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.2.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "loan",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.3.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "a house",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.4.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "a bridge,",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzSubs.4.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "a school",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzEx.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "A bicycle for a house",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzEx.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Groceries",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzEx.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "A loan to build a factory",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzEx.3",
+  "page": "index.html",
+  "kind": "js",
+  "en": "A house",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzEx.4",
+  "page": "index.html",
+  "kind": "js",
+  "en": "A bridge",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.hzQ",
+  "page": "index.html",
+  "kind": "js",
+  "en": "How long must the money keep its value?",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.moreTiles",
+  "page": "index.html",
+  "kind": "js",
+  "en": "More to the right"
+ },
+ {
+  "id": "js.prevTiles",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Previous tiles"
+ },
+ {
+  "id": "js.nextTiles",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Next tiles"
+ },
+ {
+  "id": "js.corrTitles.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Related: coffee, cocoa, shipping",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.corrTitles.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Unrelated parts",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.corrNotes.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "The index swings with the shared cost",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.corrNotes.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "The swings largely cancel",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.chapters.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Newton and gold"
+ },
+ {
+  "id": "js.chapters.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Keynes"
+ },
+ {
+  "id": "js.chapters.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Hayek"
+ },
+ {
+  "id": "js.chapters.3",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Nash"
+ },
+ {
+  "id": "js.chapters.4",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Satoshi and Bitcoin"
+ },
+ {
+  "id": "js.chapters.5",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Today"
+ },
+ {
+  "id": "js.readMin",
+  "page": "index.html",
+  "kind": "js",
+  "en": "about {n} min",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.readPct",
+  "page": "index.html",
+  "kind": "js",
+  "en": "{c}, {p}% read",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.read",
+  "page": "index.html",
+  "kind": "js",
+  "en": "read"
+ },
+ {
+  "id": "js.held",
+  "page": "index.html",
+  "kind": "js",
+  "en": "held still"
+ },
+ {
+  "id": "js.btcAria",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Bitcoin price in US dollars, weekly, 2012 to December 2026"
+ },
+ {
+  "id": "js.btcLowest",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Lowest {v}",
+  "note": "chart label: keep it about as long as the English or shorter; keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.btcRecord",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Record {v}",
+  "note": "chart label: keep it about as long as the English or shorter; keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.btcEvents.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Mt. Gox exchange collapses",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.btcEvents.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "FTX exchange collapses",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.btcEvents.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "US approves bitcoin funds",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.btcNow",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Now",
+  "note": "chart label: keep it about as long as the English or shorter"
+ },
+ {
+  "id": "js.btcLog",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Growth scale: each line up is ten times the one below, so every boom and crash shows at its true proportion."
+ },
+ {
+  "id": "js.btcLin",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Dollar scale: equal steps in dollars. The early years flatten to nothing, which is why the growth scale is the default."
+ },
+ {
+  "id": "js.dm0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Demand is at its starting level. Both moneys are worth 100."
+ },
+ {
+  "id": "js.dmUp",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Demand is up {p}%. Under Nash the issuer creates {p}% more money and the value stays at 100. Bitcoin cannot create coins, so its value rises {p}%.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.dmDown",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Demand is down {p}%. Under Nash the issuer withdraws {p}% of the money and the value stays at 100. Bitcoin cannot withdraw coins, so its value falls {p}%.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.dmPlay",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Play a boom and a bust"
+ },
+ {
+  "id": "js.stop",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Stop"
+ },
+ {
+  "id": "js.wf.age.key",
+  "page": "index.html",
+  "kind": "js",
+  "en": "<b>6.8 million coins</b>, about a third of all there will ever be, have not moved in five years or more."
+ },
+ {
+  "id": "js.wf.age.cap",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Coin ages from the Glassnode supply-by-age record for October 2026, when 20.1 million coins had been mined. The darkest group includes the coins usually counted as lost, estimated at 3 to 4 million, and Satoshi's. Tap a row to pick out its dots."
+ },
+ {
+  "id": "js.wf.age.rows.0.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Not moved in 10 years or more"
+ },
+ {
+  "id": "js.wf.age.rows.0.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "3.6 million"
+ },
+ {
+  "id": "js.wf.age.rows.0.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Includes Satoshi's 1.1 million and most lost coins"
+ },
+ {
+  "id": "js.wf.age.rows.1.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Not moved in 5 to 10 years"
+ },
+ {
+  "id": "js.wf.age.rows.1.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "3.2 million"
+ },
+ {
+  "id": "js.wf.age.rows.1.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Long-held, or lost"
+ },
+ {
+  "id": "js.wf.age.rows.2.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Moved in the last 5 years"
+ },
+ {
+  "id": "js.wf.age.rows.2.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "13.3 million"
+ },
+ {
+  "id": "js.wf.age.rows.2.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Includes coins bought and locked away by funds and companies"
+ },
+ {
+  "id": "js.wf.age.rows.3.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Not yet mined"
+ },
+ {
+  "id": "js.wf.age.rows.3.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "0.9 million"
+ },
+ {
+  "id": "js.wf.age.rows.3.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Released slowly until about 2140"
+ },
+ {
+  "id": "js.wf.who.key",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Individuals hold about <b>two thirds</b>. Companies, funds and governments together hold about a sixth."
+ },
+ {
+  "id": "js.wf.who.cap",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Ownership estimates from River for 1 December 2026. The last group is what remains of 21 million after the four named groups. Tap a row to pick out its dots."
+ },
+ {
+  "id": "js.wf.who.rows.0.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Individuals"
+ },
+ {
+  "id": "js.wf.who.rows.0.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "13.8 million"
+ },
+ {
+  "id": "js.wf.who.rows.0.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "About two thirds of all the coins there will ever be"
+ },
+ {
+  "id": "js.wf.who.rows.1.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Businesses"
+ },
+ {
+  "id": "js.wf.who.rows.1.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "1.7 million"
+ },
+ {
+  "id": "js.wf.who.rows.1.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Up about 275,000 in a year. One firm, Strategy, holds about 853,000"
+ },
+ {
+  "id": "js.wf.who.rows.2.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Funds and ETFs"
+ },
+ {
+  "id": "js.wf.who.rows.2.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "1.5 million"
+ },
+ {
+  "id": "js.wf.who.rows.2.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Largest is BlackRock's fund, about 710,000"
+ },
+ {
+  "id": "js.wf.who.rows.3.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Governments"
+ },
+ {
+  "id": "js.wf.who.rows.3.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "0.5 million"
+ },
+ {
+  "id": "js.wf.who.rows.3.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Mostly seized coins. The United States holds the most"
+ },
+ {
+  "id": "js.wf.who.rows.4.0",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Lost, Satoshi's, or not yet mined"
+ },
+ {
+  "id": "js.wf.who.rows.4.1",
+  "page": "index.html",
+  "kind": "js",
+  "en": "about 3.5 million"
+ },
+ {
+  "id": "js.wf.who.rows.4.2",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Out of reach of the market"
+ },
+ {
+  "id": "js.figure",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Figure {n}",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.figSep",
+  "page": "index.html",
+  "kind": "js",
+  "en": " | "
+ },
+ {
+  "id": "js.figEnd",
+  "page": "index.html",
+  "kind": "js",
+  "en": ". "
+ },
+ {
+  "id": "js.jStill",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Still buys everything it did, and a little more."
+ },
+ {
+  "id": "js.jLost",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Lost {p}% of what it could buy.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.jMost",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Most of it gone: {p}% of what it could buy.",
+  "note": "keep the {placeholders} exactly"
+ },
+ {
+  "id": "js.jPlay",
+  "page": "index.html",
+  "kind": "js",
+  "en": "Watch fifty years pass"
+ },
+ {
+  "id": "b7bd4cde0b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "John Nash's letters to the NSA, 1955: scans and transcript"
+ },
+ {
+  "id": "aeedf70b7d",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "All 18 pages of John Nash's 1955 correspondence with the US National Security Agency, with a page-by-page transcript."
+ },
+ {
+  "id": "55e1ddfb4b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Back to &ldquo;What is money?&rdquo;"
+ },
+ {
+  "id": "761f782723",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "John Nash's letters to the NSA, 1955"
+ },
+ {
+  "id": "504918d885",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In January 1955 John Nash, then 26 and teaching at MIT, wrote by hand to the US National Security Agency. He offered a cipher machine and a conjecture: that a well-built code takes exponentially more work to break as its key grows, so it can be made unbreakable in practice. The agency turned the machine down. The file stayed secret until 2012. Here are all 18 pages, each with a transcript beside it."
+ },
+ {
+  "id": "29b6c7fb21",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The order things happened"
+ },
+ {
+  "id": "f10d10a5d5",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The file is not in date order. To follow the exchange as it unfolded, read it this way."
+ },
+ {
+  "id": "436f221a09",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p4\">Pages 4 to 9</a>: Nash's first letter, on the principle behind unbreakable ciphers."
+ },
+ {
+  "id": "3471262c45",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p11\">Page 11</a>: the agency's reply of 12 January. The machine description has not arrived."
+ },
+ {
+  "id": "1e5bdedc8c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p2\">Pages 2 and 3</a>: Nash answers Major Grosjean and asks to be taken seriously."
+ },
+ {
+  "id": "825a4afa05",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p10\">Page 10</a>: the agency's reply of 25 January, asking for a description."
+ },
+ {
+  "id": "5dbb777ed5",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p12\">Pages 12 to 16</a>: Nash describes the machine, with drawings."
+ },
+ {
+  "id": "c76ff3d365",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "<a href=\"#p17\">Pages 17 and 18</a>: the agency declines on 3 March, and its internal note says why."
+ },
+ {
+  "id": "5a641b1811",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "All pages"
+ },
+ {
+  "id": "47d0ee15d7",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 1"
+ },
+ {
+  "id": "ba19b1bd16",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 2"
+ },
+ {
+  "id": "066339a36e",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 3"
+ },
+ {
+  "id": "c250ea1885",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 4"
+ },
+ {
+  "id": "a275b5a327",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 5"
+ },
+ {
+  "id": "7cc497d2fa",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 6"
+ },
+ {
+  "id": "aed3b98f05",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 7"
+ },
+ {
+  "id": "44718cddc8",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 8"
+ },
+ {
+  "id": "f41df5db91",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 9"
+ },
+ {
+  "id": "c302f444ba",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 10"
+ },
+ {
+  "id": "b5ee11dcf2",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 11"
+ },
+ {
+  "id": "e016834e8a",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 12"
+ },
+ {
+  "id": "46d2c049d0",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 13"
+ },
+ {
+  "id": "58b997efe3",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 14"
+ },
+ {
+  "id": "e029618647",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 15"
+ },
+ {
+  "id": "0f5c09c486",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 16"
+ },
+ {
+  "id": "1144d39b0b",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 17"
+ },
+ {
+  "id": "9127943e12",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Page 18"
+ },
+ {
+  "id": "12ceb6c573",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 1: Cover note"
+ },
+ {
+  "id": "774b6f9e68",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 1 of 18"
+ },
+ {
+  "id": "aa6f46b91a",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Cover note"
+ },
+ {
+  "id": "fd78af9190",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "US government"
+ },
+ {
+  "id": "773b3d76d1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Typed notice added when the file was released]"
+ },
+ {
+  "id": "d4480b1154",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Please Note: These FOLLOWING historical documents are PDF images of formerly classified carbon paper and letters that have been declassified. Due to the age and poor quality of some of the PDF images, a screen reader may not be able to process the images into word documents. In accordance with Sections 504 and 508 of the Rehabilitation Act of 1973, as amended, individuals may request that the government provide auxiliary aids, ALTERNATE FORMATS, or services to ensure effective communication of the substance of the documents. For such requests, please contact the Public Affairs Office at 301-688-6524."
+ },
+ {
+  "id": "ffaf2e181c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Next page"
+ },
+ {
+  "id": "b8c34f7c10",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 2: Nash to Major Grosjean, page 1"
+ },
+ {
+  "id": "3d4dcc431d",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 2 of 18"
+ },
+ {
+  "id": "f7432f2c3d",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Nash to Major Grosjean, page 1"
+ },
+ {
+  "id": "7f221cd6bf",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Nash, received 18 January 1955"
+ },
+ {
+  "id": "a42520c998",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Letterhead: Massachusetts Institute of Technology, Cambridge 39, Mass., Department of Mathematics. Pencilled at top: 236]"
+ },
+ {
+  "id": "49486451c6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Dear Major Grosjean,"
+ },
+ {
+  "id": "30f0f4c99f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I have written RAND concerning the machine description. This was handwritten and was sent to NSA late last spring, I believe, or sent to someone there. Essentially the same machine description was once sent to a Navy communication center in Washington, I think."
+ },
+ {
+  "id": "75d80941c8",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I have discussed the machine and general exponential conjecture with R.C. Blanchfield and A.M. Gleason who have worked for NSA. Recently a conversation with Prof. Hoffman"
+ },
+ {
+  "id": "da3e20f329",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[David Huffman]"
+ },
+ {
+  "id": "6b42e5f9cb",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "here indicated that he has recently been working on a machine with similar objectives. Since he will be consulting for NSA I shall"
+ },
+ {
+  "id": "6ebbebf461",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Previous page"
+ },
+ {
+  "id": "acd7edc2c7",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 3: Nash to Major Grosjean, page 2"
+ },
+ {
+  "id": "4cc689d10c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 3 of 18"
+ },
+ {
+  "id": "effd8fd869",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Nash to Major Grosjean, page 2"
+ },
+ {
+  "id": "23c78ef0cb",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "discuss my ideas with him. He has developed minimal redundancy coding methods."
+ },
+ {
+  "id": "bfa549f80b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I hope my handwriting, etc. do not give the impression I am just a crank or circle-squarer. My position here is Assist. Prof. of math. My best known work is in game theory (reprint sent separately). I mention these things only in the interest of securing a most careful consideration of the machine and ideas by your most competent associates."
+ },
+ {
+  "id": "696dc5c2ca",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "If the machine description does not turn up, I will prepare another. Also I shall be happy to provide any additional information or answer any queries to the best of my ability."
+ },
+ {
+  "id": "3f65db9404",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "With <u>many</u> thanks for your prompt reply, I am"
+ },
+ {
+  "id": "709d464028",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Sincerely Yours,<br>John Nash"
+ },
+ {
+  "id": "5115b92d7d",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 4: The enciphering letter, page 1"
+ },
+ {
+  "id": "35bb2fa2c0",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 4 of 18"
+ },
+ {
+  "id": "d33254b59f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 1"
+ },
+ {
+  "id": "80f9b53102",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Nash, early January 1955"
+ },
+ {
+  "id": "395253a768",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[MIT letterhead. Written at top: letter concerns ENCIPHERING]"
+ },
+ {
+  "id": "c4707abd9e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Dear Sirs:"
+ },
+ {
+  "id": "1b68d88528",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "An enciphering-deciphering machine (in general outline) of my invention has been sent to your organization by way of the RAND corporation. In this letter I make some remarks on a general principle relevant to enciphering in general and to my machine in particular. This principle seems quite important to me, and I have some reason to believe you may not be fully aware of it."
+ },
+ {
+  "id": "4095d46967",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Consider an enciphering process with a finite \"key\", operating on binary messages. Specifically, we can assume the process described by a function"
+ },
+ {
+  "id": "d75c901f67",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "y<sub>i</sub> = F(&alpha;<sub>1</sub>, &alpha;<sub>2</sub>, &hellip; &alpha;<sub>r</sub>; x<sub>i</sub>, x<sub>i&minus;1</sub>, x<sub>i&minus;2</sub>, &hellip; x<sub>i&minus;n</sub>)"
+ },
+ {
+  "id": "13d5b31720",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "where the &alpha;'s, x's, and y's are mod 2 and where if x<sub>i</sub> is changed, with the other x's and &alpha;'s left fixed then y<sub>i</sub> is changed."
+ },
+ {
+  "id": "228aa54176",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 5: The enciphering letter, page 2"
+ },
+ {
+  "id": "4411b7cab4",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 5 of 18"
+ },
+ {
+  "id": "8015606f53",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 2"
+ },
+ {
+  "id": "6cc75bbee9",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The &alpha;'s denote the \"key\" containing r bits of information. n is the maximum span of the \"memory\" of the process. If n were &infin; the arguments given below would not be basically altered."
+ },
+ {
+  "id": "755f3bb950",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "To consider the resistance of an enciphering process to being broken we should assume that at same times the enemy knows everything but the key being used and to break it need only discover the key from this information."
+ },
+ {
+  "id": "0d15306d56",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "We see immediately that <u>in principle</u> the enemy needs very little information to begin to break down the process. Essentially, as soon as r bits of enciphered message have been transmitted the key is about determined. This is no security, for a practical key should not be too long. But this does not consider how easy or difficult it is for the enemy to make the computation determining the key. If this computation"
+ },
+ {
+  "id": "0861ee2fe9",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 6: The enciphering letter, page 3"
+ },
+ {
+  "id": "d8cade1ca1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 6 of 18"
+ },
+ {
+  "id": "63cb8e0016",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 3"
+ },
+ {
+  "id": "4b0ae83eb0",
+  "page": "letters.html",
+  "kind": "html",
+  "en": ", although possible in principle, were sufficiently long at best then the process could still be secure in a practical sense."
+ },
+ {
+  "id": "ee59432156",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The most direct computation proceedure would be for the enemy to try all 2<sup>r</sup> possible keys, one by one. Obviously this is <u>easily</u> made impractical for the enemy by simply choosing r large enough."
+ },
+ {
+  "id": "319bc631fa",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In many cruder types of enciphering, particularly those which are not auto-coding, such as substitution ciphers [letter for letter, letter pair for letter pair, triple for triple..] shorter means for computing the key are feasible, essentially because the key can be determined piece meal, one substitution at a time."
+ },
+ {
+  "id": "b4303ac75c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "So a logical way to classify enciphering processes is by the way in which the computation length for the computation of the key increases with increasing length of the key. This is at best exponential"
+ },
+ {
+  "id": "7c857ed6a9",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 7: The enciphering letter, page 4"
+ },
+ {
+  "id": "5c96eb0540",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 7 of 18"
+ },
+ {
+  "id": "23092e2c23",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 4"
+ },
+ {
+  "id": "80532d1ed1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "and at worst probably a relatively small power of r, ar<sup>2</sup> or ar<sup>3</sup>, as in substitution ciphers."
+ },
+ {
+  "id": "31ea5c188e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Now my general conjecture is as follows: For almost all sufficiently complex types of enciphering, especially where the instructions given by different portions of the key interact complexly with each other in the determination of their ultimate effects on the enciphering, the mean key computation length increases exponentially with the length of the key, or in other words, with the information content of the key."
+ },
+ {
+  "id": "169cd3068c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The significance of this general conjecture, assuming its truth, is easy to see. It means that it is quite feasible to design ciphers that are effectively unbreakable. As ciphers become more sophisticated the game of cipher breaking by skilled teams, etc., should become a thing of the past."
+ },
+ {
+  "id": "8ac17eb7ac",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[A reader at the agency marked the last paragraph with a heavy line in the margin]"
+ },
+ {
+  "id": "984f8928d2",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 8: The enciphering letter, page 5"
+ },
+ {
+  "id": "046eda3e4d",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 8 of 18"
+ },
+ {
+  "id": "4b4d11c22f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 5"
+ },
+ {
+  "id": "fc2e746c3c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The nature of this conjecture is such that I cannot <u>prove</u> it, even for a special type of cipher. Nor do I expect it to be proven. But this does not destroy its significance. The probability of the truth of the conjecture can be guessed at on the basis of experience with enciphering and deciphering."
+ },
+ {
+  "id": "f4d6ce6b06",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "If qualified opinions incline to believe in the exponential conjecture then I think we (the U.S.) can not afford not to make use of it. Also we should try to keep track of the progress of foreign nations towards \"unbreakable\" types of ciphers."
+ },
+ {
+  "id": "6d19fd1fa2",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Since the U.S. presumably does not want other nations to use ciphers we cannot expect to break, this general principle should probably be studied but kept secret."
+ },
+ {
+  "id": "f582283d79",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I believe the enciphering-deciphering machine I invented and had transmitted to the N.S.A. via RAND has this \"unbreakable\" property. In addition it has several other advantages in that"
+ },
+ {
+  "id": "1dcd961865",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 9: The enciphering letter, page 6"
+ },
+ {
+  "id": "e19c1beb2f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 9 of 18"
+ },
+ {
+  "id": "5471d19b71",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The enciphering letter, page 6"
+ },
+ {
+  "id": "2266d3e346",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "the same physical machine would function both for ciphering and deciphering and that it is auto-synchronizing and recovers after isolated errors in transmission. These properties are not typical of enciphering systems which are auto-coding. Also it is suitable for an all electronic, ultra rapid, embodyment."
+ },
+ {
+  "id": "04402269d1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I do not expect any informative answer to this letter, yet it would be nice to have some sort of answer. I would be happy to explain more fully anything which is not clear in my letter, or to amplify on it."
+ },
+ {
+  "id": "804ccce666",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I have been treating my ideas as information deserving some secrecy precautions, yet I feel it is important to communicate them to the right people. I hope the material in this letter can obtain prompt consideration by very highly competent men, versed in the field."
+ },
+ {
+  "id": "439e34b924",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Sincerely,<br>John Nash<br>Asst. Prof. Math."
+ },
+ {
+  "id": "da74d9c786",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 10: The agency's second reply"
+ },
+ {
+  "id": "af27b6b985",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 10 of 18"
+ },
+ {
+  "id": "8c979e395e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The agency's second reply"
+ },
+ {
+  "id": "2feb906fa9",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "NSA, 25 January 1955"
+ },
+ {
+  "id": "bb17150a97",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Typed carbon copy. Serial: 531, stamped 25 JAN 1955]"
+ },
+ {
+  "id": "d6aa77bae7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Mr. John Nash<br>Department of Mathematics<br>Massachusetts Institute of Technology<br>Cambridge 39, Massachusetts"
+ },
+ {
+  "id": "b5b0d47126",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Dear Mr. Nash:"
+ },
+ {
+  "id": "cfcf4c39f3",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Your recent letter, received 18 January 1955, is noted. Technicans at this Agency recall a very interesting discussion with you which took place approximately four years ago, and will welcome the opportunity to examine your ideas on the subject of cryptography."
+ },
+ {
+  "id": "8ec161fed9",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "A check within this Agency has, unfortunately, disclosed no information on your machine. A description of the principles involved will be appreciated."
+ },
+ {
+  "id": "99e75ff61c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Sincerely,"
+ },
+ {
+  "id": "98e755d499",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "E. M. Gibson<br>Lt. Col., AGC<br>Assistant Adj. Gen."
+ },
+ {
+  "id": "ae6fd5a155",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "cc: AG<br>C/S<br>COMSEC (3)<br>412"
+ },
+ {
+  "id": "c09c8a6847",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "M/R: In Jan 1955, Mr. Nash offered general remarks on cryptography and requested evaluation of descriptive material which he had forwarded through Rand Corp. NSA Ser 236, 12 Jan 55 informed Mr. Nash that the material had not arrived. Mr. Nash in letter rec'd 18 Jan 55 states the material was sent to NSA and to a Navy Communication Center in Wash. late last spring. A check of Agency records and discussions with various individuals (R/D mathematicians and persons who might have had contact with Rand Corp.) within the Agency has uncovered nothing concerning the system. This correspondence requests a description of the machine."
+ },
+ {
+  "id": "337d067884",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In 1950 Mr. Nash submitted material, in interview, which was evaluated by NSA as not suitable."
+ },
+ {
+  "id": "8a2c53675c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "M. A. Lyons, 4128, 60372, in"
+ },
+ {
+  "id": "11e5352d0a",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Signed over the name. Handwritten filing marks at the foot: 3, C/Sec 2-2]"
+ },
+ {
+  "id": "11a42ab2d7",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 11: The agency's first reply"
+ },
+ {
+  "id": "ecc89fd1f0",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 11 of 18"
+ },
+ {
+  "id": "86afca89c7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The agency's first reply"
+ },
+ {
+  "id": "a9840da898",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "NSA, 12 January 1955"
+ },
+ {
+  "id": "b86eab50d3",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Typed carbon copy. Serial: 236, stamped 12 JAN 1955]"
+ },
+ {
+  "id": "07e3f4e80f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Reference is made to your recent letter concerning enciphering processes. The information regarding the general principles has been noted with interest. It will be considered fully, and particularly in connection with your enciphering-deciphering machine."
+ },
+ {
+  "id": "2138ef50a0",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The description of your machine has not yet been received from the Rand Corporation. As soon as details are received, the machine will be studied to determine whether it is of interest to the Government."
+ },
+ {
+  "id": "2a618cc4d5",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The presentation for appraisal of your ideas for safeguarding communications security is very much appreciated."
+ },
+ {
+  "id": "93005a30b7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[initials faint]"
+ },
+ {
+  "id": "69624f80cc",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "GROSJEAN<br>MAJOR, WAC<br>Actg. Asst. Adjutant General"
+ },
+ {
+  "id": "9d1028586b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "M/R: Mr. Nash offers remarks on a general principle relevant to enciphering in general and to his machine in particular. The machine, which he is sending via the Rand Corporation, has not yet been received."
+ },
+ {
+  "id": "b4d9cae283",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "This letter informs Mr. Nash that his remarks are being noted and that the machine will be studied as soon as details are received. This reply coordinated with Mr. M. M. Mathews, NSA-31. This is an interim reply."
+ },
+ {
+  "id": "748e4c5494",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Signed. Handwritten filing marks at the foot: 2, C/SEC 2-2]"
+ },
+ {
+  "id": "908f85d716",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 12: The machine, page 1"
+ },
+ {
+  "id": "d1041f1fc1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 12 of 18"
+ },
+ {
+  "id": "ccd465289e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The machine, page 1"
+ },
+ {
+  "id": "7d72b961c7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Nash, received 17 February 1955"
+ },
+ {
+  "id": "cdb69a3fcb",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[MIT letterhead. Page number 1, circled]"
+ },
+ {
+  "id": "7d4c014760",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "E.M. Gibson, Lt. Col., AGC, Asst. Adj. Gen.<br>Dear Sir:"
+ },
+ {
+  "id": "424d0ee980",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Here is a description of my enciphering-deciphering machine."
+ },
+ {
+  "id": "e531bd73b6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Drawing, top: the Transmitting Arrangement. A circle D, labelled in pencil &ldquo;permutation chooser&rdquo;, feeds a box P, &ldquo;Permuter-Reverser&rdquo;, which feeds A, &ldquo;Adder mod 2&rdquo;. The clear input enters A. The ciphered output leaves A and also loops back to D]"
+ },
+ {
+  "id": "d3afa1a8ba",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Drawing, below: the Receiving Arrangement. The ciphered input goes to R, &ldquo;Retarder&rdquo;, then D, then P, then A, and also directly to A. The deciphered output leaves A]"
+ },
+ {
+  "id": "d3b08d9e54",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In the receiving arrangement the same components are used except for the addition of the retarder, which is a one-unit delay. The messages are to be sequences of binary digits (numbers mod 2). The machines work on a cycling basis, performing certain operations"
+ },
+ {
+  "id": "8ffdf31a00",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 13: The machine, page 2"
+ },
+ {
+  "id": "288c42c6f9",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 13 of 18"
+ },
+ {
+  "id": "2218d436c1",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The machine, page 2"
+ },
+ {
+  "id": "ff451e1617",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "during each cycle."
+ },
+ {
+  "id": "ed685c6eeb",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "During each cycle the adder, A, takes in two digits and adds them and sends on the sum obtained from the previous addition. The delay in this addition necessitates the retarder, R, in the receiving circuit."
+ },
+ {
+  "id": "c689e61024",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The permuter will be described in more detail below. It takes in a digit from D during each cycle and also puts out a number. What it does, which is the choice between two permutations is determined by what digit (1 or 0) is in D at the time. The permuter always has a number of digits remembered within it. Each cycle it shuffles them around, changing some 1's to zeros, sends one digit on, and takes in a digit from D."
+ },
+ {
+  "id": "cf5e3bd79b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In operation the input of the receiver is the output of the transmitter. So the input to R is the same as the input to D in the transmitter. Hence the output of P in the receiver is the same as the out-put of P in the transmitter, except for a one-unit lag."
+ },
+ {
+  "id": "6bc041a2fe",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 14: The machine, page 3"
+ },
+ {
+  "id": "6a8b8d5671",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 14 of 18"
+ },
+ {
+  "id": "c790dea6fe",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The machine, page 3"
+ },
+ {
+  "id": "16824afb39",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "So the adder A in the receiver gets: (1) the out-put of A in the transmitter, and (2) the <u>previous</u> input from P<sub>(trans.)</sub> to A<sub>(trans)</sub>. Now since binary addition is the same as binary subtraction (i.e. + &amp; &minus; mod 2 are the same) the output of A<sub>(receiv.)</sub> will be the previous input to A<sub>(trans.)</sub> from the input to the transmitter, i.e., it will be the clear or unciphered message."
+ },
+ {
+  "id": "49a20235a7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The permuter, P, and \"decider\", D, work as follows, illustrated by example:"
+ },
+ {
+  "id": "f4400f880f",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Drawing: D feeds the first of seven storage circles inside a dashed outline marked P. Red and blue arrows join the circles, each arrow carrying a small box marked + or &minus;. A key beside D reads &ldquo;0 blue perm., 1 red perm.&rdquo; Two arrows leave the outline to the right, marked &ldquo;out&rdquo;]"
+ },
+ {
+  "id": "f479836891",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 15: The machine, page 4"
+ },
+ {
+  "id": "943ac8c4a9",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 15 of 18"
+ },
+ {
+  "id": "5af9003ca6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The machine, page 4"
+ },
+ {
+  "id": "50b061631e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The circles represent places where a digit can be stored. During each cycle either the red permutation of digits or the blue takes place. This is decided by the digit in D at the beginning of the cycle. The D digit moves to the first circle or storage place in P during the cycle after it has determined the choice of the permutation."
+ },
+ {
+  "id": "cf84d69a20",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Both permutations should cycle through all the places in P, so that a digit would be carried through all of them and out under its action alone."
+ },
+ {
+  "id": "71009b49a4",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "In addition to moving digits around the permutations can change 1's to 0's and v.v. For example"
+ },
+ {
+  "id": "977c4d0831",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Drawing: a circle, an arrow carrying a box marked &minus;, a second circle]"
+ },
+ {
+  "id": "b1161f0415",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "represents a shift of the digit in the left circle to the right with this change"
+ },
+ {
+  "id": "9c2e7a8edd",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[&minus;] &nbsp; 1 &rarr; 0 &nbsp;&nbsp; 0 &rarr; 1<br>(For [+] &nbsp; 1 &rarr; 1 &nbsp;&nbsp; 0 &rarr; 0)"
+ },
+ {
+  "id": "a78fea1fed",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 16: The machine, page 5"
+ },
+ {
+  "id": "a9d9e511d5",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 16 of 18"
+ },
+ {
+  "id": "27a06af1c6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The machine, page 5"
+ },
+ {
+  "id": "fccad00be0",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The \"key\" for the enciphering machine is the choice of the permutations. If there are n storage points in P, not counting the first one, which receives the digit from D, then there are"
+ },
+ {
+  "id": "b79b1e35a4",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[n! 2<sup>n+1</sup>]<sup>2</sup> &nbsp; possible keys."
+ },
+ {
+  "id": "b636273121",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "I guess I can rely on your people to check on the possession of this machine of the various properties I claimed for it in a previous letter. I hope the correspondence I have sent in receives careful attention from the most qualified people, because I think the basic points involved are very important."
+ },
+ {
+  "id": "8a6fbea3b6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Sincerely,<br>John Nash<br>Assist. Prof. Math."
+ },
+ {
+  "id": "1de37ef274",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "P.S. Various devices could be added to the machine, but I think it would generally be better to enlarge the permuter than to add anything. Of course error-correcting coding could occasionally be a useful adjunct."
+ },
+ {
+  "id": "f3c8148d8f",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 17: The agency declines"
+ },
+ {
+  "id": "d6634f913c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 17 of 18"
+ },
+ {
+  "id": "7b0b498776",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The agency declines"
+ },
+ {
+  "id": "dc854bc186",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "NSA, 3 March 1955"
+ },
+ {
+  "id": "5e66e16002",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Typed carbon copy. Serial: 1358, stamped 3 MAR 1955. Handwritten at top: file]"
+ },
+ {
+  "id": "ec2a4ade09",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Reference is made to your letter received in this Agency on 17 February 1955."
+ },
+ {
+  "id": "af6338426c",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The system which you describe has been very carefully examined for possible application to military and other government use. It has been found that the cryptographic principles involved in your system, although ingenious, do not meet the necessary security requirements for official application."
+ },
+ {
+  "id": "2fa4aa25e8",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Unfortunately it is impossible to discuss any details in this letter. Perhaps in the future another opportunity will arise for discussion of your ideas on the subject of cryptography."
+ },
+ {
+  "id": "0574bbc0dd",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Although your system cannot be adopted, its presentation for appraisal and your generosity in offering it for official use are very much appreciated."
+ },
+ {
+  "id": "4a6f80894a",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "It is regretted that a more favorable reply cannot be given."
+ },
+ {
+  "id": "59c80f5e61",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "(M/R ATTACHED)"
+ },
+ {
+  "id": "81956256b6",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Handwritten filing marks at the foot: C/Sec 2-2, 13]"
+ },
+ {
+  "id": "29add051c1",
+  "page": "letters.html",
+  "kind": "attr",
+  "en": "Scan of page 18: The agency's internal note"
+ },
+ {
+  "id": "0b6d70fc54",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Page 18 of 18"
+ },
+ {
+  "id": "53fbb0686b",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "The agency's internal note"
+ },
+ {
+  "id": "1e8598b898",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "NSA, attached to the 3 March 1955 reply"
+ },
+ {
+  "id": "8d2fbdadee",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Typed memorandum for the record]"
+ },
+ {
+  "id": "841781332a",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "M/R: In Jan 55 Mr. Nash offered general remarks on cryptography and requested evaluation of descriptive material which he had forwarded through Rand Corp. The material was not received from Rand Corp. Dr. Campaigne received a letter from Mr. Nash inclosing a copy of the letter (5 Apr 54) from Rand which transmitted this material to NSA. This material was found in R/D files. In the meantime Mr. Nash sent a handwritten description of his enciphering-deciphering machine."
+ },
+ {
+  "id": "64cdf212e7",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Mr. Nash proposes a permuting cipher-text auto-key principle which has many of the desirable features of a good auto-key system; but it affords only limited security, and requires a comparatively large amount of equipment. The principle would not be used alone in its present form and suitable modification or extension is considered unlikely, unless it could be used in conjunction with other good auto-key principles."
+ },
+ {
+  "id": "be1939852d",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "This correspondence informs Mr. Nash that his system does not meet necessary security requirements; and expresses pleasure at the thought of an opportunity to discuss Mr. Nash's ideas on cryptography again. Such a discussion took place in 1950 when Mr. Nash submitted material, in interview, which was evaluated by NSA as unsuitable."
+ },
+ {
+  "id": "b8e50d2c7e",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "An interesting pamphlet on Non-Cooperative Games, written by Mr. Nash was also sent to this Agency by the author for our information."
+ },
+ {
+  "id": "8054d03ec8",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Dr. Campaigne has been informed that the reply has been written and is not interested in further coordination."
+ },
+ {
+  "id": "c8ea80335d",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "MALyons, 4128/60372/rwb"
+ },
+ {
+  "id": "84a0380e88",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "[Signed over the name]"
+ },
+ {
+  "id": "fe74280bf8",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Back to the top"
+ },
+ {
+  "id": "00616ac55a",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "About the transcript. It follows each page line for line in sense, keeping Nash's own spelling (&ldquo;proceedure&rdquo;, &ldquo;embodyment&rdquo;). Words he crossed out are left out. Notes in italics and square brackets are editorial: they describe letterheads, stamps and drawings. The name written &ldquo;Hoffman&rdquo; on page 2 is the MIT professor David Huffman."
+ },
+ {
+  "id": "f3ddbecfad",
+  "page": "letters.html",
+  "kind": "html",
+  "en": "Source: <a href=\"https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF\">NASH_LETTERS1.PDF</a>, released by the National Security Agency in January 2012. See also the agency's <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1630570/national-cryptologic-museum-opens-new-exhibit-on-dr-john-nash/\">announcement</a>, and <a href=\"https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf\">Rivest and Shamir's notes</a> on what the letters anticipated."
+ }
+]
