@@ -522,6 +522,9 @@ html.motion .bar.then{transition:none}
 .motion .lmc.on .ln{stroke-dashoffset:0}
 .motion .lmc .lb{opacity:0;transition:opacity .5s ease 1.3s}
 .motion .lmc.on .lb{opacity:1}
+.bridge{margin:30px 0 6px;padding:18px 20px;border-radius:6px;background:var(--sheet);border-left:5px solid var(--nash);border-right:5px solid var(--btc)}
+.bridge h3{margin-top:0}
+.bridge p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -780,9 +783,21 @@ html.motion .bar.then{transition:none}
 
 <!-- IDEAL MONEY -->
 <section class="ch c-nash" id="ideal">
-  <p class="yrs">1995 to 2011</p>
+  <p class="yrs">1997 to 2013</p>
   <h2>Ideal Money</h2>
   <p class="sum">After the Nobel, Nash spent about sixteen years lecturing on one idea: money should be a standard of measurement that no government can bend.</p>
+  <h3>How the idea took shape</h3>
+  <ul class="dates">
+    <li><span class="y">1997</span><span>In October Nash gives his first lectures on Ideal Money, at the European School of Economics in Italy. He dates the idea to them in his own <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Beijing.2002/idemo.finer.c.html">note on the text</a>.</span></li>
+    <li><span class="y">1998 to 2000</span><span>The same talk at Northwestern, at Yale and in Athens.</span></li>
+    <li><span class="y">After 1997</span><span>Economists at Princeton point him to Friedrich Hayek. Nash writes that "my thinking is apparently quite parallel to his thinking in relation to money". He names no difference. This page sees one in the two plans themselves: Hayek wanted private banks competing with state money, Nash wanted national currencies held to an index by public authorities.</span></li>
+    <li><span class="y">2001</span><span>Keynote lecture at the <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Tampa-SEA/memo.21.Nov.2001">Southern Economic Association in Tampa</a>, 17 to 18 November. The same autumn he drafts "asymptotically ideal money".</span></li>
+    <li><span class="y">2002</span><span><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">"Ideal Money"</a>, <i>Southern Economic Journal</i> 69(1): the paper that sets out the whole proposal, including the ICPI.</span></li>
+    <li><span class="y">2002 to 2005</span><span>"Asymptotically ideal money", first presented at the University of Massachusetts at Amherst (<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc">his 2005 text</a>), then at Penn State, Georgetown, <a href="https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event">Maryland</a>, Warwick, <a href="https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/">Trinity College Dublin</a> and <a href="https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/">Brown</a>.</span></li>
+    <li><span class="y">2008</span><span><a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">Lecture at New York University</a>, 15 February, published in 2009 as <a href="https://www.mathnet.ru/eng/cgtm56">"Ideal Money and Asymptotically Ideal Money"</a>: the fullest statement of the gradual path.</span></li>
+    <li><span class="y">2011</span><span>"Ideal Money and the Motivation of Savings and Thrift", filmed at <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Lindau</a> on 25 August and at the <a href="https://www.youtube.com/watch?v=Je22xKQekCk">University of Scranton</a> on 16 November. Talks in Beijing and Hong Kong the same autumn.</span></li>
+    <li><span class="y">2013</span><span>Last known Ideal Money lecture, in <a href="https://www.osce.org/bishkek/102073">Bishkek, Kyrgyzstan</a>, in May.</span></li>
+  </ul>
   <p>He accused "Keynesians" of teaching the public that "bad money is better than good money". He described central banks as pardoners: by printing money they forgive debts, including their own, and savers pay. His remedy has three parts.</p>
 
   <div class="scene" id="icpi" style="--len:380vh"><div class="pin"><div class="frame steps">
@@ -847,7 +862,11 @@ html.motion .bar.then{transition:none}
     <div><h3>His own warning</h3><p>Money can be too good. If a currency reliably gains value, the world hoards it as a free safe-deposit box and it stops circulating. Nash's answer: what long contracts need is a predictable rate, not necessarily zero.</p></div>
     <div><h3>What critics say</h3><p>Commodity prices swing far more than shop prices, so an ICPI peg could force deflation after an oil shock. It removes the power to respond to a crisis. And the idea is close to older plans by Benjamin Graham and Hayek. Most monetary economists ignored the paper.</p></div>
   </div>
-  <p class="fine">Nash wrote that he learned of Hayek's work only after his 1997 lectures, and found his own thinking close to it.</p>
+  <div class="bridge">
+    <h3>From Ideal Money to Bitcoin</h3>
+    <p>Ideal Money and Bitcoin start from the same complaint: money whose issuer can dilute it. Three months after the white paper, Satoshi Nakamoto put it this way: "The central bank must be trusted not to debase the currency", and history, he added, is full of breaches of that trust (<a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">11 February 2009</a>).</p>
+    <p>The answers differ. Nash kept a public authority and took away its freedom: the value is pinned to an index and the amount follows. Satoshi took the authority away altogether: the amount is pinned by software and the value follows. No document shows Satoshi read Nash, and neither Nash nor Hayek is among the white paper's eight references. Ideal Money is one of the ideas Bitcoin grew out of in spirit, not in design.</p>
+  </div>
 </section>
 
 <!-- CLOSEST -->
@@ -885,19 +904,19 @@ html.motion .bar.then{transition:none}
   <div class="lanes">
     <div class="ev n"><span class="y">1955</span><p>Nash sends the NSA <a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">hand-written letters</a> on a cipher machine and on codes that are exponentially hard to break. Declassified in 2012 (<a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">transcript</a>).</p></div>
     <div class="ev b"><span class="y">1983</span><p><a href="https://en.wikipedia.org/wiki/David_Chaum">David Chaum</a> publishes <a href="https://en.wikipedia.org/wiki/Blind_signature">blind signatures</a>, the first design for untraceable digital payments.</p></div>
-    <div class="ev n"><span class="y">1995</span><p>Nash's first talk on Ideal Money, a year after <a href="https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences">the Nobel</a>.</p></div>
     <div class="ev b"><span class="y">1997</span><p>Adam Back's <a href="http://www.hashcash.org/papers/hashcash.pdf">Hashcash</a>: make a computer do costly work to prove effort. Bitcoin mining uses it.</p></div>
-    <div class="ev n"><span class="y">1997</span><p>Lectures at the <a href="https://en.wikipedia.org/wiki/European_School_of_Economics">European School of Economics</a> in Italy, the basis of the later paper.</p></div>
+    <div class="ev n"><span class="y">1997</span><p>Nash's first Ideal Money lectures, at the <a href="https://en.wikipedia.org/wiki/European_School_of_Economics">European School of Economics</a> in Italy, in October.</p></div>
     <div class="ev b"><span class="y">1998</span><p>Wei Dai's <a href="http://www.weidai.com/bmoney.txt">b-money</a> and Nick Szabo's bit gold sketch money without a central issuer.</p></div>
     <div class="ev n"><span class="y">2002</span><p><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">"Ideal Money"</a> appears in the Southern Economic Journal, from a 2001 lecture in Tampa.</p></div>
+    <div class="ev n"><span class="y">2002 to 2005</span><p>"Asymptotically ideal money", first at Amherst, then at Penn State, Maryland, Dublin and Brown.</p></div>
     <div class="ev b"><span class="y">2004</span><p><a href="https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)">Hal Finney</a> builds reusable <a href="https://en.wikipedia.org/wiki/Proof_of_work">proofs of work</a>.</p></div>
-    <div class="ev n"><span class="y">2004 to 2005</span><p>Talks at Maryland, Dublin and Brown introduce "asymptotically ideal money".</p></div>
     <div class="ev n"><span class="y">2008</span><p><a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">Lecture at NYU</a>. Central banks that target inflation admit they can control it, Nash says. Lower the targets step by step and money becomes "asymptotically ideal".</p></div>
     <div class="ev b"><span class="y">2008</span><p>The <a href="https://bitcoin.org/bitcoin.pdf">Bitcoin white paper</a>, 31 October.</p></div>
     <div class="ev b"><span class="y">2009</span><p><a href="https://en.wikipedia.org/wiki/History_of_bitcoin">First block</a> on 3 January. First transaction, Satoshi to Hal Finney, on 12 January.</p></div>
     <div class="ev n"><span class="y">2009</span><p><a href="https://www.mathnet.ru/eng/cgtm56">"Ideal Money and Asymptotically Ideal Money"</a> published.</p></div>
     <div class="ev b"><span class="y">2010</span><p>10,000 bitcoin <a href="https://en.wikipedia.org/wiki/Special:Search/Bitcoin_Pizza_Day">buy two pizzas</a> in May. Satoshi stops posting in December.</p></div>
-    <div class="ev n"><span class="y">2011</span><p>Last known Ideal Money lecture, in Hong Kong.</p></div>
+    <div class="ev n"><span class="y">2011</span><p>Ideal Money lectures filmed at <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Lindau</a> and <a href="https://www.youtube.com/watch?v=Je22xKQekCk">Scranton</a>.</p></div>
+    <div class="ev n"><span class="y">2013</span><p>Last known Ideal Money lecture, in Bishkek, Kyrgyzstan.</p></div>
     <div class="ev b"><span class="y">2014</span><p>The <a href="https://en.wikipedia.org/wiki/Mt._Gox">Mt. Gox</a> exchange collapses. Forum rumours begin linking Nash to Bitcoin.</p></div>
     <div class="ev n"><span class="y">2015</span><p><a href="https://en.wikipedia.org/wiki/Abel_Prize">Abel Prize</a> in May. Days later Nash and his wife Alicia die in a taxi crash in New Jersey.</p></div>
     <div class="ev b"><span class="y">2017</span><p><a href="https://en.wikipedia.org/wiki/Cryptocurrency_bubble">First mass boom</a>. Price nears $20,000.</p></div>
@@ -1053,11 +1072,13 @@ html.motion .bar.then{transition:none}
     <li>Hayek, <i>Denationalisation of Money</i> (1976, third edition 1990): <a href="https://mises.org/library/denationalisation-money-argument-refined">full text at the Mises Institute</a>, by arrangement with the Institute of Economic Affairs.</li>
     <li>Nash, "Ideal Money" (2002): <a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">Southern Economic Journal</a>.</li>
     <li>Nash, "Ideal Money and Asymptotically Ideal Money" (2009): <a href="https://www.mathnet.ru/eng/cgtm56">Math-Net.Ru</a>; 2008 lecture text on his <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">Princeton page</a>.</li>
+    <li>Nash, "Ideal Money and the Motivation of Savings and Thrift" (2011), filmed lectures: <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Lindau Nobel Laureate Meetings</a>; <a href="https://www.youtube.com/watch?v=Je22xKQekCk">University of Scranton</a>.</li>
     <li>Nash, letters to the National Security Agency on a cipher machine (1955, declassified 2012): <a href="letters.html">all 18 pages with a transcript, on this site</a>; <a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">scan of the originals (US government PDF)</a>; <a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">typed transcript at gwern.net</a>; <a href="https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf">notes by Rivest and Shamir</a>.</li>
     <li>Hayek, <i>Monetary Nationalism and International Stability</i> (1937): <a href="https://mises.org/library/book/monetary-nationalism-and-international-stability">Mises Institute</a>. "A Commodity Reserve Currency" (1943): <a href="https://doi.org/10.2307/2226314">Economic Journal</a>.</li>
     <li>Back, "Hashcash: a denial of service counter-measure" (2002): <a href="http://www.hashcash.org/papers/hashcash.pdf">hashcash.org</a>.</li>
     <li>Dai, "b-money" (1998): <a href="http://www.weidai.com/bmoney.txt">weidai.com</a>.</li>
     <li>Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System" (2008): <a href="https://bitcoin.org/bitcoin.pdf">bitcoin.org</a>.</li>
+    <li>Nakamoto, "Bitcoin open source implementation of P2P currency", P2P Foundation forum (11 February 2009): <a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">Satoshi Nakamoto Institute</a>.</li>
   </ul>
   <h3 style="margin-top:2.2rem">Sources and further reading</h3>
   <ol>

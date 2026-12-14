@@ -522,6 +522,9 @@ html.motion .bar.then{transition:none}
 .motion .lmc.on .ln{stroke-dashoffset:0}
 .motion .lmc .lb{opacity:0;transition:opacity .5s ease 1.3s}
 .motion .lmc.on .lb{opacity:1}
+.bridge{margin:30px 0 6px;padding:18px 20px;border-radius:6px;background:var(--sheet);border-left:5px solid var(--nash);border-right:5px solid var(--btc)}
+.bridge h3{margin-top:0}
+.bridge p:last-child{margin-bottom:0}
 
 html[lang=zh]{font-synthesis-style:none}
 html[lang=zh] body{line-height:1.75}
@@ -784,9 +787,21 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
 
 <!-- IDEAL MONEY -->
 <section class="ch c-nash" id="ideal">
-  <p class="yrs">1995年至2011年</p>
+  <p class="yrs">1997 至 2013 年</p>
   <h2>理想货币</h2>
   <p class="sum">获得诺贝尔奖后，纳什用了大约十六年时间到处讲授一个思想：货币应当是一种任何政府都无法扭曲的计量标准。</p>
+  <h3>这个想法如何成形</h3>
+  <ul class="dates">
+    <li><span class="y">1997</span><span>10 月，纳什在意大利的欧洲经济学院首次以理想货币为题讲课。他在为这份文稿所写的<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Beijing.2002/idemo.finer.c.html">附注</a>中，把这个想法的缘起追溯到这些讲座。</span></li>
+    <li><span class="y">1998 至 2000 年</span><span>在西北大学、耶鲁大学和雅典作了同样的演讲。</span></li>
+    <li><span class="y">1997 年之后</span><span>普林斯顿的经济学家向他提起哈耶克。纳什写道：“在货币问题上，我的思路显然与他的思路颇为相似。”他没有指出任何分歧。本页认为，不同之处在于两份方案本身：哈耶克希望私人银行与国家货币竞争，纳什则希望由公共机构把各国货币维持在一个指数上。</span></li>
+    <li><span class="y">2001</span><span>11 月 17 至 18 日，在<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Tampa-SEA/memo.21.Nov.2001">坦帕的南方经济学会年会</a>上作主旨演讲。同年秋天，他起草了“渐近理想货币”。</span></li>
+    <li><span class="y">2002</span><span><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">《理想货币》</a>，<i>《南方经济学杂志》</i>69(1)：这篇论文完整阐述了整个方案，包括 ICPI。</span></li>
+    <li><span class="y">2002 至 2005 年</span><span>“渐近理想货币”，首次在马萨诸塞大学阿默斯特分校提出（<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc">他 2005 年的文稿</a>），随后又在宾夕法尼亚州立大学、乔治城大学、<a href="https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event">马里兰大学</a>、华威大学、<a href="https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/">都柏林圣三一学院</a>和<a href="https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/">布朗大学</a>讲过。</span></li>
+    <li><span class="y">2008</span><span>2 月 15 日，<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">在纽约大学的讲座</a>，2009 年以<a href="https://www.mathnet.ru/eng/cgtm56">《理想货币与渐近理想货币》</a>为题发表：这是他对这条逐步过渡之路最完整的阐述。</span></li>
+    <li><span class="y">2011</span><span>《理想货币与储蓄节俭的动机》：8 月 25 日在<a href="https://mediatheque.lindau-nobel.org/recordings/31344">林道</a>、11 月 16 日在<a href="https://www.youtube.com/watch?v=Je22xKQekCk">斯克兰顿大学</a>的演讲均有录像。同年秋天，他还在北京和香港演讲。</span></li>
+    <li><span class="y">2013</span><span>已知的最后一次理想货币讲座，5 月在<a href="https://www.osce.org/bishkek/102073">吉尔吉斯斯坦比什凯克</a>举行。</span></li>
+  </ul>
   <p>他指责“凯恩斯主义者”教导公众“劣币比良币更好”。他把央行比作赦罪者：通过印钞，它们赦免了债务，包括自己的债务，而储户为此买单。他的药方分三部分。</p>
 
   <div class="scene" id="icpi" style="--len:380vh"><div class="pin"><div class="frame steps">
@@ -851,7 +866,11 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
     <div><h3>他自己的警告</h3><p>货币也可能好过了头。如果一种货币稳定地升值，全世界都会把它囤起来，当作免费的保险箱，它便不再流通。纳什的回答是：长期合同需要的是一个可以预期的比率，而不一定是零。</p></div>
     <div><h3>批评者怎么说</h3><p>大宗商品价格的波动远大于商店里的价格，因此盯住 ICPI 可能在一次石油冲击之后迫使经济陷入通缩。它取消了应对危机的能力。而且这个想法与格雷厄姆（Benjamin Graham）和哈耶克更早的方案很接近。大多数货币经济学家没有理会这篇论文。</p></div>
   </div>
-  <p class="fine">纳什写道，他在 1997 年的讲座之后才知道哈耶克的著作，并发现自己的想法与之相近。</p>
+  <div class="bridge">
+    <h3>从理想货币到比特币</h3>
+    <p>理想货币和比特币源于同一种不满：货币可以被它的发行者稀释。白皮书发表三个月后，中本聪这样写道：“人们必须信任中央银行不会让货币贬值”，而他补充说，历史上这种信任屡遭背叛（<a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">2009 年 2 月 11 日</a>）。</p>
+    <p>两人给出的答案不同。纳什保留了公共机构，但收走了它的自由：价值钉在一个指数上，数量随之调整。中本聪则彻底去掉了这个机构：数量由软件锁定，价值随之浮动。没有任何文献表明中本聪读过纳什，白皮书的八篇参考文献里既没有纳什，也没有哈耶克。理想货币是比特币在精神上而非设计上的源头之一。</p>
+  </div>
 </section>
 
 <!-- CLOSEST -->
@@ -889,19 +908,19 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
   <div class="lanes">
     <div class="ev n"><span class="y">1955</span><p>纳什给美国国家安全局寄去<a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">手写信件</a>，谈一种密码机，以及破解难度呈指数增长的密码。2012 年解密（<a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">文字稿</a>）。</p></div>
     <div class="ev b"><span class="y">1983</span><p><a href="https://en.wikipedia.org/wiki/David_Chaum">乔姆（David Chaum）</a>发表<a href="https://en.wikipedia.org/wiki/Blind_signature">盲签名</a>，这是第一种无法追踪的数字支付设计。</p></div>
-    <div class="ev n"><span class="y">1995</span><p>纳什首次以理想货币为题演讲，此时距他获得<a href="https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences">诺贝尔奖</a>一年。</p></div>
     <div class="ev b"><span class="y">1997</span><p>巴克（Adam Back）的 <a href="http://www.hashcash.org/papers/hashcash.pdf">Hashcash</a>：让计算机完成代价高昂的运算，以证明付出了努力。比特币挖矿用的就是它。</p></div>
-    <div class="ev n"><span class="y">1997</span><p>在意大利<a href="https://en.wikipedia.org/wiki/European_School_of_Economics">欧洲经济学院</a>的系列讲座，是后来那篇论文的基础。</p></div>
+    <div class="ev n"><span class="y">1997</span><p>10 月，纳什在意大利<a href="https://en.wikipedia.org/wiki/European_School_of_Economics">欧洲经济学院</a>首次以理想货币为题讲课。</p></div>
     <div class="ev b"><span class="y">1998</span><p>戴维（Wei Dai）的 <a href="http://www.weidai.com/bmoney.txt">b-money</a> 和萨博（Nick Szabo）的比特金（bit gold）勾勒出没有中央发行者的货币。</p></div>
     <div class="ev n"><span class="y">2002</span><p><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">《理想货币》</a>发表于《南方经济学杂志》（Southern Economic Journal），源自 2001 年在坦帕的一次讲座。</p></div>
+    <div class="ev n"><span class="y">2002 至 2005 年</span><p>“渐近理想货币”，先在阿默斯特提出，随后又在宾夕法尼亚州立大学、马里兰、都柏林和布朗大学讲过。</p></div>
     <div class="ev b"><span class="y">2004</span><p><a href="https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)">芬尼（Hal Finney）</a>开发出可重复使用的<a href="https://en.wikipedia.org/wiki/Proof_of_work">工作量证明</a>。</p></div>
-    <div class="ev n"><span class="y">2004 至 2005 年</span><p>在马里兰、都柏林和布朗大学的演讲提出了“渐近理想货币”。</p></div>
     <div class="ev n"><span class="y">2008</span><p><a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">在纽约大学的讲座</a>。纳什说，实行通胀目标制的中央银行等于承认自己能够控制通胀。把目标一步步调低，货币就会变得“渐近理想”。</p></div>
     <div class="ev b"><span class="y">2008</span><p><a href="https://bitcoin.org/bitcoin.pdf">比特币白皮书</a>，10 月 31 日。</p></div>
     <div class="ev b"><span class="y">2009</span><p>1 月 3 日，<a href="https://en.wikipedia.org/wiki/History_of_bitcoin">第一个区块</a>诞生。1 月 12 日，第一笔交易：中本聪转给芬尼。</p></div>
     <div class="ev n"><span class="y">2009</span><p><a href="https://www.mathnet.ru/eng/cgtm56">《理想货币与渐近理想货币》</a>发表。</p></div>
     <div class="ev b"><span class="y">2010</span><p>5 月，1 万枚比特币<a href="https://en.wikipedia.org/wiki/Special:Search/Bitcoin_Pizza_Day">买了两个比萨</a>。12 月，中本聪停止发帖。</p></div>
-    <div class="ev n"><span class="y">2011</span><p>已知的最后一次理想货币讲座，在香港。</p></div>
+    <div class="ev n"><span class="y">2011</span><p>在<a href="https://mediatheque.lindau-nobel.org/recordings/31344">林道</a>和<a href="https://www.youtube.com/watch?v=Je22xKQekCk">斯克兰顿</a>的理想货币讲座留有录像。</p></div>
+    <div class="ev n"><span class="y">2013</span><p>已知的最后一次理想货币讲座，在吉尔吉斯斯坦比什凯克。</p></div>
     <div class="ev b"><span class="y">2014</span><p><a href="https://en.wikipedia.org/wiki/Mt._Gox">Mt. Gox</a> 交易所倒闭。论坛上开始流传把纳什与比特币联系起来的传言。</p></div>
     <div class="ev n"><span class="y">2015</span><p>5 月获<a href="https://en.wikipedia.org/wiki/Abel_Prize">阿贝尔奖</a>。几天后，纳什和妻子艾丽西亚（Alicia）在新泽西州的一场出租车车祸中去世。</p></div>
     <div class="ev b"><span class="y">2017</span><p><a href="https://en.wikipedia.org/wiki/Cryptocurrency_bubble">第一次大众热潮</a>。价格逼近 2 万美元。</p></div>
@@ -1057,11 +1076,13 @@ html[lang=zh] h1,html[lang=zh] h2,html[lang=zh] h3{letter-spacing:0;line-height:
     <li>哈耶克，<i>《货币的非国家化》</i>（1976 年，1990 年第三版）：<a href="https://mises.org/library/denationalisation-money-argument-refined">米塞斯研究所提供的全文</a>，经经济事务研究所（Institute of Economic Affairs）许可。</li>
     <li>纳什，《理想货币》（2002）：<a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">《南方经济学杂志》</a>。</li>
     <li>纳什，《理想货币与渐近理想货币》（2009）：<a href="https://www.mathnet.ru/eng/cgtm56">Math-Net.Ru</a>；2008 年的讲座文本见他的<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">普林斯顿主页</a>。</li>
+    <li>纳什，《理想货币与储蓄节俭的动机》（2011），讲座录像：<a href="https://mediatheque.lindau-nobel.org/recordings/31344">林道诺贝尔奖得主大会</a>；<a href="https://www.youtube.com/watch?v=Je22xKQekCk">斯克兰顿大学</a>。</li>
     <li>纳什，致美国国家安全局、关于一种密码机的信件（1955 年，2012 年解密）：<a href="letters.html">全部 18 页及文字稿，见本站</a>；<a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">原件扫描（美国政府 PDF）</a>；<a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">gwern.net 上的打字稿</a>；<a href="https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf">李维斯特（Rivest）和沙米尔（Shamir）的笔记</a>。</li>
     <li>哈耶克，<i>《货币民族主义与国际稳定》</i>（1937）：<a href="https://mises.org/library/book/monetary-nationalism-and-international-stability">米塞斯研究所</a>。《商品储备货币》（A Commodity Reserve Currency，1943）：<a href="https://doi.org/10.2307/2226314">《经济学杂志》</a>。</li>
     <li>巴克，《Hashcash：一种拒绝服务攻击的对策》（2002）：<a href="http://www.hashcash.org/papers/hashcash.pdf">hashcash.org</a>。</li>
     <li>戴维，《b-money》（1998）：<a href="http://www.weidai.com/bmoney.txt">weidai.com</a>。</li>
     <li>中本聪，《比特币：一种点对点的电子现金系统》（2008）：<a href="https://bitcoin.org/bitcoin.pdf">bitcoin.org</a>。</li>
+    <li>中本聪，《Bitcoin open source implementation of P2P currency》，P2P Foundation论坛（2009年2月11日）：<a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">中本聪研究所</a>。</li>
   </ul>
   <h3 style="margin-top:2.2rem">资料来源与延伸阅读</h3>
   <ol>

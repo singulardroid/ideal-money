@@ -1820,10 +1820,94 @@
   "en": "His game theory is the root of what came next. In a game, players can share gains exactly only if value can be passed between them in any amount. Money is what makes that possible. He called it the lubricant that lets utility be transferred. A lubricant that changes thickness from year to year does its job badly."
  },
  {
+  "id": "3eca57ce16",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1997 to 2013"
+ },
+ {
   "id": "61e489195a",
   "page": "index.html",
   "kind": "html",
   "en": "After the Nobel, Nash spent about sixteen years lecturing on one idea: money should be a standard of measurement that no government can bend."
+ },
+ {
+  "id": "8c2e0cd9c8",
+  "page": "index.html",
+  "kind": "html",
+  "en": "How the idea took shape"
+ },
+ {
+  "id": "43515ffbb9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "In October Nash gives his first lectures on Ideal Money, at the European School of Economics in Italy. He dates the idea to them in his own <a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Beijing.2002/idemo.finer.c.html\">note on the text</a>."
+ },
+ {
+  "id": "698bcb8611",
+  "page": "index.html",
+  "kind": "html",
+  "en": "1998 to 2000"
+ },
+ {
+  "id": "b0e312ca38",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The same talk at Northwestern, at Yale and in Athens."
+ },
+ {
+  "id": "72dfe4e9f4",
+  "page": "index.html",
+  "kind": "html",
+  "en": "After 1997"
+ },
+ {
+  "id": "9b82843946",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Economists at Princeton point him to Friedrich Hayek. Nash writes that \"my thinking is apparently quite parallel to his thinking in relation to money\". He names no difference. This page sees one in the two plans themselves: Hayek wanted private banks competing with state money, Nash wanted national currencies held to an index by public authorities."
+ },
+ {
+  "id": "a6b239d6ef",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Keynote lecture at the <a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Tampa-SEA/memo.21.Nov.2001\">Southern Economic Association in Tampa</a>, 17 to 18 November. The same autumn he drafts \"asymptotically ideal money\"."
+ },
+ {
+  "id": "6ebfd2eb23",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">\"Ideal Money\"</a>, <i>Southern Economic Journal</i> 69(1): the paper that sets out the whole proposal, including the ICPI."
+ },
+ {
+  "id": "fc26c2beda",
+  "page": "index.html",
+  "kind": "html",
+  "en": "2002 to 2005"
+ },
+ {
+  "id": "f4b57dad66",
+  "page": "index.html",
+  "kind": "html",
+  "en": "\"Asymptotically ideal money\", first presented at the University of Massachusetts at Amherst (<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc\">his 2005 text</a>), then at Penn State, Georgetown, <a href=\"https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event\">Maryland</a>, Warwick, <a href=\"https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/\">Trinity College Dublin</a> and <a href=\"https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/\">Brown</a>."
+ },
+ {
+  "id": "a3d18e4a20",
+  "page": "index.html",
+  "kind": "html",
+  "en": "<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm\">Lecture at New York University</a>, 15 February, published in 2009 as <a href=\"https://www.mathnet.ru/eng/cgtm56\">\"Ideal Money and Asymptotically Ideal Money\"</a>: the fullest statement of the gradual path."
+ },
+ {
+  "id": "257b13c61a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "\"Ideal Money and the Motivation of Savings and Thrift\", filmed at <a href=\"https://mediatheque.lindau-nobel.org/recordings/31344\">Lindau</a> on 25 August and at the <a href=\"https://www.youtube.com/watch?v=Je22xKQekCk\">University of Scranton</a> on 16 November. Talks in Beijing and Hong Kong the same autumn."
+ },
+ {
+  "id": "34987becb9",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Last known Ideal Money lecture, in <a href=\"https://www.osce.org/bishkek/102073\">Bishkek, Kyrgyzstan</a>, in May."
  },
  {
   "id": "8a52d1596d",
@@ -2144,10 +2228,22 @@
   "en": "Commodity prices swing far more than shop prices, so an ICPI peg could force deflation after an oil shock. It removes the power to respond to a crisis. And the idea is close to older plans by Benjamin Graham and Hayek. Most monetary economists ignored the paper."
  },
  {
-  "id": "640c1dfc40",
+  "id": "fabae4b10a",
   "page": "index.html",
   "kind": "html",
-  "en": "Nash wrote that he learned of Hayek's work only after his 1997 lectures, and found his own thinking close to it."
+  "en": "From Ideal Money to Bitcoin"
+ },
+ {
+  "id": "993c621a64",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Ideal Money and Bitcoin start from the same complaint: money whose issuer can dilute it. Three months after the white paper, Satoshi Nakamoto put it this way: \"The central bank must be trusted not to debase the currency\", and history, he added, is full of breaches of that trust (<a href=\"https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/\">11 February 2009</a>)."
+ },
+ {
+  "id": "f5311a9b4f",
+  "page": "index.html",
+  "kind": "html",
+  "en": "The answers differ. Nash kept a public authority and took away its freedom: the value is pinned to an index and the amount follows. Satoshi took the authority away altogether: the amount is pinned by software and the value follows. No document shows Satoshi read Nash, and neither Nash nor Hayek is among the white paper's eight references. Ideal Money is one of the ideas Bitcoin grew out of in spirit, not in design."
  },
  {
   "id": "776fc403f0",
@@ -2596,22 +2692,16 @@
   "en": "<a href=\"https://en.wikipedia.org/wiki/David_Chaum\">David Chaum</a> publishes <a href=\"https://en.wikipedia.org/wiki/Blind_signature\">blind signatures</a>, the first design for untraceable digital payments."
  },
  {
-  "id": "e8467c4f77",
-  "page": "index.html",
-  "kind": "html",
-  "en": "Nash's first talk on Ideal Money, a year after <a href=\"https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences\">the Nobel</a>."
- },
- {
   "id": "2e1428f727",
   "page": "index.html",
   "kind": "html",
   "en": "Adam Back's <a href=\"http://www.hashcash.org/papers/hashcash.pdf\">Hashcash</a>: make a computer do costly work to prove effort. Bitcoin mining uses it."
  },
  {
-  "id": "428c926ad1",
+  "id": "6e695ba155",
   "page": "index.html",
   "kind": "html",
-  "en": "Lectures at the <a href=\"https://en.wikipedia.org/wiki/European_School_of_Economics\">European School of Economics</a> in Italy, the basis of the later paper."
+  "en": "Nash's first Ideal Money lectures, at the <a href=\"https://en.wikipedia.org/wiki/European_School_of_Economics\">European School of Economics</a> in Italy, in October."
  },
  {
   "id": "337895026a",
@@ -2626,22 +2716,16 @@
   "en": "<a href=\"https://doi.org/10.1002/j.2325-8012.2002.tb00474.x\">\"Ideal Money\"</a> appears in the Southern Economic Journal, from a 2001 lecture in Tampa."
  },
  {
+  "id": "77d84347ce",
+  "page": "index.html",
+  "kind": "html",
+  "en": "\"Asymptotically ideal money\", first at Amherst, then at Penn State, Maryland, Dublin and Brown."
+ },
+ {
   "id": "3cf43c2218",
   "page": "index.html",
   "kind": "html",
   "en": "<a href=\"https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)\">Hal Finney</a> builds reusable <a href=\"https://en.wikipedia.org/wiki/Proof_of_work\">proofs of work</a>."
- },
- {
-  "id": "f350982271",
-  "page": "index.html",
-  "kind": "html",
-  "en": "2004 to 2005"
- },
- {
-  "id": "0c1947c6d1",
-  "page": "index.html",
-  "kind": "html",
-  "en": "Talks at Maryland, Dublin and Brown introduce \"asymptotically ideal money\"."
  },
  {
   "id": "d632df48a1",
@@ -2674,10 +2758,16 @@
   "en": "10,000 bitcoin <a href=\"https://en.wikipedia.org/wiki/Special:Search/Bitcoin_Pizza_Day\">buy two pizzas</a> in May. Satoshi stops posting in December."
  },
  {
-  "id": "685ba5f556",
+  "id": "c738eb642d",
   "page": "index.html",
   "kind": "html",
-  "en": "Last known Ideal Money lecture, in Hong Kong."
+  "en": "Ideal Money lectures filmed at <a href=\"https://mediatheque.lindau-nobel.org/recordings/31344\">Lindau</a> and <a href=\"https://www.youtube.com/watch?v=Je22xKQekCk\">Scranton</a>."
+ },
+ {
+  "id": "5fdb856264",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Last known Ideal Money lecture, in Bishkek, Kyrgyzstan."
  },
  {
   "id": "5c0d853a00",
@@ -3610,6 +3700,12 @@
   "en": "Nash, \"Ideal Money and Asymptotically Ideal Money\" (2009): <a href=\"https://www.mathnet.ru/eng/cgtm56\">Math-Net.Ru</a>; 2008 lecture text on his <a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm\">Princeton page</a>."
  },
  {
+  "id": "6f41ee1b51",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nash, \"Ideal Money and the Motivation of Savings and Thrift\" (2011), filmed lectures: <a href=\"https://mediatheque.lindau-nobel.org/recordings/31344\">Lindau Nobel Laureate Meetings</a>; <a href=\"https://www.youtube.com/watch?v=Je22xKQekCk\">University of Scranton</a>."
+ },
+ {
   "id": "bcd25064af",
   "page": "index.html",
   "kind": "html",
@@ -3638,6 +3734,12 @@
   "page": "index.html",
   "kind": "html",
   "en": "Nakamoto, \"Bitcoin: A Peer-to-Peer Electronic Cash System\" (2008): <a href=\"https://bitcoin.org/bitcoin.pdf\">bitcoin.org</a>."
+ },
+ {
+  "id": "e9bb272229",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Nakamoto, \"Bitcoin open source implementation of P2P currency\", P2P Foundation forum (11 February 2009): <a href=\"https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/\">Satoshi Nakamoto Institute</a>."
  },
  {
   "id": "144bb4ee07",

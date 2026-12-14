@@ -522,6 +522,9 @@ html.motion .bar.then{transition:none}
 .motion .lmc.on .ln{stroke-dashoffset:0}
 .motion .lmc .lb{opacity:0;transition:opacity .5s ease 1.3s}
 .motion .lmc.on .lb{opacity:1}
+.bridge{margin:30px 0 6px;padding:18px 20px;border-radius:6px;background:var(--sheet);border-left:5px solid var(--nash);border-right:5px solid var(--btc)}
+.bridge h3{margin-top:0}
+.bridge p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -780,9 +783,21 @@ html.motion .bar.then{transition:none}
 
 <!-- IDEAL MONEY -->
 <section class="ch c-nash" id="ideal">
-  <p class="yrs">1995-2011</p>
+  <p class="yrs">1997-2013</p>
   <h2>«Идеальные деньги»</h2>
   <p class="sum">После Нобелевской премии Нэш около шестнадцати лет читал лекции об одной идее: деньги должны быть эталоном измерения, который не может исказить ни одно правительство.</p>
+  <h3>Как складывалась идея</h3>
+  <ul class="dates">
+    <li><span class="y">1997</span><span>В октябре Нэш читает первые лекции об «Идеальных деньгах» в Европейской школе экономики в Италии. Именно к ним он и относит появление идеи в собственном <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Beijing.2002/idemo.finer.c.html">примечании к тексту</a>.</span></li>
+    <li><span class="y">1998-2000</span><span>Та же лекция в Северо-Западном университете, в Йеле и в Афинах.</span></li>
+    <li><span class="y">После 1997 года</span><span>Экономисты Принстона указывают ему на Фридриха Хайека. Нэш пишет: «мои размышления о деньгах, судя по всему, идут вполне параллельно его размышлениям». Никаких различий он не называет. Различие эта страница видит в самих планах: Хайек хотел, чтобы частные банки конкурировали с государственными деньгами, а Нэш хотел, чтобы государственные органы удерживали национальные валюты привязанными к индексу.</span></li>
+    <li><span class="y">2001</span><span>Пленарная лекция на конференции <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/Tampa-SEA/memo.21.Nov.2001">Южной экономической ассоциации в Тампе</a>, 17-18 ноября. Той же осенью он делает первые наброски «асимптотически идеальных денег».</span></li>
+    <li><span class="y">2002</span><span><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">«Идеальные деньги»</a>, <i>Southern Economic Journal</i> 69(1): статья, в которой предложение изложено целиком, вместе с ICPI.</span></li>
+    <li><span class="y">2002-2005</span><span>«Асимптотически идеальные деньги» впервые представлены в Массачусетском университете в Амхерсте (<a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc">его текст 2005 года</a>), затем в Университете штата Пенсильвания, в Джорджтауне, в <a href="https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event">Мэриленде</a>, в Уорике, в <a href="https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/">Тринити-колледже в Дублине</a> и в <a href="https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/">Брауновском университете</a>.</span></li>
+    <li><span class="y">2008</span><span><a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">Лекция в Нью-Йоркском университете</a> 15 февраля, опубликованная в 2009 году под названием <a href="https://www.mathnet.ru/eng/cgtm56">«Идеальные деньги и асимптотически идеальные деньги»</a>: самое полное изложение постепенного пути.</span></li>
+    <li><span class="y">2011</span><span>«Идеальные деньги и стимулы к сбережению и бережливости»: лекции сняты на видео в <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Линдау</a> 25 августа и в <a href="https://www.youtube.com/watch?v=Je22xKQekCk">Университете Скрантона</a> 16 ноября. Той же осенью Нэш выступает в Пекине и Гонконге.</span></li>
+    <li><span class="y">2013</span><span>Последняя известная лекция об «Идеальных деньгах»: в мае, в <a href="https://www.osce.org/bishkek/102073">Бишкеке (Киргизия)</a>.</span></li>
+  </ul>
   <p>Он обвинял «кейнсианцев» в том, что они внушили публике, будто «плохие деньги лучше хороших». Центральные банки он сравнивал с продавцами индульгенций: печатая деньги, они прощают долги, в том числе свои собственные, а платят за это сберегатели. Его рецепт состоит из трёх частей.</p>
 
   <div class="scene" id="icpi" style="--len:380vh"><div class="pin"><div class="frame steps">
@@ -847,7 +862,11 @@ html.motion .bar.then{transition:none}
     <div><h3>Его собственное предостережение</h3><p>Деньги могут быть слишком хорошими. Если валюта уверенно дорожает, мир копит её, как в бесплатной банковской ячейке, и она перестаёт обращаться. Ответ Нэша: долгосрочным контрактам нужен предсказуемый темп инфляции, не обязательно нулевой.</p></div>
     <div><h3>Что говорят критики</h3><p>Цены на сырьё колеблются гораздо сильнее, чем цены в магазинах, поэтому привязка к ICPI может вызвать дефляцию после нефтяного шока. Она лишает возможности реагировать на кризис. К тому же идея близка к более ранним планам Бенджамина Грэма и Хайека. Большинство специалистов по денежной экономике статью проигнорировали.</p></div>
   </div>
-  <p class="fine">Нэш писал, что узнал о работах Хайека лишь после своих лекций 1997 года и обнаружил, что они близки к его собственным взглядам.</p>
+  <div class="bridge">
+    <h3>От «Идеальных денег» к биткоину</h3>
+    <p>У «Идеальных денег» и биткоина общая отправная точка: недовольство деньгами, которые эмитент может размывать. Сатоси Накамото через три месяца после своей статьи сформулировал это так: «Центральному банку приходится доверять в том, что он не станет обесценивать валюту», а история, добавил он, полна нарушений этого доверия (<a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">11 февраля 2009 года</a>).</p>
+    <p>Ответы у них разные. Нэш сохранил государственный орган, но лишил его свободы: стоимость привязана к индексу, а количество денег подстраивается под неё. Сатоси убрал такой орган совсем: количество задаёт программа, а стоимость подстраивается под него. Ни один документ не показывает, что Сатоси читал Нэша, и среди восьми ссылок в статье Сатоси нет ни Нэша, ни Хайека. «Идеальные деньги» входят в число идей, из которых биткоин вырос по духу, но не по устройству.</p>
+  </div>
 </section>
 
 <!-- CLOSEST -->
@@ -885,19 +904,19 @@ html.motion .bar.then{transition:none}
   <div class="lanes">
     <div class="ev n"><span class="y">1955</span><p>Нэш отправляет в АНБ <a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">рукописные письма</a> о шифровальной машине и о кодах, которые экспоненциально трудно взломать. Рассекречены в 2012 году (<a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">расшифровка</a>).</p></div>
     <div class="ev b"><span class="y">1983</span><p><a href="https://en.wikipedia.org/wiki/David_Chaum">Дэвид Чаум</a> публикует <a href="https://en.wikipedia.org/wiki/Blind_signature">слепые подписи</a>, первую схему неотслеживаемых цифровых платежей.</p></div>
-    <div class="ev n"><span class="y">1995</span><p>Первое выступление Нэша об «Идеальных деньгах», через год после <a href="https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences">Нобелевской премии</a>.</p></div>
     <div class="ev b"><span class="y">1997</span><p><a href="http://www.hashcash.org/papers/hashcash.pdf">Hashcash</a> Адама Бэка: компьютер выполняет затратную работу, чтобы доказать приложенные усилия. На этом основан майнинг биткоина.</p></div>
-    <div class="ev n"><span class="y">1997</span><p>Лекции в <a href="https://en.wikipedia.org/wiki/European_School_of_Economics">Европейской школе экономики</a> в Италии, основа будущей статьи.</p></div>
+    <div class="ev n"><span class="y">1997</span><p>Первые лекции Нэша об «Идеальных деньгах» в октябре, в <a href="https://en.wikipedia.org/wiki/European_School_of_Economics">Европейской школе экономики</a> в Италии.</p></div>
     <div class="ev b"><span class="y">1998</span><p><a href="http://www.weidai.com/bmoney.txt">b-money</a> Вэй Дая и bit gold Ника Сабо описывают деньги без центрального эмитента.</p></div>
     <div class="ev n"><span class="y">2002</span><p><a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">«Идеальные деньги»</a> выходят в Southern Economic Journal, по материалам лекции 2001 года в Тампе.</p></div>
+    <div class="ev n"><span class="y">2002-2005</span><p>«Асимптотически идеальные деньги»: сначала в Амхерсте, затем в Университете штата Пенсильвания, в Мэриленде, Дублине и Брауновском университете.</p></div>
     <div class="ev b"><span class="y">2004</span><p><a href="https://en.wikipedia.org/wiki/Hal_Finney_(computer_scientist)">Хэл Финни</a> создаёт многоразовые <a href="https://en.wikipedia.org/wiki/Proof_of_work">доказательства работы</a>.</p></div>
-    <div class="ev n"><span class="y">2004-2005</span><p>В выступлениях в Мэриленде, Дублине и Брауновском университете появляются «асимптотически идеальные деньги».</p></div>
     <div class="ev n"><span class="y">2008</span><p><a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">Лекция в Нью-Йоркском университете</a>. Центральные банки, которые таргетируют инфляцию, тем самым признают, что могут её контролировать, говорит Нэш. Если шаг за шагом снижать цели, деньги станут «асимптотически идеальными».</p></div>
     <div class="ev b"><span class="y">2008</span><p><a href="https://bitcoin.org/bitcoin.pdf">Статья Сатоси о биткоине</a>, 31 октября.</p></div>
     <div class="ev b"><span class="y">2009</span><p><a href="https://en.wikipedia.org/wiki/History_of_bitcoin">Первый блок</a> 3 января. Первая транзакция, от Сатоси Хэлу Финни, 12 января.</p></div>
     <div class="ev n"><span class="y">2009</span><p>Опубликована статья <a href="https://www.mathnet.ru/eng/cgtm56">«Идеальные деньги и асимптотически идеальные деньги»</a>.</p></div>
     <div class="ev b"><span class="y">2010</span><p>В мае за 10 000 биткоинов <a href="https://en.wikipedia.org/wiki/Special:Search/Bitcoin_Pizza_Day">покупают две пиццы</a>. В декабре Сатоси перестаёт писать.</p></div>
-    <div class="ev n"><span class="y">2011</span><p>Последняя известная лекция об «Идеальных деньгах», в Гонконге.</p></div>
+    <div class="ev n"><span class="y">2011</span><p>Лекции об «Идеальных деньгах» сняты на видео в <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Линдау</a> и <a href="https://www.youtube.com/watch?v=Je22xKQekCk">Скрантоне</a>.</p></div>
+    <div class="ev n"><span class="y">2013</span><p>Последняя известная лекция об «Идеальных деньгах», в Бишкеке (Киргизия).</p></div>
     <div class="ev b"><span class="y">2014</span><p>Рушится биржа <a href="https://en.wikipedia.org/wiki/Mt._Gox">Mt. Gox</a>. На форумах начинаются слухи, связывающие Нэша с биткоином.</p></div>
     <div class="ev n"><span class="y">2015</span><p><a href="https://en.wikipedia.org/wiki/Abel_Prize">Абелевская премия</a> в мае. Через несколько дней Нэш и его жена Алисия гибнут в аварии такси в Нью-Джерси.</p></div>
     <div class="ev b"><span class="y">2017</span><p><a href="https://en.wikipedia.org/wiki/Cryptocurrency_bubble">Первый массовый бум</a>. Цена приближается к 20 000 долларов.</p></div>
@@ -1053,11 +1072,13 @@ html.motion .bar.then{transition:none}
     <li>Хайек, <i>Частные деньги</i> (Denationalisation of Money, 1976, третье издание 1990): <a href="https://mises.org/library/denationalisation-money-argument-refined">полный текст на сайте Института Мизеса</a>, по договорённости с Institute of Economic Affairs.</li>
     <li>Нэш, «Идеальные деньги» (2002): <a href="https://doi.org/10.1002/j.2325-8012.2002.tb00474.x">Southern Economic Journal</a>.</li>
     <li>Нэш, «Идеальные деньги и асимптотически идеальные деньги» (2009): <a href="https://www.mathnet.ru/eng/cgtm56">Math-Net.Ru</a>; текст лекции 2008 года на его <a href="https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../NYU.Tisch.Hall.2008.f15/IM.AIMoney.2008.f11.jh.htm">странице в Принстоне</a>.</li>
+    <li>Нэш, «Идеальные деньги и мотивация к сбережениям и бережливости» (2011), видеозаписи лекций: <a href="https://mediatheque.lindau-nobel.org/recordings/31344">Линдауские встречи нобелевских лауреатов</a>; <a href="https://www.youtube.com/watch?v=Je22xKQekCk">Скрантонский университет</a>.</li>
     <li>Нэш, письма в Агентство национальной безопасности о шифровальной машине (1955, рассекречены в 2012): <a href="letters.html">все 18 страниц с расшифровкой на этом сайте</a>; <a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">сканы оригиналов (PDF правительства США)</a>; <a href="https://gwern.net/doc/cs/cryptography/nash/1955-nash">машинописная расшифровка на gwern.net</a>; <a href="https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf">заметки Ривеста и Шамира</a>.</li>
     <li>Хайек, <i>Денежный национализм и международная стабильность</i> (1937): <a href="https://mises.org/library/book/monetary-nationalism-and-international-stability">Институт Мизеса</a>. «Товарно-резервная валюта» (1943): <a href="https://doi.org/10.2307/2226314">Economic Journal</a>.</li>
     <li>Бэк, «Hashcash: a denial of service counter-measure» (2002): <a href="http://www.hashcash.org/papers/hashcash.pdf">hashcash.org</a>.</li>
     <li>Дай, «b-money» (1998): <a href="http://www.weidai.com/bmoney.txt">weidai.com</a>.</li>
     <li>Накамото, «Bitcoin: A Peer-to-Peer Electronic Cash System» (2008): <a href="https://bitcoin.org/bitcoin.pdf">bitcoin.org</a>.</li>
+    <li>Накамото, «Bitcoin open source implementation of P2P currency», форум P2P Foundation (11 февраля 2009 года): <a href="https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/">Satoshi Nakamoto Institute</a>.</li>
   </ul>
   <h3 style="margin-top:2.2rem">Источники и что почитать</h3>
   <ol>
