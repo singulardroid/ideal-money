@@ -17,8 +17,25 @@ Open `index.html` in a browser.
 
 1. Push this folder to a GitHub repository.
 2. In the repository, open Settings, then Pages.
-3. Under "Build and deployment", choose "Deploy from a branch", branch `main`, folder `/ (root)`.
+3. Under "Build and deployment", choose "GitHub Actions" as the source. The
+   workflow in `.github/workflows/pages.yml` publishes the site on every push
+   to `main`.
 4. The page appears at `https://<your-user>.github.io/<repo-name>/` after a minute or two.
+
+## Analytics
+
+The pages contain a Google Analytics loader with a consent banner, but no
+measurement ID: the code holds the placeholder `__GA_ID__`. The publish
+workflow replaces it with the repository variable `GA_ID` (Settings, Secrets
+and variables, Actions, Variables). Without that variable analytics stays off,
+so a copy of this repository never reports to the original site's account.
+The loader also runs only on `singulardroid.github.io`; change that host in
+`index.html` and `letters.html` if you publish elsewhere with your own ID.
+
+## Feedback
+
+Readers leave comments through the issue form in
+`.github/ISSUE_TEMPLATE/feedback.yml`, linked from the end of the page.
 
 ## Languages
 

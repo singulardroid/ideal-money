@@ -43,6 +43,13 @@ footer{padding:30px 20px 60px;font-size:.9rem;color:var(--soft)}footer p{max-wid
 .langs a{padding:5px 13px;border-radius:999px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.3}
 .langs a:hover{border-color:var(--ink)}
 .langs a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:var(--ink);color:var(--paper);border-radius:10px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.25);display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:.9rem;line-height:1.45}
+.consent[hidden]{display:none}
+.consent p{margin:0;flex:1 1 260px;max-width:none;color:inherit}
+.consent button{font:inherit;font-weight:600;border-radius:999px;padding:7px 16px;cursor:pointer;border:1.5px solid var(--paper);background:transparent;color:var(--paper)}
+.consent button[data-c="1"]{background:var(--paper);color:var(--ink)}
+.cset{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.cset[hidden]{display:none}
 </style></head><body id="top">
 <header>
   <nav class="langs" aria-label="Язык" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.6 4.2 5.8 4.2 9.5s-1.4 6.9-4.2 9.5c-2.8-2.6-4.2-5.8-4.2-9.5s1.4-6.9 4.2-9.5z"/></svg><a href="../letters.html" hreflang="en" lang="en">English</a><a href="./letters.html" hreflang="ru" lang="ru" aria-current="page">Русский</a><a href="../zh/letters.html" hreflang="zh" lang="zh">中文</a><a href="../ar/letters.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></nav>
@@ -136,5 +143,20 @@ footer{padding:30px 20px 60px;font-size:.9rem;color:var(--soft)}footer p{max-wid
 <footer>
   <p>О расшифровке. Это перевод английской расшифровки, которая передаёт каждую страницу строка за строкой по смыслу. На сканах видны собственные формулировки и орфография Нэша (например, «proceedure», «embodyment»). Зачёркнутые им слова опущены. Примечания курсивом в квадратных скобках принадлежат редакции: они описывают бланки, штампы и рисунки. Фамилия, записанная как «Hoffman» на странице 2, принадлежит профессору MIT Дэвиду Хаффману.</p>
   <p>Источник: <a href="https://media.defense.gov/2021/Jul/12/2002760581/-1/-1/0/NASH_LETTERS1.PDF">NASH_LETTERS1.PDF</a>, опубликован Агентством национальной безопасности в январе 2012 года. См. также <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/1630570/national-cryptologic-museum-opens-new-exhibit-on-dr-john-nash/">объявление</a> агентства и <a href="https://www.iacr.org/conferences/eurocrypt2012/Rump/nash.pdf">заметки Ривеста и Шамира</a> о том, что предвосхитили эти письма.</p>
+  <p class="fine">У этой страницы открытый исходный код: текст, данные и код лежат на <a href="https://github.com/singulardroid/ideal-money">github.com/singulardroid/ideal-money</a>. <button type="button" class="cset" hidden>Настройки аналитики</button></p>
 </footer>
+<div id="consent" class="consent" hidden role="region" aria-label="Согласие на аналитику"><p>Можно ли учесть ваше посещение в Google Analytics? Сервис ставит файлы cookie и нужен только для того, чтобы видеть, какие части страницы читают.</p><button type="button" data-c="1">Принять</button><button type="button" data-c="0">Отказаться</button></div>
+<script>
+(function(){
+  var ID='__GA_ID__',K='ga-consent',box=document.getElementById('consent');
+  if(!box||!/^G-[A-Z0-9]{4,}$/.test(ID)||location.hostname!=='singulardroid.github.io')return;
+  function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+  function put(v){try{localStorage.setItem(K,v)}catch(e){}}
+  function load(){if(window.gtag)return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s)}
+  function wipe(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['',location.hostname,'.'+location.hostname,'.github.io'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'')})});if(window.gtag)gtag('consent','update',{analytics_storage:'denied'})}
+  var c=get();if(c==='1')load();else if(c!=='0')box.hidden=false;
+  box.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(v===null||v===undefined)return;put(v);box.hidden=true;if(v==='1')load();else wipe()});
+  [].forEach.call(document.querySelectorAll('.cset'),function(b){b.hidden=false;b.addEventListener('click',function(){box.hidden=false})});
+})();
+</script>
 </body></html>

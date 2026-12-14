@@ -976,5 +976,16 @@
  "e9bb272229": "中本聪，《Bitcoin open source implementation of P2P currency》，P2P Foundation论坛（2009年2月11日）：<a href=\"https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/\">中本聪研究所</a>。",
  "51e1be36c4": "我很难这样说，原因就在设计之中。纳什的整个方案是一把由许多商品构成的标尺：一个国际贸易商品的价格指数，所选商品各自的波动可以相互抵消。他之所以要一篮子商品而不要黄金，是因为任何单一商品的价值都会随其自身的供给和成本漂移。比特币根本没有标尺。它固定的是币的数量，价值则任由需求决定。",
  "eafe2ec68e": "常有人说比特币以能源为支撑。并非如此。能源是生产新币的成本，而这一成本跟随价格变动，而不是反过来。价格上涨时，更多矿机开机；价格下跌时，矿机关机，网络则降低挖矿难度，让区块照常产生。没有任何东西把一枚比特币与一度电或其他任何商品绑在一起。",
- "b6169adc3a": "所以，比特币并不是用一种商品代替许多商品，而是不以任何商品为准。我想，一个花了十六年讲授“货币必须相对于广泛的实物商品保持价值”的人，不会造出一种不以任何东西衡量自身、又如此大起大落的货币。这只是怀疑的理由，而非证明：中本聪声明的目标是无需信任银行的支付，而不是稳定的价值，而人们确实会为自己理想以外的目的去打造工具。"
+ "b6169adc3a": "所以，比特币并不是用一种商品代替许多商品，而是不以任何商品为准。我想，一个花了十六年讲授“货币必须相对于广泛的实物商品保持价值”的人，不会造出一种不以任何东西衡量自身、又如此大起大落的货币。这只是怀疑的理由，而非证明：中本聪声明的目标是无需信任银行的支付，而不是稳定的价值，而人们确实会为自己理想以外的目的去打造工具。",
+ "3f0e838508": "“渐近理想货币”，首次在马萨诸塞大学阿默斯特分校提出（<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc\">他 2005 年的文稿</a>），随后又在宾夕法尼亚州立大学（<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/PENN_STATE/babu.money.b.pdf\">2003 年 11 月讲稿</a>）、乔治城大学、<a href=\"https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event\">马里兰大学</a>、华威大学、<a href=\"https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/\">都柏林圣三一学院</a>和<a href=\"https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/\">布朗大学</a>讲过。",
+ "71f4c7af7a": "喜欢吗？",
+ "f1c0a10ea6": "告诉我你喜欢什么、哪里有错、还缺什么。评论会发到本页在 GitHub 上的仓库，我会在那里阅读并回复，任何人都可以看到回复。需要一个免费的 GitHub 账号。",
+ "386bdd2b05": "留下评论",
+ "425bfa0918": "在 GitHub 上查看源代码",
+ "bf8d5f3b49": "本页开源：文字、数据和代码都在 <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>。",
+ "bafa9e96db": "统计设置",
+ "95cd08c228": "统计同意",
+ "af801ddd05": "能否用 Google Analytics 统计你的这次访问？它会设置 cookie，只用来了解大家读了哪些部分。",
+ "61eb33fbf3": "同意",
+ "8eb3df09f5": "拒绝"
 }

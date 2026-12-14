@@ -1886,10 +1886,10 @@
   "en": "2002 to 2005"
  },
  {
-  "id": "f4b57dad66",
+  "id": "3f0e838508",
   "page": "index.html",
   "kind": "html",
-  "en": "\"Asymptotically ideal money\", first presented at the University of Massachusetts at Amherst (<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc\">his 2005 text</a>), then at Penn State, Georgetown, <a href=\"https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event\">Maryland</a>, Warwick, <a href=\"https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/\">Trinity College Dublin</a> and <a href=\"https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/\">Brown</a>."
+  "en": "\"Asymptotically ideal money\", first presented at the University of Massachusetts at Amherst (<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/text.Warwick.f23.2005.f.doc\">his 2005 text</a>), then at Penn State (<a href=\"https://web.math.princeton.edu/jfnj/texts_and_graphics/Main.Content/IDEAL_MONEY.../Older/PENN_STATE/babu.money.b.pdf\">lecture text, November 2003</a>), Georgetown, <a href=\"https://rhsmith.umd.edu/news/nobel-prize-winner-john-nash-talks-money-smith-alumni-event\">Maryland</a>, Warwick, <a href=\"https://www.tcd.ie/news_events/articles/nobel-laureate-visits-the-institute-for-international-integration-studies/\">Trinity College Dublin</a> and <a href=\"https://www.browndailyherald.com/2005/04/27/nobel-winner-nash-critiques-economic-theory/\">Brown</a>."
  },
  {
   "id": "a3d18e4a20",
@@ -3622,6 +3622,30 @@
   "en": "The other reading. Many economists see the same facts differently: that public debt stays manageable while economies grow, and that central banks did bring the inflation of 2021 to 2023 back down with interest rates. Nothing on record links Nash to Bitcoin, and his NSA letters were still secret when Bitcoin was designed. Adam Back denies being Satoshi and no proof either way has been published. \"Post-Keynesian\" is also the name of an existing school of economics, which is not what is meant here."
  },
  {
+  "id": "71f4c7af7a",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Did you like it?"
+ },
+ {
+  "id": "f1c0a10ea6",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Tell me what you liked, what is wrong or what is missing. Comments go to this page's repository on GitHub, where I read and answer them, and anyone can follow the reply. You need a free GitHub account."
+ },
+ {
+  "id": "386bdd2b05",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Leave a comment"
+ },
+ {
+  "id": "425bfa0918",
+  "page": "index.html",
+  "kind": "html",
+  "en": "See the source on GitHub"
+ },
+ {
   "id": "1a0aca4daa",
   "page": "index.html",
   "kind": "html",
@@ -3866,6 +3890,42 @@
   "page": "index.html",
   "kind": "html",
   "en": "Last updated 13 December 2026. This page explains ideas and history. It is not financial advice. Dates of early lectures follow Nash's own notes and university announcements; where sources differ, the earlier documented date is used."
+ },
+ {
+  "id": "bf8d5f3b49",
+  "page": "index.html",
+  "kind": "html",
+  "en": "This page is open source: text, data and code are at <a href=\"https://github.com/singulardroid/ideal-money\">github.com/singulardroid/ideal-money</a>."
+ },
+ {
+  "id": "bafa9e96db",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Analytics settings"
+ },
+ {
+  "id": "95cd08c228",
+  "page": "index.html",
+  "kind": "attr",
+  "en": "Analytics consent"
+ },
+ {
+  "id": "af801ddd05",
+  "page": "index.html",
+  "kind": "html",
+  "en": "May this site count your visit with Google Analytics? It sets cookies and is used only to see which parts people read."
+ },
+ {
+  "id": "61eb33fbf3",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Accept"
+ },
+ {
+  "id": "8eb3df09f5",
+  "page": "index.html",
+  "kind": "html",
+  "en": "Decline"
  },
  {
   "id": "js.say0",

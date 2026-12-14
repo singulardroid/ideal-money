@@ -1,0 +1,30 @@
+name: Feedback on the page
+description: Tell the author what you liked, what is wrong or what is missing.
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reading "What is money? From Newton's gold to Bitcoin". Write in any language.
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: What you liked, what is wrong, or what is missing.
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which part of the page? (optional)
+      placeholder: e.g. Hayek, the Bitcoin supply chart, the 1955 letters
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language you read it in (optional)
+      options:
+        - English
+        - Русский
+        - 中文
+        - العربية
