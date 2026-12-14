@@ -245,6 +245,10 @@ html:not(.motion) .epi.fw{padding:0}
 .btc .pt{fill:var(--sheet);stroke:var(--ink);stroke-width:1.6}
 .btc .lb{font-size:12.5px;fill:var(--ink);font-family:var(--body);paint-order:stroke;stroke:var(--sheet);stroke-width:4px;stroke-linejoin:round}
 .btc .now{fill:var(--ink)}.btc .halo{fill:rgba(18,33,31,.16)}
+.btc .bev{stroke:var(--soft);stroke-width:1;stroke-dasharray:2 4}.btc .bevd{fill:var(--soft)}
+.btc .bevt{font-size:12px;fill:var(--soft)}
+@media(max-width:619px){.wideonly{display:none}}
+.btc .hv{stroke:var(--note);stroke-width:2}.btc .hvt{font-size:13px;font-weight:700;fill:var(--note);font-family:var(--body)}
 .btc .nowt{font-weight:700}
 .btc .pt,.btc .lb,.btc .now,.btc .halo{opacity:0;transition:opacity .6s 1.6s}
 .btc.in .pt,.btc.in .lb,.btc.in .now,.btc.in .halo{opacity:1}
@@ -278,27 +282,33 @@ html:not(.motion) .epi.fw{padding:0}
 @media(min-width:820px){.pp2{grid-template-columns:1fr 1fr}}
 .pp2 .pc{border-top:5px solid var(--c);background:var(--paper);padding:14px 16px;border-radius:0 0 6px 6px}
 .pp2 h4{margin:0 0 12px;font-family:var(--display);font-size:1.15rem;font-variation-settings:"opsz" 28}
-.pp2 .brow{display:grid;grid-template-columns:58px 1fr 44px;align-items:center;gap:10px;margin:10px 0}
+.pp2 .brow,.pin2 .dmrow{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:10px;margin:10px 0}
+.pin2 .dmrow{max-width:560px;margin:0 0 16px}
+@media(max-width:560px){.pp2 .brow,.pin2 .dmrow{grid-template-columns:1fr 44px;row-gap:2px}.pp2 .brow em,.pin2 .dmrow em{grid-column:1/-1}}.pin2 .dmrow em{font-style:normal;font-size:.9rem;font-weight:600}.pin2 .dmrow b{font-family:var(--display);font-size:1.15rem;text-align:right}
 .pp2 .brow em{font-style:normal;font-size:.9rem}
 .pp2 .brow b{font-family:var(--display);font-size:1.15rem;text-align:right}
-.pp2 .tr{position:relative;height:30px;background:var(--sheet);border-radius:4px}
-.pp2 .tr::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;border-left:2px dashed var(--soft)}
-.pp2 .fill{position:absolute;left:0;top:0;bottom:0;width:50%;background:var(--c);border-radius:4px;opacity:.75}
-.pp2 .pinned .fill{opacity:1;outline:2.5px solid var(--ink);outline-offset:-2.5px}
-.pp2 .pinned em::after{content:"pinned";display:block;font-size:.7rem;color:var(--soft)}
+.pp2 .tr,.pin2 .dmrow .tr{position:relative;height:34px;background-repeat:repeat-x;background-position:left center}
+.pin2 .tr .fill{position:absolute;inset:0;background-repeat:repeat-x;background-position:left center;transition:clip-path .15s}
+.pin2 .tr.ppl{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22none%22 stroke=%22%23B9C7C1%22 stroke-width=%221.5%22 stroke-dasharray=%223 2.5%22%3E%3Ccircle cx=%2216%22 cy=%229%22 r=%225.5%22/%3E%3Cpath d=%22M6 30c0-8 4.5-12 10-12s10 4 10 12z%22/%3E%3C/g%3E%3C/svg%3E");background-size:10% 100%}.pin2 .tr.ppl .fill{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%229%22 r=%225.5%22 fill=%22%234A5C59%22/%3E%3Cpath d=%22M6 30c0-8 4.5-12 10-12s10 4 10 12z%22 fill=%22%234A5C59%22/%3E%3C/svg%3E");background-size:10% 100%}
+.pin2 .tr.coin{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22none%22 stroke=%22%23B9C7C1%22 stroke-width=%221.3%22 stroke-dasharray=%223 2.5%22%3E%3Crect x=%225%22 y=%2222%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%2215.5%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%229%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3C/g%3E%3C/svg%3E");background-size:10% 100%}.pin2 .tr.coin .fill{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22%23E2AE3A%22 stroke=%22%237A5A14%22 stroke-width=%221.3%22%3E%3Crect x=%225%22 y=%2222%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%2215.5%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3Crect x=%225%22 y=%229%22 width=%2222%22 height=%226%22 rx=%223%22/%3E%3C/g%3E%3C/svg%3E");background-size:10% 100%}
+.pin2 .tr.apple{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 10c-3-3-11-2-11 7 0 7 5 13 8 13 1.5 0 2-1 3-1s1.5 1 3 1c3 0 8-6 8-13 0-9-8-10-11-7z%22 fill=%22none%22 stroke=%22%23B9C7C1%22 stroke-width=%221.5%22 stroke-dasharray=%223 2.5%22/%3E%3C/svg%3E");background-size:12.5% 100%}.pin2 .tr.apple .fill{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 10c-3-3-11-2-11 7 0 7 5 13 8 13 1.5 0 2-1 3-1s1.5 1 3 1c3 0 8-6 8-13 0-9-8-10-11-7z%22 fill=%22%23C0392B%22/%3E%3Cpath d=%22M16 10c0-3 1-5 3-6.5%22 stroke=%22%235B3A1E%22 stroke-width=%222%22 fill=%22none%22/%3E%3Cpath d=%22M17.5 7c2-2.5 5-2.5 6.5-1.5-1.2 2.3-4.3 3.3-6.5 1.5z%22 fill=%22%233F7D45%22/%3E%3Cpath d=%22M10 15c0-2 1-3.5 2.5-4%22 stroke=%22%23fff%22 stroke-width=%221.6%22 opacity=%22.5%22 fill=%22none%22/%3E%3C/svg%3E");background-size:12.5% 100%}
+.pin2 .tr::after{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;border-left:2px dashed var(--soft);opacity:.6}
+.pp2 .brow em{line-height:1.2}.pp2 .pinned em::after{content:"held still";display:inline-block;margin:3px 0 0 6px;font-size:.68rem;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:1px 7px}
 .pp2 p{font-size:.9rem;color:var(--soft);margin:10px 0 0;max-width:none}
 .say2{font-weight:600;margin:16px 0 4px;min-height:3.2em}
 .wfg{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin:14px 0;max-width:420px}
 @media(min-width:760px){.wfg{grid-template-columns:repeat(30,minmax(0,1fr));max-width:none}}
-.wfg i{display:block;aspect-ratio:1;border-radius:3px;background:var(--c);transition:opacity .25s,background-color .5s;box-sizing:border-box}
-.wfg i.hol{background:none;border:1.5px dashed var(--soft)}
+.wfg i{display:block;aspect-ratio:1;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(255,255,255,.28);transition:opacity .25s,background-color .5s;box-sizing:border-box}
+.wfk{font-family:var(--display);font-size:clamp(1.15rem,2.6vw,1.45rem);line-height:1.3;margin:6px 0 12px;max-width:34em}
+.wfk b{color:var(--btc)}
+.wfg i.hol{background:none;box-shadow:none;border:1.5px dashed var(--soft)}
 .wfg.dim i{opacity:.16}.wfg.dim i.on{opacity:1}
 .wfl{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px}
 @media(min-width:760px){.wfl{grid-template-columns:1fr 1fr}}
 .wfl button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:18px 1fr auto;gap:10px;align-items:baseline;width:100%;padding:7px 10px;border-radius:4px;cursor:pointer;font-size:.93rem}
 .wfl button:hover,.wfl button[aria-pressed=true]{background:var(--paper)}
 .wfl button:focus-visible{outline:3px solid var(--btc)}
-.wfl .sw{width:14px;height:14px;border-radius:3px;background:var(--c);align-self:center}
+.wfl .sw{width:14px;height:14px;border-radius:50%;background:var(--c);align-self:center}
 .wfl .sw.hol{background:none;border:1.5px dashed var(--soft)}
 .wfl b{font-family:var(--display);font-size:1.05rem;white-space:nowrap}
 .wfl small{display:block;color:var(--soft);font-size:.8rem;line-height:1.35}
@@ -352,14 +362,16 @@ figure.plate a{color:var(--note)}
 .jar{background:var(--paper);border-top:5px solid var(--c);border-radius:0 0 8px 8px;padding:14px 16px 12px}
 .jar h4{margin:0;font-family:var(--display);font-size:1.15rem;font-variation-settings:"opsz" 28}
 .jar .jy{margin:2px 0 12px;font-size:.85rem;color:var(--soft);line-height:1.4;max-width:none}
-.jar .coins{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;max-width:260px}
-.jar .coins i{display:block;aspect-ratio:1;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);transition:background-color .25s,box-shadow .25s,opacity .25s}
-.jar .coins i.gone{background:none;box-shadow:inset 0 0 0 1.5px var(--line)}
-.jar .coins i.xtra{box-shadow:0 0 0 2px var(--ink)}
-.jar .coins i.xtra.gone{visibility:hidden}
+.jar .bags{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 10px;max-width:250px;position:relative}
+.jar .bag{position:relative;aspect-ratio:40/48;display:block}
+.jar .bag svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.jar .bag .f{transition:clip-path .25s}
+.jar .plus{position:absolute;right:-6px;top:-10px;background:var(--ink);color:var(--sheet);font-size:.75rem;font-weight:700;border-radius:999px;padding:1px 7px;opacity:0;transition:opacity .25s}
+.jar .plus.on{opacity:1}
+.jar .jv{margin:2px 0 0;font-size:.85rem;color:var(--soft);max-width:none;min-height:1.4em}
 .jar .jn{margin:12px 0 0;font-size:.95rem;max-width:none}
 .jar .jn b{font-family:var(--display);font-size:2rem;line-height:1;vertical-align:-3px;margin-left:4px}
-@media(prefers-reduced-motion:reduce){.jar .coins i{transition:none}}
+@media(prefers-reduced-motion:reduce){.jar .bag .f,.jar .plus{transition:none}}
 /* pinned scroll scenes (only when motion is allowed and scripts run) */
 html.motion .scene{height:var(--len,300vh)}
 html.motion .pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;align-items:center}
@@ -425,9 +437,15 @@ svg{display:block;width:100%;height:auto}
 .spec{margin-top:14px}
 .spec .row{display:grid;grid-template-columns:1fr;gap:4px;padding:10px 0;border-bottom:1px solid var(--line)}
 @media(min-width:700px){.spec .row{grid-template-columns:230px 1fr;align-items:center;gap:18px}}
-.spec .trk{height:10px;background:linear-gradient(90deg,var(--keynes),var(--line) 50%,var(--gold));border-radius:5px;position:relative}
-.spec .trk i{position:absolute;top:-6px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--ink);border:3px solid var(--sheet)}
-.spec .ends{display:flex;justify-content:space-between;font-size:.84rem;color:var(--soft);margin-bottom:6px}
+.spec .trk{height:8px;margin:14px 0;background:linear-gradient(90deg,var(--keynes),var(--line) 50%,var(--gold));border-radius:4px;position:relative}
+.spec .trk i{position:absolute;top:-15px;width:38px;height:38px;margin-left:-19px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--sheet),0 2px 6px rgba(18,33,31,.25);display:grid;place-items:center}
+.spec .trk i svg{width:24px;height:24px;display:block}
+.spec .ends{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}
+.spec .ends span{display:grid;grid-template-columns:auto auto;column-gap:8px;align-items:center;font-size:.84rem;line-height:1.25}
+.spec .ends svg{width:30px;height:30px;grid-row:1/3}
+.spec .ends b{font-family:var(--display);font-size:1rem}.spec .ends small{color:var(--soft);font-size:.78rem}
+@media(max-width:520px){.spec .ends svg{width:22px;height:22px}.spec .ends b{font-size:.88rem}.spec .ends small{font-size:.72rem}}
+.spec .ends .e2{text-align:right}.spec .ends .e2 svg{grid-column:2;grid-row:1/3}.spec .ends .e2 b,.spec .ends .e2 small{grid-column:1}
 @media(min-width:700px){.spec .ends{margin-left:248px}}
 
 /* comparison */
@@ -598,14 +616,14 @@ html.motion .bar.then{transition:none}
   <p>Money that kept its value was part of how. London could borrow and lend for fifty years at low rates, and that long money paid for the railways, ports and telegraph cables that tied the empire together. An empire is a public project measured in generations, and a project that long needs a unit that still means the same when the bill comes due. This is the far end of the time-horizon chart from the opening.</p>
   <figure>
     <h3>The planning horizon, in numbers</h3>
-    <p class="fine" style="margin:2px 0 12px">Put &#163;100 away for fifty years. This is what it still buys, at the average British inflation of each era.</p>
+    <p class="fine" style="margin:2px 0 12px">Put &#163;100 away and come back years later. At the start it buys ten bags of shopping, &#163;10 each. This is how many bags it still buys, at the average British inflation of each era.</p>
     <div class="jctl">
       <label for="jy">Years the &#163;100 is put away: <b id="jyo">50</b></label>
       <div class="ctlr"><span>0</span><input type="range" id="jy" min="0" max="50" value="50" step="1"><span>50</span></div>
       <button type="button" id="jplay">Watch fifty years pass</button>
     </div>
-    <div class="jars"><div class="jar" style="--c:var(--gold)" data-r="-0.05"><h4>Gold standard era</h4><p class="jy">1821 to 1914<br>Prices fell 0.05% a year</p><div class="coins" aria-hidden="true"></div><p class="jn">Still buys <b>103</b></p></div><div class="jar" style="--c:var(--keynes)" data-r="5.2"><h4>Keynesian era</h4><p class="jy">1931 to 2008<br>Prices rose 5.2% a year</p><div class="coins" aria-hidden="true"></div><p class="jn">Still buys <b>8</b></p></div><div class="jar" style="--c:var(--btc)" data-r="3.1"><h4>After Keynes</h4><p class="jy">2008 to 2026<br>Prices rose 3.1% a year</p><div class="coins" aria-hidden="true"></div><p class="jn">Still buys <b>22</b></p></div></div>
-    <p class="fine" style="margin:10px 0 0">Each jar starts with 100 coins. A coin fades when the money can no longer buy what that coin once bought.</p>
+    <div class="jars"><div class="jar" style="--c:var(--gold)" data-r="-0.05"><h4>Gold standard era</h4><p class="jy">1821 to 1914<br>Prices fell 0.05% a year</p><div class="bags" aria-hidden="true"></div><p class="jn"><b>&#163;103</b> of shopping still left</p><p class="jv"></p></div><div class="jar" style="--c:var(--keynes)" data-r="5.2"><h4>Keynesian era</h4><p class="jy">1931 to 2008<br>Prices rose 5.2% a year</p><div class="bags" aria-hidden="true"></div><p class="jn"><b>&#163;8</b> of shopping still left</p><p class="jv"></p></div><div class="jar" style="--c:var(--btc)" data-r="3.1"><h4>After Keynes</h4><p class="jy">2008 to 2026<br>Prices rose 3.1% a year</p><div class="bags" aria-hidden="true"></div><p class="jn"><b>&#163;22</b> of shopping still left</p><p class="jv"></p></div></div>
+    <p class="fine" style="margin:10px 0 0">Each bag is &#163;10 of shopping at the start. A bag empties as rising prices eat into what the &#163;100 can buy.</p>
     <p style="margin-top:18px">With money like that, long lending became normal. By 1914 Britain's assets abroad were worth between &#163;3.1 and &#163;4.5 billion, more than everything the country produced in a year (&#163;2.5 billion). The same share of today's British economy would be over &#163;4 trillion, more than $5 trillion.</p>
     <figcaption>Inflation from the UK composite price index (Office for National Statistics; index 10.3 in 1821, 9.8 in 1914, 16.6 in 1931, 847.5 in 2008, 1,467.8 in 2026). Overseas assets and 1914 output from Ferguson and Schularick, citing Cain and Hopkins. The modern equivalent is this page's own scaling by size of economy, not an inflation adjustment and not an estimate of value created.</figcaption>
   </figure>
@@ -721,12 +739,12 @@ html.motion .bar.then{transition:none}
   <figure>
     <h3>Who decides what money is worth?</h3>
     <div class="spec">
-      <div class="ends"><span>Officials decide</span><span>A fixed rule decides</span></div>
-      <div class="row"><span>Keynesian managed money<small>Officials can change it any day</small></span><div class="trk"><i style="left:8%"></i></div></div>
-      <div class="row"><span>Inflation targeting, about 2%<small>Officials, inside a published target</small></span><div class="trk"><i style="left:38%"></i></div></div>
-      <div class="row"><span>Classical gold standard<small>Officials fix the gold price and can suspend it. Mining moves the rest</small></span><div class="trk"><b class="rng" style="left:66%;width:18%"></b><i style="left:75%"></i></div></div>
-      <div class="row"><span>Nash's ICPI money<small>A basket that can include gold. How steady it is depends on what goes in</small></span><div class="trk"><b class="rng" style="left:72%;width:22%"></b><i style="left:87%"></i></div></div>
-      <div class="row"><span>Bitcoin<small>Nobody; the supply is fixed in code</small></span><div class="trk"><i style="left:97%"></i></div></div>
+      <div class="ends"><span class="e1"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4" fill="#2B4C7E"/><path d="M4 22c0-5 3.5-8 8-8s8 3 8 8Z" fill="#2B4C7E"/></svg><b>People decide</b><small>officials can change it</small></span><span class="e2"><b>A rule decides</b><small>nobody can change it</small><svg viewBox="0 0 24 24"><path d="M7.5 11V8a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="#A87B1E" stroke-width="2.2"/><rect x="4.5" y="11" width="15" height="11" rx="2.5" fill="#A87B1E"/><circle cx="12" cy="16.5" r="1.8" fill="#fff"/></svg></span></div>
+      <div class="row"><span>Keynesian managed money<small>Officials can change it any day</small></span><div class="trk"><i class="mk" style="left:8%"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="#2B4C7E"/><path d="M12 13l4-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M5 6l1.5 1.5M19 6l-1.5 1.5M12 2v2" stroke="#2B4C7E" stroke-width="2" stroke-linecap="round"/></svg></i></div></div>
+      <div class="row"><span>Inflation targeting, about 2%<small>Officials, inside a published target</small></span><div class="trk"><i class="mk" style="left:38%"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#fff" stroke="#2B4C7E" stroke-width="2"/><circle cx="12" cy="12" r="5.5" fill="#2B4C7E"/><circle cx="12" cy="12" r="2" fill="#fff"/></svg></i></div></div>
+      <div class="row"><span>Classical gold standard<small>Officials fix the gold price and can suspend it. Mining moves the rest</small></span><div class="trk"><b class="rng" style="left:66%;width:18%"></b><i class="mk" style="left:75%"><svg viewBox="0 0 24 24"><path d="M3 18L6 9H18L21 18Z" fill="#E9C766" stroke="#A87B1E" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 11.5H16.5" stroke="#FFF4C8" stroke-width="1.6"/></svg></i></div></div>
+      <div class="row"><span>Nash's ICPI money<small>A basket that can include gold. How steady it is depends on what goes in</small></span><div class="trk"><b class="rng" style="left:72%;width:22%"></b><i class="mk" style="left:87%"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3" fill="#B5651D"/><circle cx="12.5" cy="7.5" r="3" fill="#A87B1E"/><circle cx="16.5" cy="9.5" r="2.6" fill="#3D3D3D"/><path d="M3 11H21L18.5 20H5.5Z" fill="#0F6B62"/><path d="M8 13v5M12 13v5M16 13v5" stroke="#fff" stroke-width="1.3" opacity=".6"/></svg></i></div></div>
+      <div class="row"><span>Bitcoin<small>Nobody; the supply is fixed in code</small></span><div class="trk"><i class="mk" style="left:97%"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#D9790B"/><text x="12" y="16.6" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="Arial,sans-serif">&#8383;</text></svg></i></div></div>
     </div>
     <figcaption>Positions are a judgement, shown to make the comparison visible. The shaded bands show a range. Gold is one commodity with large swings of its own, and officials still set its price in money. Nash's basket can hold gold as one item among many, so with well-chosen, unrelated goods it sits to the right of gold alone. With a poor basket it would be no better, which is why its band is the widest. It stops short of the far end because people would revise the basket from time to time.</figcaption>
   </figure>
@@ -819,33 +837,35 @@ html.motion .bar.then{transition:none}
   <figure class="pin2">
     <h3>One change in demand, two designs</h3>
     <div class="ctl">
-      <label for="dm">How much people want to hold this money</label>
+      <label for="dm">How many people want to hold this money</label>
       <div class="ctlr"><span>Less</span><input type="range" id="dm" min="40" max="200" value="100" step="1"><span>More</span></div>
       <button type="button" id="dmplay">Play a boom and a bust</button>
     </div>
+    <div class="brow dmrow"><em>People who want it</em><div class="tr ppl"><span class="fill" id="dmP"></span></div><b id="dmPv">100</b></div>
     <div class="pp2">
       <div class="pc" style="--c:var(--nash)">
         <h4>Nash's way: the value is pinned</h4>
-        <div class="brow"><em>Supply</em><div class="tr"><span class="fill" id="pnS"></span></div><b id="pnSv">100</b></div>
-        <div class="brow pinned"><em>Value</em><div class="tr"><span class="fill" id="pnV"></span></div><b id="pnVv">100</b></div>
-        <p id="pnT">The issuer creates or withdraws money until the value is back on the index.</p>
+        <div class="brow"><em>Coins in use</em><div class="tr coin"><span class="fill" id="pnS"></span></div><b id="pnSv">100</b></div>
+        <div class="brow pinned"><em>One coin buys</em><div class="tr apple"><span class="fill" id="pnV"></span></div><b id="pnVv">100</b></div>
+        <p id="pnT">The issuer mints coins when more people want them and withdraws coins when fewer do. Each coin keeps buying four apples.</p>
       </div>
       <div class="pc" style="--c:var(--btc)">
         <h4>Bitcoin's way: the supply is pinned</h4>
-        <div class="brow pinned"><em>Supply</em><div class="tr"><span class="fill" id="pbS"></span></div><b id="pbSv">100</b></div>
-        <div class="brow"><em>Value</em><div class="tr"><span class="fill" id="pbV"></span></div><b id="pbVv">100</b></div>
-        <p id="pbT">Nobody can add or remove coins, so the value has to take the whole change.</p>
+        <div class="brow pinned"><em>Coins in use</em><div class="tr coin"><span class="fill" id="pbS"></span></div><b id="pbSv">100</b></div>
+        <div class="brow"><em>One coin buys</em><div class="tr apple"><span class="fill" id="pbV"></span></div><b id="pbVv">100</b></div>
+        <p id="pbT">Nobody can mint or withdraw coins, so the same coins go round more people or fewer, and what each one buys swings.</p>
       </div>
     </div>
     <p class="say2" id="dmsay" aria-live="polite">Demand is at its starting level. Both moneys are worth 100.</p>
-    <figcaption>A simplified model, with every number starting at 100: value equals demand divided by supply. The dashed line marks the start. A bar with a dark outline is the one its design holds still. Real markets are messier, but the direction is the point.</figcaption>
+    <figcaption>A simplified model, with every number starting at 100: value equals demand divided by supply. The dashed line marks the start: five people, five stacks of coins, four apples a coin. The row marked "held still" is the one its design does not let move. Real markets are messier, but the direction is the point.</figcaption>
   </figure>
   <h3>How much Bitcoin actually moves?</h3>
   <p>A fixed supply is only half the story, because much of that supply never comes to market. About 3.6 million coins have not moved in ten years or more, and Satoshi's 1.1 million have not moved since they were mined. Companies, funds and governments now hold about 3.6 million more, and companies added about 275,000 in the past year. Analysts class roughly two thirds of all mined coins as illiquid: held by owners who rarely sell.</p>
   <figure class="wf">
-    <h3>All 21 million bitcoin, one square for every 100,000</h3>
+    <h3>All 21 million bitcoin, one dot for every 100,000</h3>
+    <p class="wfk" id="wfk"></p>
     <div class="btcmode wfmode" role="group" aria-label="Chart view"><button type="button" data-v="age" aria-pressed="true">When it last moved</button><button type="button" data-v="who" aria-pressed="false">Who holds it</button></div>
-    <div class="wfg" id="wfg" role="img" aria-label="210 squares showing how the 21 million bitcoin divide"></div>
+    <div class="wfg" id="wfg" role="img" aria-label="210 dots showing how the 21 million bitcoin divide"></div>
     <ul class="wfl" id="wfl"></ul>
     <figcaption id="wfc"></figcaption>
   </figure>
@@ -871,11 +891,12 @@ html.motion .bar.then{transition:none}
     <div class="btcmode" role="group" aria-label="Chart scale"><button type="button" data-m="log" aria-pressed="true">Growth scale</button><button type="button" data-m="lin" aria-pressed="false">Dollar scale</button></div>
     <div id="btc" class="btc"></div>
     <p class="fine" id="btcnote">Growth scale: each line up is ten times the one below, so every boom and crash shows at its true proportion.</p>
+    <p class="fine">&#189; marks each halving, when the number of new coins paid to miners was cut in half. <span class="wideonly">Dotted lines mark events that shook the market.</span></p>
     <ul class="falls">
-      <li><b>&minus;87%</b><span>2013 to 2015</span><small>$1,163 to $152</small></li>
-      <li><b>&minus;84%</b><span>2017 to 2018</span><small>$19,666 to $3,122</small></li>
-      <li><b>&minus;78%</b><span>2021 to 2022</span><small>$69,000 to $15,479</small></li>
-      <li><b>&minus;68%</b><span>2025 to 2026</span><small>$126,272 to $40,782</small></li>
+      <li><b>-87%</b><span>2013 to 2015</span><small>$1,163 to $152</small></li>
+      <li><b>-84%</b><span>2017 to 2018</span><small>$19,666 to $3,122</small></li>
+      <li><b>-78%</b><span>2021 to 2022</span><small>$69,000 to $15,479</small></li>
+      <li><b>-68%</b><span>2025 to 2026</span><small>$126,272 to $40,782</small></li>
     </ul>
     <figcaption>The line is the weekly closing price and the pale band is each week's high and low. Grey stripes mark the four great falls, from each peak to the low that followed. Every peak has been higher than the last, and every fall has taken away most of it. The first exchange trades, in July 2010, were at about five cents. Prices are from the <a href="https://github.com/ff137/bitstamp-btcusd-minute-data">Bitstamp exchange record</a>, which begins in 2012; other exchanges differ by a few hundred dollars, so CoinMarketCap gives the record as $126,080. The early-December fall was Bitcoin's worst week since 2022, and reports tied it partly to fears about quantum computing.</figcaption>
   </figure>
@@ -990,21 +1011,28 @@ html.motion .bar.then{transition:none}
     for(k=0;k<K;k++){var a=[],v=rnd()*30;for(i=0;i<n;i++){v=v*0.9+rnd()*24;a.push(100+v)}ser.push(a)}
     for(i=0;i<n;i++){var t=0;for(k=0;k<K;k++)t+=ser[k][i];mean.push(t/K)}
     for(i=0;i<n;i++){var q=0,c=0;for(j=Math.max(0,i-11);j<=i;j++){q+=mean[j];c++}icpi.push(q/c)}
-    var wide=svg.clientWidth>=520,W=wide?640:360,H=wide?280:270,L=10,R=wide?96:10,T=12,B=26,lo=42,hi=158;
+    var wide=svg.clientWidth>=520,W=wide?640:360,H=wide?280:270,L=wide?40:34,R=wide?96:74,T=12,B=26,lo=42,hi=158;
     svg.setAttribute('viewBox','0 0 '+W+' '+H);plotW=W-L-R+6;plotL=L-3;
     function X(i){return L+i*(W-L-R)/(n-1)}function Y(v){return T+(hi-v)*(H-T-B)/(hi-lo)}
     function pts(arr){return arr.map(function(v,i){return X(i).toFixed(1)+','+Y(v).toFixed(1)}).join(' ')}
     var defs='',lines='',nm='';
     for(k=0;k<=K;k++)defs+='<clipPath id="cc'+k+'"><rect x="'+plotL+'" y="0" width="'+plotW+'" height="'+H+'"/></clipPath>';
     for(k=0;k<K;k++){lines+='<polyline clip-path="url(#cc'+k+')" points="'+pts(ser[k])+'" fill="none" stroke="'+cols[k]+'" stroke-width="1.5" stroke-linejoin="round"/>';
-      if(wide)nm+='<text x="'+(W-R+10)+'" y="'+(T+18+k*26)+'" font-size="12.5" fill="'+cols[k]+'">'+names[k]+'</text>'}
+    }
+    /* name each line where it ends, nudged apart so the names do not collide */
+    var ends=ser.map(function(a,k){return {k:k,y:Y(a[n-1])}}).sort(function(a,b){return a.y-b.y}),gap=wide?14:12.5;
+    for(k=1;k<K;k++)if(ends[k].y<ends[k-1].y+gap)ends[k].y=ends[k-1].y+gap;
+    var over=ends[K-1].y-(H-B-2);if(over>0)ends.forEach(function(e){e.y-=over});
+    ends.forEach(function(e){nm+='<text x="'+(W-R+8)+'" y="'+(e.y+4).toFixed(1)+'" font-size="'+(wide?12.5:11)+'" font-weight="600" fill="'+cols[e.k]+'">'+names[e.k]+'</text>'});
+    var grid='';[[150,'+50%'],[100,'start'],[50,'-50%']].forEach(function(g){var y=Y(g[0]).toFixed(1);
+      grid+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="#B9C7C1" stroke-dasharray="'+(g[0]==100?'':'3 4')+'"/><text x="'+(L-6)+'" y="'+(+y+4)+'" text-anchor="end" font-size="11" fill="#4A5C59">'+g[1]+'</text>'});
     var yI=Y(icpi[n-1]);
     svg.innerHTML='<defs>'+defs+'</defs>'+
-      '<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="#B9C7C1"/><text x="'+L+'" y="'+(H-7)+'" font-size="13" fill="#4A5C59">Time</text>'+
+      grid+'<line x1="'+L+'" y1="'+(H-B)+'" x2="'+(W-R)+'" y2="'+(H-B)+'" stroke="#B9C7C1"/><text x="'+L+'" y="'+(H-7)+'" font-size="12" fill="#4A5C59">Time \u2192</text><text x="'+L+'" y="'+(T+2)+'" font-size="11" fill="#4A5C59" dy="-2">Price, against its starting level</text>'+
       '<g id="gser"'+(motion?'':' opacity="0.28"')+'>'+lines+'</g><g id="gnames"'+(motion?'':' opacity="0"')+'>'+nm+'</g>'+
       '<g id="clab"><rect x="'+L+'" y="'+(Y(100)-13)+'" width="'+(W-L-R)+'" height="26" fill="#0F6B62" opacity="0.10"/></g>'+
       '<polyline clip-path="url(#cc'+K+')" points="'+pts(icpi)+'" fill="none" stroke="#0F6B62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>'+
-      '<g id="clab2"><text x="'+(wide?W-R+10:W-R-4)+'" y="'+(wide?yI+5:yI-14)+'" text-anchor="'+(wide?'start':'end')+'" font-size="'+(wide?17:16)+'" font-weight="700" fill="#0F6B62">ICPI</text></g>';
+      '<g id="clab2"><rect x="'+(L+6)+'" y="'+(yI-38)+'" width="'+(wide?218:196)+'" height="22" rx="11" fill="#0F6B62"/><text x="'+(L+16)+'" y="'+(yI-23)+'" font-size="'+(wide?13:12)+'" font-weight="700" fill="#fff">ICPI: the average, smoothed</text></g>';
     clips=[].slice.call(svg.querySelectorAll('clipPath rect'));labs=[svg.querySelector('#clab'),svg.querySelector('#clab2')];
     gSer=svg.querySelector('#gser');gNames=svg.querySelector('#gnames');
   }
@@ -1251,6 +1279,18 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
       if(small) return;
       var lab=(i==0?(small?'':'Lowest '):i==7?(small?'':'Record '):'')+money(m[1]);
       s.appendChild(el('text',{x:x+(i==0?8:last?-7:0),y:y+(i==0?4:last?(t?-9:17):(t?-10:18)),class:'lb','text-anchor':i==0?'start':last?'end':'middle'},lab));});
+    /* events that moved the price, and the four halvings */
+    function dt(y,m,d){return Date.UTC(y,m-1,d)/864e5}
+    [[dt(2012,11,28)],[dt(2016,7,9)],[dt(2020,5,11)],[dt(2024,4,20)]].forEach(function(h){var x=X(h[0]);
+      s.appendChild(el('line',{x1:x,x2:x,y1:mt+ph-14,y2:mt+ph,class:'hv'}));
+      s.appendChild(el('text',{x:x,y:mt+ph-18,class:'hvt','text-anchor':'middle'},'\u00bd'));});
+    /* labels go where the line is not: low on the growth scale, high on the dollar scale */
+    var lg=mode=='log';
+    if(!small)[[dt(2014,2,28),'Mt. Gox exchange collapses',0,0],[dt(2022,11,11),'FTX exchange collapses',0,lg?0:1],[dt(2024,1,10),'US approves bitcoin funds',1,1]].forEach(function(e){
+      var x=X(e[0]),y=lg?mt+ph-40-e[2]*18:mt+12+e[2]*ph*0.22,left=e[3];
+      s.appendChild(el('line',{x1:x,x2:x,y1:mt,y2:mt+ph,class:'bev'}));
+      s.appendChild(el('circle',{cx:x,cy:y,r:3,class:'bevd'}));
+      s.appendChild(el('text',{x:x+(left?-7:7),y:y+4,class:'lb bevt','text-anchor':left?'end':'start'},e[1]));});
     var nx=X(B.last),ny=Y(B.now);
     s.appendChild(el('circle',{cx:nx,cy:ny,r:9,class:'halo'}));
     s.appendChild(el('circle',{cx:nx,cy:ny,r:5,class:'now'}));
@@ -1276,11 +1316,13 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
   var dm=document.getElementById('dm'); if(!dm) return;
   function g(i){return document.getElementById(i)}
   function set(d){
-    var w=function(v){return Math.min(100,v/2)+'%'};
-    g('pnS').style.width=w(d); g('pnSv').textContent=Math.round(d);
-    g('pnV').style.width=w(100); g('pnVv').textContent='100';
-    g('pbS').style.width=w(100); g('pbSv').textContent='100';
-    g('pbV').style.width=w(d); g('pbVv').textContent=Math.round(d);
+    /* each row is a strip of pictures; show the share of the strip that matches the number */
+    function w(id,v){g(id).style.clipPath='inset(0 '+(100-Math.min(100,v/2)).toFixed(1)+'% 0 0)'}
+    w('dmP',d); g('dmPv').textContent=Math.round(d);
+    w('pnS',d); g('pnSv').textContent=Math.round(d);
+    w('pnV',100); g('pnVv').textContent='100';
+    w('pbS',100); g('pbSv').textContent='100';
+    w('pbV',d); g('pbVv').textContent=Math.round(d);
     var p=Math.round(d-100),say;
     if(p===0) say='Demand is at its starting level. Both moneys are worth 100.';
     else if(p>0) say='Demand is up '+p+'%. Under Nash the issuer creates '+p+'% more money and the value stays at 100. Bitcoin cannot create coins, so its value rises '+p+'%.';
@@ -1305,12 +1347,12 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
 (function(){
   var g=document.getElementById('wfg'); if(!g) return;
   var V={
-   age:{cap:'Coin ages from the Glassnode supply-by-age record for October 2026, when 20.1 million coins had been mined. The darkest group includes the coins usually counted as lost, estimated at 3 to 4 million, and Satoshi\'s. Tap a row to pick out its squares.',
+   age:{key:'<b>6.8 million coins</b>, about a third of all there will ever be, have not moved in five years or more.',cap:'Coin ages from the Glassnode supply-by-age record for October 2026, when 20.1 million coins had been mined. The darkest group includes the coins usually counted as lost, estimated at 3 to 4 million, and Satoshi\'s. Tap a row to pick out its dots.',
     rows:[['Not moved in 10 years or more','3.6 million',36,'#12211F','Includes Satoshi\'s 1.1 million and most lost coins'],
           ['Not moved in 5 to 10 years','3.2 million',32,'#6F7F7B','Long-held, or lost'],
           ['Moved in the last 5 years','13.3 million',133,'#D9790B','Includes coins bought and locked away by funds and companies'],
           ['Not yet mined','0.9 million',9,'','Released slowly until about 2140']]},
-   who:{cap:'Ownership estimates from River for 1 December 2026. The last group is what remains of 21 million after the four named groups.  Tap a row to pick out its squares.',
+   who:{key:'Individuals hold about <b>two thirds</b>. Companies, funds and governments together hold about a sixth.',cap:'Ownership estimates from River for 1 December 2026. The last group is what remains of 21 million after the four named groups. Tap a row to pick out its dots.',
     rows:[['Individuals','13.8 million',138,'#D9790B','About two thirds of all the coins there will ever be'],
           ['Businesses','1.7 million',17,'#0F6B62','Up about 275,000 in a year. One firm, Strategy, holds about 853,000'],
           ['Funds and ETFs','1.5 million',15,'#2B4C7E','Largest is BlackRock\'s fund, about 710,000'],
@@ -1326,7 +1368,7 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
       b.innerHTML='<span class="sw'+(row[3]?'':' hol')+'" style="--c:'+(row[3]||'transparent')+'"></span><span>'+row[0]+'<small>'+row[4]+'</small></span><b>'+row[1]+'</b>';
       b.addEventListener('click',function(){pick=pick==ri?-1:ri;render()});
       li.appendChild(b);L.appendChild(li);});
-    g.classList.toggle('dim',pick>=0);cap.textContent=V[view].cap;
+    g.classList.toggle('dim',pick>=0);cap.textContent=V[view].cap;document.getElementById('wfk').innerHTML=V[view].key;
   }
   [].forEach.call(document.querySelectorAll('.wfmode button'),function(b){b.addEventListener('click',function(){view=b.getAttribute('data-v');pick=-1;
     [].forEach.call(document.querySelectorAll('.wfmode button'),function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});render()})});
@@ -1336,20 +1378,26 @@ var BTC={d0:15346,last:20800,now:48019,H:[6.9,7.38,7.15,6.86,6.5,6.15,5.8,5.22,5
 <script>
 /* number the figures, as in a book */
 (function(){var n=0;[].forEach.call(document.querySelectorAll('figure'),function(f){var c=f.querySelector('figcaption');if(!c)return;n++;f.id=f.id||('fig'+n);
-  var h=f.querySelector('h3'),b=document.createElement('span');b.className='fign';b.textContent='Figure '+n+(h?' | '+h.textContent.trim()+'. ':'. ');c.insertBefore(b,c.firstChild)})})();
+  var h=f.querySelector('h3'),b=document.createElement('span');b.className='fign';var ht=h?h.textContent.trim():'';b.textContent='Figure '+n+(ht?' | '+ht+(/[?!.]$/.test(ht)?' ':'. '):'. ');c.insertBefore(b,c.firstChild)})})();
 </script>
 <script>
 (function(){
   var sl=document.getElementById('jy'); if(!sl) return;
+  var FULL='<svg viewBox="0 0 40 48"><rect x="9" y="3" width="8" height="19" rx="4" transform="rotate(-14 13 12)" fill="#D9A35B"/><path d="M11 6l3 1M10 10l3 1M10 14l3 1" stroke="#B5803A" stroke-width="1.2"/><circle cx="25" cy="11" r="5.5" fill="#3F7D45"/><circle cx="30.5" cy="13.5" r="4.5" fill="#5E9C5A"/><path d="M5 16H35L32.5 46H7.5Z" style="fill:var(--c)"/><path d="M6 21H34" stroke="rgba(255,255,255,.4)" stroke-width="2"/></svg>',EMPTY='<svg viewBox="0 0 40 48"><path d="M5 16H35L32.5 46H7.5Z" fill="none" stroke="#9FB0AA" stroke-width="1.6" stroke-dasharray="3.5 3"/></svg>';
   var jars=[].map.call(document.querySelectorAll('.jar'),function(j){
-    var box=j.querySelector('.coins'),cs=[];for(var i=0;i<110;i++){var c=document.createElement('i');if(i>=100)c.className='xtra';box.appendChild(c);cs.push(c)}
-    return {r:+j.getAttribute('data-r')/100,cs:cs,out:j.querySelector('.jn b')}});
+    var box=j.querySelector('.bags'),fs=[];
+    for(var i=0;i<10;i++){var b=document.createElement('span');b.className='bag';b.innerHTML=EMPTY+FULL;
+      var f=b.lastChild;f.setAttribute('class','f');box.appendChild(b);fs.push(f)}
+    var plus=document.createElement('span');plus.className='plus';box.appendChild(plus);
+    return {r:+j.getAttribute('data-r')/100,fs:fs,plus:plus,out:j.querySelector('.jn b'),v:j.querySelector('.jv')}});
   function set(t){
     document.getElementById('jyo').textContent=Math.round(t);
     jars.forEach(function(j){var v=100/Math.pow(1+j.r,t),n=Math.round(v);
-      j.out.textContent=n;
-      /* coins fade from the last one backwards; extra coins appear after the hundredth */
-      j.cs.forEach(function(c,i){c.classList.toggle('gone',i>=n)})});
+      j.out.textContent='\u00a3'+n;
+      /* bags empty from the last one back, each from the top down */
+      j.fs.forEach(function(f,i){var k=Math.max(0,Math.min(1,v/10-i));f.style.clipPath='inset('+((1-k)*100).toFixed(1)+'% 0 0 0)'});
+      j.plus.textContent='+\u00a3'+(n-100);j.plus.classList.toggle('on',n>100);
+      j.v.textContent=t<1?'':n>=100?'Still buys everything it did, and a little more.':n>=60?'Lost '+(100-n)+'% of what it could buy.':'Most of it gone: '+(100-n)+'% of what it could buy.'});
   }
   var raf=0,btn=document.getElementById('jplay');
   function stop(){if(raf){cancelAnimationFrame(raf);raf=0;btn.textContent='Watch fifty years pass'}}
